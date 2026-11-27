@@ -1,0 +1,9 @@
+Deploy the contents of this folder as a static Vercel project (no framework, build command or paid services required). Open the HTTPS deployment in Chrome and choose Install app or Add to Home screen. Load once online before testing airplane mode. Existing favorites can be imported using the guide export/import controls. External maps and reservation links need internet. Update the cache version in sw.js for future releases.
+
+Version 2.1: Categories, Neighborhoods, Search, My Day and dark mode. Deploy to the existing Vercel project to update the installed app; close and reopen online after deployment. My Day and theme are stored on each device.
+
+Version 2.2: hotel banner links directly to Google Maps directions in all three cities, Neighborhoods mode renamed Area, compact tool tabs, updated offline cache. Deploy to the same production project. Existing storage keys are unchanged.
+
+Version 2.3: Maps and direct Directions buttons in Categories, Area, Search and My Day; grouped sites have individual pairs. Existing destinations and storage keys unchanged. Deploy to the same Vercel project.
+
+Version 2.4: Area buttons, per-city Remaining/Visited/All/Shortlist views, restore individual/all visited entries, compact/detail display, remembered city/mode/area/query/scroll position, smaller theme button, Food Nearby menu (eight Google Maps near-me searches), and cache status. Existing destination JSON and storage keys are unchanged; the initial visibility setting becomes Remaining, keeping existing visited/favorites/My Day data. Food searches use Google Maps and require connectivity; no API keys or billing. Google Maps chooses results; no in-app walking-time verification, sponsored-result filtering, or result-count limit. GPS ordering of the guide and verified Japanese addresses are deferred. Deploy to the same production URL. Export selections first if desired. Full live service worker and Android tests still required.
