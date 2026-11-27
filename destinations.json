@@ -1,0 +1,1037 @@
+{
+  "cities": {
+    "sapporo": {
+      "id": "sapporo",
+      "title": "Sapporo & Otaru",
+      "dates": "Fri, Jan 22 – Wed, Jan 27, 2027 (5 Nights)",
+      "base": "Richmond Hotel Sapporo Ekimae (Across from JR Sapporo Sta.)",
+      "sections": [
+        {
+          "title": "1. Indoors · Museums & Meiji Architecture",
+          "subtitle": "1870s–1890s frontier civic landmarks & Ainu heritage",
+          "items": [
+            {
+              "id": "sap-akarenga",
+              "name": "Former Hokkaido Government Office (Akarenga) & Sapporo Clock Tower",
+              "category": "Meiji Civic Landmarks",
+              "moods": [
+                "indoors",
+                "walking"
+              ],
+              "transit": "8–10 min walk south from Richmond Hotel",
+              "mapsQuery": "Former Hokkaido Government Office Akarenga",
+              "tip": "Start here on arrival morning; Akarenga’s newly restored archives cover Hokkaido’s Meiji settlement and indigenous relations.",
+              "desc": "1888 American Neo-Baroque red-brick landmark paired with the 1878 wooden Kaitakushi Clock Tower.",
+              "area": "Central Sapporo"
+            },
+            {
+              "id": "sap-hokudai",
+              "name": "Hokkaido University Museum & Botanic Garden (1882 Museum)",
+              "category": "Oldest Museum Building in Japan",
+              "moods": [
+                "indoors",
+                "walking"
+              ],
+              "transit": "10–12 min walk west from hotel",
+              "mapsQuery": "Hokkaido University Museum Sapporo",
+              "tip": "The 1882 Natural History Museum inside the Botanic Garden preserves original Meiji wooden display cases and Ainu ethnographic collections.",
+              "desc": "Historic academic campus housing Japan’s oldest surviving museum structure and Ainu research archives.",
+              "area": "Central Sapporo"
+            },
+            {
+              "id": "sap-beer-museum",
+              "name": "Sapporo Beer Museum (1890)",
+              "category": "Industrial Brick Architecture",
+              "moods": [
+                "indoors",
+                "evening"
+              ],
+              "transit": "15-min walk or 1 JR stop to Naebo Sta.",
+              "mapsQuery": "Sapporo Beer Museum",
+              "tip": "Housed in an 1890 red-brick sugar factory; stop in the Star Hall for a flight of historic Kaitakushi-era brews.",
+              "desc": "Traces Hokkaido’s industrial brewing history since 1876 inside a landmark Meiji brick factory.",
+              "area": "Naebo"
+            },
+            {
+              "id": "sap-t38",
+              "name": "JR Tower Observation Deck T38",
+              "category": "1871 Urban Grid Orientation",
+              "moods": [
+                "indoors",
+                "evening"
+              ],
+              "transit": "2-min walk directly across from Richmond Hotel",
+              "mapsQuery": "JR Tower Observation Deck T38 Sapporo",
+              "tip": "Best at dusk (~4:30 PM) to see Sapporo’s rigid 1871 frontier grid stretching across the Ishikari Plain.",
+              "desc": "38th-floor panoramic deck offering the clearest architectural read of Sapporo’s planned city grid.",
+              "area": "Sapporo Station"
+            }
+          ]
+        },
+        {
+          "title": "2. Outdoor Architecture & Heritage",
+          "subtitle": "Ainu history, 52 relocated pioneer buildings, Isamu Noguchi & Tadao Ando",
+          "items": [
+            {
+              "id": "sap-hokkaido-museum",
+              "name": "Hokkaido Museum & Historical Village of Hokkaido (Kaitaku no Mura)",
+              "category": "Ainu Heritage & Open-Air Village",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "~30 min total via JR to Shin-Sapporo + local bus",
+              "mapsQuery": "Historical Village of Hokkaido Kaitaku no Mura",
+              "tip": "Pair the island’s premier museum on Ainu history with 52 snowy Meiji/Taisho buildings next door.",
+              "desc": "Comprehensive Ainu and frontier history paired with an open-air village of relocated 19th-century shops, inns, and newspaper offices.",
+              "area": "Shin-Sapporo"
+            },
+            {
+              "id": "sap-moerenuma",
+              "name": "Moerenuma Park & Glass Pyramid \"HIDAMARI\"",
+              "category": "Isamu Noguchi Masterwork",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "~30 min via Toho Subway Line to Kanjo-Dori-Higashi + bus",
+              "mapsQuery": "Moerenuma Park Glass Pyramid Sapporo",
+              "tip": "Sculptor Isamu Noguchi transformed a former waste-treatment site into a geometric winter earthwork.",
+              "desc": "Monumental sculptural park anchored by Noguchi’s glass-and-steel pyramid museum.",
+              "area": "Higashi"
+            },
+            {
+              "id": "sap-hill-buddha",
+              "name": "Atama Daibutsu (Hill of the Buddha)",
+              "category": "Tadao Ando Concrete Architecture",
+              "moods": [
+                "walking"
+              ],
+              "transit": "~40 min via Namboku Subway Line to Makomanai + short bus",
+              "mapsQuery": "Hill of the Buddha Makomanai Takino Cemetery",
+              "tip": "Go independently in 40 minutes rather than a tour bus; walk through Tadao Ando’s concrete tunnel framing the 13.5m stone Buddha.",
+              "desc": "Tadao Ando’s meditative rotunda and snow-covered lavender hill framing a monumental stone Buddha.",
+              "area": "Minami"
+            }
+          ]
+        },
+        {
+          "title": "NEW · In-City Sapporo Heritage & Winter Walks",
+          "subtitle": "Additional optional stops right inside Sapporo",
+          "items": [
+            {
+              "id": "sap-hokkaido-shrine",
+              "name": "Hokkaido Shrine (Hokkaido Jingu) & Maruyama Park",
+              "category": "Meiji-era Shrine & Snowy Forest",
+              "moods": [
+                "walking"
+              ],
+              "transit": "Tozai Subway Line to Maruyama-koen Sta. + 10-min forest walk",
+              "mapsQuery": "Hokkaido Jingu Sapporo",
+              "tip": "Founded in 1869 to enshrine the deities of Hokkaido’s development; pair the cedar-lined snowy approach with the surrounding Maruyama neighborhood.",
+              "desc": "Historic Meiji shrine surrounded by a primeval forest park in western Sapporo.",
+              "area": "Maruyama"
+            },
+            {
+              "id": "sap-hoheikan",
+              "name": "Hoheikan Historic Guesthouse & Nakajima Park",
+              "category": "1880 Western-Style Meiji Architecture",
+              "moods": [
+                "indoors",
+                "walking"
+              ],
+              "transit": "Namboku Subway Line to Nakajima-koen Sta.",
+              "mapsQuery": "Hoheikan Sapporo",
+              "tip": "Built in 1880 by the Kaitakushi Development Commission and originally opened by Emperor Meiji; tour the ultramarine-trimmed timber interiors and surrounding snowy park.",
+              "desc": "Landmark 1880 Western-style wooden guesthouse preserved inside Nakajima Park.",
+              "area": "Nakajima"
+            }
+          ]
+        },
+        {
+          "title": "3. OPTIONAL · Otaru Half-Day Rail Excursion (\"Wall Street of the North\")",
+          "subtitle": "32-min direct JR Rapid Airport train from Sapporo Station (sit on right side going out)",
+          "items": [
+            {
+              "id": "sap-otaru-banks",
+              "name": "Bank of Japan Otaru Museum & Otaru Art Base (Ironai District)",
+              "category": "1900s–1920s Stone Financial Architecture",
+              "moods": [
+                "indoors",
+                "walking"
+              ],
+              "transit": "32-min JR Rapid Airport to Otaru Sta. + 10-min walk",
+              "mapsQuery": "The Bank of Japan Otaru Museum",
+              "tip": "Tour Tatsuno Kingo’s 1912 Bank of Japan vault, the 1927 Former Mitsui Bank, and the Stained Glass Museum.",
+              "desc": "Concentration of early-20th-century stone banks and warehouses that financed Hokkaido’s coal, herring, and rail boom.",
+              "area": "Otaru"
+            },
+            {
+              "id": "sap-otaru-temiya",
+              "name": "Otaru City General Museum (Temiya) & North Canal at Dusk",
+              "category": "1880 Railway Terminus & Quiet Canal",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "20-min walk along Otaru waterfront or 5-min taxi",
+              "mapsQuery": "Otaru City General Museum Main Building",
+              "tip": "See Hokkaido’s first 1880 railway terminus and American steam locomotives, then walk the quiet 40m-wide North Canal at 4:35 PM dusk lamps.",
+              "desc": "Meiji industrial railway history followed by the uncrowded northern stretch of Otaru’s stone warehouse canal.",
+              "area": "Otaru"
+            }
+          ]
+        },
+        {
+          "title": "4. PREFERRED · Downtown Mineral Soaks (No 1-Hour Bus Ride)",
+          "subtitle": "Real geothermal mineral hot springs piped from deep wells right beneath Sapporo",
+          "items": [
+            {
+              "id": "sap-yukakyo",
+              "name": "Yukakyo at Jasmac Plaza Hotel (Susukino)",
+              "category": "Natural Geothermal Mineral Onsen",
+              "moods": [
+                "evening",
+                "indoors"
+              ],
+              "transit": "10-min Namboku subway or taxi from hotel",
+              "mapsQuery": "Jasmac Plaza Hotel Sapporo",
+              "tip": "Day-use entry (~¥2,750, includes towels/yukata, open until midnight). Real sodium/calcium chloride spring water pumped from 1,163m underground.",
+              "desc": "Full indoor and open-air mineral baths plus sauna right in central Susukino.",
+              "area": "Susukino"
+            }
+          ]
+        },
+        {
+          "title": "5. Neighborhood Walks, Selvedge Denim & Dining",
+          "subtitle": "Lived-in city life, Hokkaido denim, lamb jingisukan, soup curry & pork/chicken miso ramen",
+          "items": [
+            {
+              "id": "sap-tanukikoji-denim",
+              "name": "Tanukikoji Blocks 6–7, Chikaho & Unique Jean Store",
+              "category": "Showa City Life & Hokkaido Denim",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "Walk via Chikaho underground avenue to Odori / Susukino",
+              "mapsQuery": "Unique Jean Store Sapporo",
+              "tip": "Contrast eastern Tanukikoji with retro wooden kissaten coffee shops in Blocks 6–7, and visit Unique Jean Store for Japanese selvedge denim & workwear.",
+              "desc": "Cold-climate subterranean urbanism, Showa-era arcades, and Hokkaido’s flagship clothing shop.",
+              "area": "Tanukikoji"
+            },
+            {
+              "id": "sap-jingisukan",
+              "name": "Daruma / Sapporo Beer Garden (Jingisukan Lamb)",
+              "category": "Grilled Hokkaido Lamb",
+              "moods": [
+                "evening",
+                "indoors"
+              ],
+              "transit": "Susukino (Daruma) or Sapporo Beer Museum complex",
+              "mapsQuery": "Jingisukan Daruma Main Shop Sapporo",
+              "tip": "Fresh Hokkaido lamb grilled over charcoal on a dome-shaped iron skillet with onions and bean sprouts.",
+              "desc": "Sapporo’s signature cast-iron grilled lamb specialty.",
+              "area": "Susukino / Naebo"
+            },
+            {
+              "id": "sap-soup-curry",
+              "name": "Suage+ / Soup Curry GARAKU",
+              "category": "Chicken & Vegetable Soup Curry",
+              "moods": [
+                "evening",
+                "indoors"
+              ],
+              "transit": "Susukino / Odori (walkable via Chikaho)",
+              "mapsQuery": "Soup Curry Suage Plus Sapporo",
+              "tip": "Order the braised Shiretoko chicken leg with charred Hokkaido root vegetables (potato, carrot, lotus root, broccoli) and saffron rice.",
+              "desc": "Aromatic spiced broth loaded with whole chicken leg and crisp-roasted Hokkaido winter vegetables.",
+              "area": "Central Sapporo"
+            },
+            {
+              "id": "sap-miso-ramen",
+              "name": "Menya Saimi / Ramen Shingen / Butadon Ippin (Stellar Place)",
+              "category": "Miso Ramen & Charcoal Pork Bowl",
+              "moods": [
+                "evening",
+                "indoors"
+              ],
+              "transit": "Stellar Place (across from hotel) / Misono / Susukino",
+              "mapsQuery": "Butadon Ippin Sapporo Stellar Place",
+              "tip": "Sapporo miso ramen uses rich pork-and-chicken broth topped with wok-seared ginger chashu pork; Butadon Ippin at Stellar Place serves charcoal-glazed Obihiro pork loin over rice.",
+              "desc": "Hearty Hokkaido pork and miso comfort food.",
+              "area": "Multiple areas"
+            },
+            {
+              "id": "sap-otaru-food",
+              "name": "Otaru Food Stops: Wakadori Jidai Naruto & Kitaichi Hall",
+              "category": "Otaru Half-Chicken & Oil-Lamp Cafe",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "5-min walk from JR Otaru Sta. (Naruto) / Sakaimachi (Kitaichi)",
+              "mapsQuery": "Wakadori Jidai Naruto Main Shop Otaru",
+              "tip": "Naruto’s famous crispy fried half-chicken (since 1952) and coffee inside Kitaichi Hall’s 1891 stone warehouse lit by 167 oil lamps.",
+              "desc": "Otaru’s iconic crispy half-chicken institution and atmospheric Meiji warehouse cafe.",
+              "area": "Otaru"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "id": "sap-koganeyu",
+              "name": "Koganeyu Onsen",
+              "category": "Natural mineral hot spring",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "Southwestern Sapporo; longer bus or taxi outing",
+              "mapsQuery": "Koganeyu Onsen Sapporo",
+              "tip": "Sulfur-bearing natural spring; day-use details and winter transit not independently verified.",
+              "desc": "Indoor and outdoor mineral baths in the Toyohira River valley.",
+              "area": "Koganeyu"
+            },
+            {
+              "id": "sap-hoheikyo",
+              "name": "Hoheikyo Onsen",
+              "category": "Natural mineral hot spring",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "Beyond Jozankei; substantial excursion from central Sapporo",
+              "mapsQuery": "Hoheikyo Onsen Sapporo",
+              "tip": "Large outdoor baths in a mountain setting; day-use details and winter transit not independently verified.",
+              "desc": "Natural hot spring bathing surrounded by snowy woodland.",
+              "area": "Jozankei"
+            }
+          ]
+        }
+      ]
+    },
+    "fukuoka": {
+      "id": "fukuoka",
+      "title": "Fukuoka & Kyushu Day Trips",
+      "dates": "Wed, Jan 27 – Wed, Feb 3, 2027 (7 Nights)",
+      "base": "Quintessa Hotel Fukuoka Tenjin Comic & Books (Tenjin / Daimyo border)",
+      "sections": [
+        {
+          "title": "1. Modern Architecture & Museums in Fukuoka",
+          "subtitle": "Emilio Ambasz terraced greenery, Kisho Kurokawa metabolism, Fukuoka Art & Asian Art Museums & Hakata heritage",
+          "items": [
+            {
+              "id": "fuk-acros",
+              "name": "ACROS Fukuoka (Emilio Ambasz) & Tenjin Central Park",
+              "category": "14-Story Terraced Step-Garden Architecture",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "8-min walk east from Quintessa Hotel Tenjin",
+              "mapsQuery": "ACROS Fukuoka",
+              "tip": "Walk up the exterior stepped-garden terraces (open weekends/clear days) for city views and inspect the soaring atrium inside.",
+              "desc": "Emilio Ambasz’s landmark 1995 biophilic civic building merging a 14-tier public forest with a symphony hall.",
+              "area": "Tenjin"
+            },
+            {
+              "id": "fuk-kurokawa",
+              "name": "Fukuoka Bank Head Office (Kisho Kurokawa)",
+              "category": "1975 Metabolist Brutalism",
+              "moods": [
+                "walking"
+              ],
+              "transit": "5-min walk north in Tenjin",
+              "mapsQuery": "Bank of Fukuoka Head Office Tenjin",
+              "tip": "Walk underneath the monumental cantilevered concrete mega-roof framing a sheltered public plaza.",
+              "desc": "Kisho Kurokawa’s bold 1975 granite-and-concrete Metabolist landmark creating an urban outdoor room.",
+              "area": "Tenjin"
+            },
+            {
+              "id": "fuk-art-museum",
+              "name": "Fukuoka Art Museum (Kunio Maekawa) & Fukuoka City Museum",
+              "category": "Modernist Art & Gold Seal History",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "2 Kuko subway stops to Ohorikoen (Art) or Nishijin (City)",
+              "mapsQuery": "Fukuoka Art Museum Ohori Park",
+              "tip": "Kunio Maekawa’s brick-tiled Fukuoka Art Museum sits right on Ohori Park; Fukuoka City Museum displays the 57 AD King of Na Gold Seal.",
+              "desc": "Premier art and archaeological collections housed in standout late-20th-century Japanese civic buildings.",
+              "area": "Ohori / Momochi"
+            },
+            {
+              "id": "fuk-asian-art",
+              "name": "Fukuoka Asian Art Museum",
+              "category": "Modern & Contemporary Asian Art",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "1 Kuko subway stop to Nakasu-Kawabata (7th/8th fl. Hakata Riverain)",
+              "mapsQuery": "Fukuoka Asian Art Museum",
+              "tip": "The world’s only museum dedicated systematically to modern and contemporary art from across Asia.",
+              "desc": "Collection and exhibition program centered on modern and contemporary Asian artists inside Hakata Riverain.",
+              "area": "Hakata"
+            },
+            {
+              "id": "fuk-hakata-machiya",
+              "name": "Hakata Machiya Folk Museum",
+              "category": "Meiji Merchant Townhouse & Hakata-ori Weaving",
+              "moods": [
+                "indoors",
+                "walking"
+              ],
+              "transit": "1 Kuko subway stop to Gion Sta. (across from Kushida Shrine)",
+              "mapsQuery": "Hakata Machiya Folk Museum Fukuoka",
+              "tip": "Housed in a restored Meiji-era textile weaver’s machiya townhouse with live traditional Hakata-ori silk loom demonstrations.",
+              "desc": "Preserved merchant townhouse showcasing old Hakata’s daily life, architecture, and traditional crafts.",
+              "area": "Hakata"
+            },
+            {
+              "id": "fuk-prefectural-art",
+              "name": "Fukuoka Prefectural Museum of Art",
+              "category": "Regional Modern Art & Exhibitions",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "10-min walk north of Tenjin (adjacent to Suzaki Park)",
+              "mapsQuery": "Fukuoka Prefectural Museum of Art",
+              "tip": "Focuses on modern Kyushu painters and regional graphic design.",
+              "desc": "Regional art museum set along the Naka River at the northern edge of Tenjin.",
+              "area": "Tenjin"
+            },
+            {
+              "id": "fuk-hakata-temples",
+              "name": "Hakata Old Town: Kushida Shrine, Tocho-ji & Shofuku-ji (1195)",
+              "category": "Japan’s First Zen Temple & Merchant Quarter",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "1 Kuko subway stop to Gion Sta.",
+              "mapsQuery": "Shofukuji Temple Fukuoka",
+              "tip": "Stroll the quiet temple lane linking Shofuku-ji (founded 1195 by Eisai) and Tocho-ji’s wooden Great Buddha, with the Hakata Machiya Folk Museum nearby.",
+              "desc": "Historic merchant and Zen temple district predating modern Tenjin.",
+              "area": "Hakata"
+            }
+          ]
+        },
+        {
+          "title": "2. Neighborhood Walks & Kyushu Day Trips (Flexible Point-to-Point)",
+          "subtitle": "Daimyo & Yakuin lanes outside your hotel plus 5 history-and-architecture rail trips (go any day you choose)",
+          "items": [
+            {
+              "id": "fuk-daimyo-yakuin",
+              "name": "Daimyo & Yakuin Independent Boutiques & Cafes",
+              "category": "Immediate Neighborhood",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "Steps behind Quintessa Hotel Tenjin",
+              "mapsQuery": "Daimyo Chuo Ward Fukuoka",
+              "tip": "Wander the low-rise residential lanes west of Tenjin-Nishi-dori right behind your hotel for independent boutiques, workwear, and quiet cafes.",
+              "desc": "Low-rise concrete boutiques, small studios, and relaxed neighborhood life right outside your door.",
+              "area": "Daimyo / Yakuin"
+            },
+            {
+              "id": "fuk-ohori-maizuru",
+              "name": "Ohori Park & Maizuru Park (Fukuoka Castle Ruins)",
+              "category": "Lakeside & Edo Stone Ramparts",
+              "moods": [
+                "walking"
+              ],
+              "transit": "2 Kuko subway stops to Ohorikoen",
+              "mapsQuery": "Ohori Park Fukuoka",
+              "tip": "Pair a morning circuit of the 2 km lake with the massive Edo-period stone castle walls in Maizuru Park.",
+              "desc": "Circular lakeside promenade adjoining Fukuoka Castle’s historic stone ramparts.",
+              "area": "Ohori / Maizuru"
+            },
+            {
+              "id": "fuk-nagasaki",
+              "name": "Nagasaki: Dejima, Glover Garden, Oura Church & Atomic Bomb Museum",
+              "category": "Kyushu Day Trip · ~1 hr 25 min Each Way",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "Relay Kamome from Hakata + Nishi-Kyushu Shinkansen (~1h 25m)",
+              "mapsQuery": "Dejima Nagasaki",
+              "tip": "restored 17th-century Dutch trading post Dejima, 1864 Oura Church & Glover Garden stone villas, Atomic Bomb Museum, Megane-bashi (1634), and vintage streetcars. Local food: Toruko Rice (pork tonkatsu, pilaf & spaghetti) and Fukusaya Castella.",
+              "desc": "Cross-cultural Meiji stone villas, 1600s Dutch trade history, and steep harbor streetcar neighborhoods.",
+              "area": "Nagasaki"
+            },
+            {
+              "id": "fuk-kumamoto",
+              "name": "Kumamoto: Kumamoto Castle, Prefectural Museum of Art & Suizenji Jojuen",
+              "category": "Kyushu Day Trip · ~35–40 min Each Way",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "Direct Kyushu Shinkansen (Mizuho / Sakura) from Hakata (~38 min)",
+              "mapsQuery": "Kumamoto Castle",
+              "tip": "Walk the elevated restoration skywalk above Kumamoto Castle’s massive curved stone walls, visit Kunio Maekawa’s Prefectural Museum of Art, and eat at Katsuretsu Tei (top-tier tonkatsu) or garlic-chip Kumamoto tonkotsu ramen.",
+              "desc": "Monumental samurai stone ramparts paired with Kunio Maekawa modernism and Edo stroll gardens.",
+              "area": "Kumamoto"
+            },
+            {
+              "id": "fuk-arita",
+              "name": "Arita & Okawachiyama: Kyushu Ceramic Museum & Secret Kiln Village",
+              "category": "Kyushu Day Trip · ~1 hr 15 min Each Way",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "JR Limited Express Midori from Hakata to Arita (~1h 15m) + 15-min taxi/bus",
+              "mapsQuery": "Kyushu Ceramic Museum Arita",
+              "tip": "Tour the modernist Kyushu Ceramic Museum, walk the recycled kiln-brick Tonbai-bei backstreets, and visit hidden Edo porcelain valley Okawachiyama. Local food: Saga-gyu beef steak/yakiniku or Arita chicken curry.",
+              "desc": "400 years of Japanese porcelain heritage tucked inside historic brick alleys and dramatic mountain kiln valleys.",
+              "area": "Arita / Okawachiyama"
+            },
+            {
+              "id": "fuk-mojiko",
+              "name": "Mojiko Retro / Moji Port (Kitakyushu)",
+              "category": "Kyushu Day Trip · ~50–60 min Each Way",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "JR Sonic / Kagoshima Line (~50–60 min from Hakata)",
+              "mapsQuery": "Mojiko Retro Kitakyushu",
+              "tip": "Admire the 1914 Neo-Renaissance station, preserved Meiji/Taisho red-brick port buildings, Kyushu Railway History Museum, and local baked curry.",
+              "desc": "Preserved Meiji and Taisho red-brick port architecture along the Kanmon Strait.",
+              "area": "Mojiko"
+            },
+            {
+              "id": "fuk-dazaifu",
+              "name": "Dazaifu Tenmangu & Kyushu National Museum",
+              "category": "Kyushu Half-Day · ~35 min Each Way",
+              "moods": [
+                "indoors",
+                "walking"
+              ],
+              "transit": "~35 min Nishitetsu train from Nishitetsu-Fukuoka (Tenjin) Sta.",
+              "mapsQuery": "Kyushu National Museum Dazaifu",
+              "tip": "Walk past Kengo Kuma’s woven-wood Starbucks on the shrine approach up to Kiyonori Kikutake’s striking glass-wave national museum.",
+              "desc": "Historic shrine grounds paired with Japan’s monumental fourth national museum exploring cultural exchanges across Asia.",
+              "area": "Dazaifu"
+            }
+          ]
+        },
+        {
+          "title": "3. Fukuoka Dining & Coffee",
+          "subtitle": "Pure pork, chicken, beef, crisp cabbage & specialty coffee",
+          "items": [
+            {
+              "id": "fuk-tonkotsu",
+              "name": "Hakata Shin-Shin / Ippudo Daimyo",
+              "category": "Pork-Bone Tonkotsu Ramen",
+              "moods": [
+                "evening",
+                "indoors"
+              ],
+              "transit": "4-min walk from Quintessa Hotel Tenjin",
+              "mapsQuery": "Hakata Ramen Shin-Shin Tenjin",
+              "tip": "Rich pork-bone milky broth with thin straight noodles, tender chashu pork belly, and wood-ear mushrooms. Order \"kata\" (firm) noodles.",
+              "desc": "Fukuoka’s signature silky pork-bone ramen steps from your hotel.",
+              "area": "Tenjin / Daimyo"
+            },
+            {
+              "id": "fuk-mizutaki",
+              "name": "Hakata Hanamidori / Mizutaki Nagano",
+              "category": "Rich Chicken & Greens Hot Pot",
+              "moods": [
+                "evening",
+                "indoors"
+              ],
+              "transit": "Tenjin / Nakasu-Kawabata (walkable from hotel)",
+              "mapsQuery": "Hakata Hanamidori Tenjin Fukuoka",
+              "tip": "Slow-simmered collagen-rich chicken broth served with tender bone-in chicken, cabbage, leafy greens, tofu, and ponzu/yuzu kosho.",
+              "desc": "Warming, deeply savory Fukuoka chicken-and-vegetable hot pot.",
+              "area": "Hakata"
+            },
+            {
+              "id": "fuk-yakitori",
+              "name": "Yakitori Hachibei (Tenjin / Daimyo)",
+              "category": "Butabara Pork Belly Skewers & Cabbage",
+              "moods": [
+                "evening",
+                "indoors"
+              ],
+              "transit": "5-min walk into Daimyo / Tenjin",
+              "mapsQuery": "Yakitori Hachibei Tenjin Fukuoka",
+              "tip": "Charcoal-grilled butabara pork belly skewers (Fukuoka’s signature yakitori item), chicken skewers, and unlimited crisp raw cabbage with vinegar tare.",
+              "desc": "Refined neighborhood yakitori counter centered on grilled pork belly skewers, chicken, and crisp cabbage.",
+              "area": "Tenjin / Daimyo"
+            },
+            {
+              "id": "fuk-motsunabe-gyoza",
+              "name": "Motsunabe Rakutenchi / Hakata Gion Tetsunabe",
+              "category": "Beef/Pork Hot Pot & Iron-Pan Gyoza",
+              "moods": [
+                "evening",
+                "indoors"
+              ],
+              "transit": "Tenjin (Rakutenchi) / Gion (Tetsunabe)",
+              "mapsQuery": "Motsunabe Rakutenchi Tenjin Fukuoka",
+              "tip": "Rich miso/soy beef-and-cabbage hot pot piled high with garlic chives at Rakutenchi, or sizzling iron-pan pork-and-cabbage gyoza with yuzu kosho at Hakata Gion Tetsunabe.",
+              "desc": "Classic Hakata winter comfort dishes built around beef, pork, cabbage, and chives.",
+              "area": "Hakata / Tenjin"
+            },
+            {
+              "id": "fuk-coffee",
+              "name": "Manu Coffee Daimyo / Rec Coffee Tenjin",
+              "category": "Neighborhood Espresso Bars",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "2-min walk (Manu Daimyo) / Tenjin (Rec Coffee)",
+              "mapsQuery": "Manu Coffee Daimyo Fukuoka",
+              "tip": "Relaxed neighborhood espresso bars right near your hotel for an unhurried afternoon pour-over or cortado between architectural walks.",
+              "desc": "Fukuoka’s flagship independent coffee roasters tucked into Daimyo and Tenjin.",
+              "area": "Daimyo / Tenjin"
+            }
+          ]
+        }
+      ]
+    },
+    "tokyo": {
+      "id": "tokyo",
+      "title": "Tokyo",
+      "dates": "Wed, Feb 3 – Wed, Feb 10, 2027 (7 Nights)",
+      "base": "Prince Smart Inn Ebisu (Ebisuminami 3-11-25 — 5 min to Ebisu Sta.)",
+      "sections": [
+        {
+          "title": "1. Architecture & Museums",
+          "subtitle": "Fumihiko Maki modernism, 1919 Taisho timber villas, photography, Nihonga, Kengo Kuma & 1933 Art Deco",
+          "items": [
+            {
+              "id": "tyo-hillside-tsite",
+              "name": "Hillside Terrace & Daikanyama T-Site",
+              "category": "Fumihiko Maki & Klein Dytham",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "7-min walk uphill from Prince Smart Inn Ebisu",
+              "mapsQuery": "Daikanyama T-Site Tokyo",
+              "tip": "Visit Anjin lounge on the 2nd floor of T-Site for design/photography books and quiet seating.",
+              "desc": "Fumihiko Maki’s modernist residential-commercial complex paired with Klein Dytham’s woven-T-facade Tsutaya Books compound.",
+              "area": "Daikanyama"
+            },
+            {
+              "id": "tyo-asakura",
+              "name": "Kyu Asakura House (Daikanyama)",
+              "category": "1919 Taisho Wooden Residence",
+              "moods": [
+                "indoors",
+                "walking"
+              ],
+              "transit": "8-min walk from hotel (tucked behind Hillside Terrace)",
+              "mapsQuery": "Kyu Asakura House Daikanyama Tokyo",
+              "tip": "Walk the tatami rooms overlooking the hillside moss and stroll garden.",
+              "desc": "Preserved 1919 Taisho-era cedar merchant residence and hillside strolling garden.",
+              "area": "Daikanyama"
+            },
+            {
+              "id": "tyo-top-museum",
+              "name": "Tokyo Photographic Art Museum (TOP Museum)",
+              "category": "Yebisu Garden Place",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "10-min walk via covered Ebisu Skywalk",
+              "mapsQuery": "Tokyo Photographic Art Museum",
+              "tip": "Pair with a stop at the restored red-brick Yebisu Brewery Tokyo tasting room in the same plaza.",
+              "desc": "Japan’s premier public museum dedicated exclusively to photography and visual culture.",
+              "area": "Ebisu"
+            },
+            {
+              "id": "tyo-yamatane",
+              "name": "Yamatane Museum of Art (Hiroo)",
+              "category": "Nihonga Painting Museum",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "12-min walk east from hotel",
+              "mapsQuery": "Yamatane Museum of Art Tokyo",
+              "tip": "Pair the exhibition with seasonal artisanal wagashi sweets and matcha in Cafe Tsubaki.",
+              "desc": "Intimate architectural museum specializing in modern and contemporary Nihonga (Japanese-style painting).",
+              "area": "Hiroo"
+            },
+            {
+              "id": "tyo-azabudai",
+              "name": "Azabudai Hills & teamLab Borderless",
+              "category": "Architecture & Immersive Art",
+              "moods": [
+                "indoors",
+                "walking"
+              ],
+              "transit": "Kamiyacho Station",
+              "mapsQuery": "Azabudai Hills Tokyo",
+              "tip": "Explore the landscaped complex and teamLab Borderless. Sky Lobby access and any viewing requirements are not verified for your trip.",
+              "desc": "Contemporary mixed-use district with landscaped public spaces, immersive digital art and elevated city views where access permits.",
+              "area": "Azabudai"
+            },
+            {
+              "id": "tyo-teien",
+              "name": "Tokyo Metropolitan Teien Art Museum (Meguro)",
+              "category": "1933 Art Deco Prince Asaka Residence",
+              "moods": [
+                "indoors",
+                "walking"
+              ],
+              "transit": "1 JR Yamanote stop from Ebisu to Meguro + 6-min walk",
+              "mapsQuery": "Tokyo Metropolitan Teien Art Museum",
+              "tip": "Admire the René Lalique glass relief doors and stained glass throughout the former royal residence.",
+              "desc": "1933 French Art Deco Prince Asaka residence set inside a tranquil sculpture garden.",
+              "area": "Meguro"
+            }
+          ]
+        },
+        {
+          "title": "2. Shopping & Listening Bars",
+          "subtitle": "Walkable Daikanyama/Nakameguro workshops, direct Hibiya Line denim run to Ueno, and hi-fi listening bars",
+          "items": [
+            {
+              "id": "tyo-daikanyama-denim",
+              "name": "Daikanyama & Nakameguro Menswear Walk: Hollywood Ranch Market, Nigel Cabourn The Army Gym & The Real McCoy’s / Loopwheeler",
+              "category": "Walkable From Hotel (7–15 min)",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "Sarugakucho / Daikanyama / Nakameguro Meguro River",
+              "mapsQuery": "Hollywood Ranch Market Daikanyama Tokyo",
+              "tip": "Explore Hollywood Ranch Market, Nigel Cabourn The Army Gym (Nakameguro), and The Real McCoy’s / Loopwheeler alongside the curated shop list below.",
+              "desc": "Tokyo’s highest concentration of indigo craft, military workwear, and independent menswear workshops.",
+              "area": "Daikanyama / Nakameguro"
+            },
+            {
+              "id": "tyo-ueno-denim",
+              "name": "Ueno Ameyoko Shopping: Hinoya & Americaya",
+              "category": "Direct Hibiya Line from Ebisu to Naka-Okachimachi",
+              "moods": [
+                "indoors",
+                "walking"
+              ],
+              "transit": "Direct Tokyo Metro Hibiya Line from Ebisu to Naka-Okachimachi (~32 min)",
+              "mapsQuery": "Hinoya Honten Ueno Tokyo",
+              "tip": "Zero-transfer subway ride straight to Ameyoko to browse Samurai, Oni, Burgus Plus, Momotaro, Fullcount, and FOB Factory in one concentrated block.",
+              "desc": "Legendary post-war Ameyoko denim shops stocking Japan’s premier Okayama selvedge mills.",
+              "area": "Ueno"
+            },
+            {
+              "id": "tyo-spincoaster",
+              "name": "Spincoaster Music Bar (Yoyogi / Shinjuku)",
+              "category": "Audiophile Vinyl Listening Bar",
+              "moods": [
+                "evening",
+                "indoors"
+              ],
+              "transit": "JR Yamanote Line from Ebisu to Yoyogi (~9 min)",
+              "mapsQuery": "Spincoaster Music Bar Yoyogi Tokyo",
+              "tip": "High-resolution vinyl & analog listening bar spinning nu-disco, house, jazz, and electronic records on a custom hi-fi sound system.",
+              "desc": "Audiophile vinyl bar designed around pure acoustic immersion.",
+              "area": "Yoyogi / Shinjuku"
+            },
+            {
+              "id": "tyo-bar-martha",
+              "name": "Bar Martha (Ebisu)",
+              "category": "Tannoy Speaker & Whisky Listening Bar",
+              "moods": [
+                "evening",
+                "indoors"
+              ],
+              "transit": "6-min walk from Prince Smart Inn Ebisu",
+              "mapsQuery": "Bar Martha Ebisu Tokyo",
+              "tip": "Classic Ebisu listening room anchored by vintage Tannoy speakers, thousands of LPs, and an encyclopedic single-malt whisky collection.",
+              "desc": "Intimate neighborhood hi-fi and whisky bar right around Ebisu-Nishi.",
+              "area": "Ebisu"
+            }
+          ]
+        },
+        {
+          "title": "Tokyo Clothing Stores · By Neighborhood",
+          "subtitle": "Ten additional shops for Japanese menswear, wide trousers, indigo and contemporary design",
+          "items": [
+            {
+              "id": "tyo-shop-new-01",
+              "name": "1LDK",
+              "category": "Clothing Store · Nakameguro",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "1-8-28 Kamimeguro · Nakameguro",
+              "mapsQuery": "1LDK 1-8-28 Kamimeguro Tokyo Japan",
+              "tip": "UNIVERSAL PRODUCTS and EVCON; wide cotton-cupro and drawstring-hem trousers in black and charcoal.",
+              "desc": "Flagship Nakameguro select shop for clean, architectural Japanese menswear.",
+              "area": "Nakameguro"
+            },
+            {
+              "id": "tyo-shop-new-02",
+              "name": "1LDK apartments.",
+              "category": "Clothing Store · Nakameguro",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "1-7-13 Kamimeguro · Nakameguro",
+              "mapsQuery": "1LDK apartments. 1-7-13 Kamimeguro Tokyo Japan",
+              "tip": "Curated sister store featuring relaxed, pleated domestic trousers from MY___ and LIVING CONCEPT.",
+              "desc": "Intimate sister store steps from the Meguro River specializing in relaxed domestic silhouettes.",
+              "area": "Nakameguro"
+            },
+            {
+              "id": "tyo-shop-new-03",
+              "name": "coverchord nakameguro",
+              "category": "Clothing Store · Nakameguro",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "1-16-2 Aobadai · Nakameguro",
+              "mapsQuery": "coverchord nakameguro 1-16-2 Aobadai Tokyo Japan",
+              "tip": "Functional relaxed Japanese menswear, including nonnative, AURALEE and UNUSED; articulated cuts and adjustable hems.",
+              "desc": "Standout Nakameguro menswear boutique bridging technical utility and refined Japanese tailoring.",
+              "area": "Nakameguro"
+            },
+            {
+              "id": "tyo-shop-new-04",
+              "name": "VISVIM GENERAL STORE",
+              "category": "Clothing Store · Nakameguro",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "1-22-11 Aobadai · Nakameguro",
+              "mapsQuery": "VISVIM GENERAL STORE 1-22-11 Aobadai Tokyo Japan",
+              "tip": "High-end natural-dyed cotton-linen wide trousers and hakama-inspired silhouettes.",
+              "desc": "Hiroki Nakamura’s flagship space showcasing natural-dye craft, footwear, and traditional Japanese silhouettes.",
+              "area": "Nakameguro"
+            },
+            {
+              "id": "tyo-shop-new-05",
+              "name": "OKURA",
+              "category": "Clothing Store · Daikanyama",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "20-11 Sarugakucho · Daikanyama",
+              "mapsQuery": "OKURA 20-11 Sarugakucho Tokyo Japan",
+              "tip": "Indigo-dyed cotton-linen wide trousers, sashiko hakama pants and noragi silhouettes in a traditional storehouse setting.",
+              "desc": "Housed in a traditional kura storehouse, dedicated to natural Japanese indigo and sashiko textiles.",
+              "area": "Daikanyama"
+            },
+            {
+              "id": "tyo-shop-new-06",
+              "name": "Eliminator",
+              "category": "Clothing Store · Daikanyama",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "26-13 Sarugakucho · Daikanyama",
+              "mapsQuery": "Eliminator 26-13 Sarugakucho Tokyo Japan",
+              "tip": "Architectural UK-meets-Japan tailoring; structured wide trousers in technical cotton and heavy twill.",
+              "desc": "Sharp Daikanyama menswear shop blending British subcultural tailoring with Japanese technical fabrics.",
+              "area": "Daikanyama"
+            },
+            {
+              "id": "tyo-shop-new-07",
+              "name": "Styles Daikanyama",
+              "category": "Clothing Store · Daikanyama",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "11-8 Sarugakucho · Daikanyama",
+              "mapsQuery": "Styles Daikanyama 11-8 Sarugakucho Tokyo Japan",
+              "tip": "Street-influenced wide-leg pleated chinos and relaxed work trousers, including cuts for taller frames.",
+              "desc": "Relaxed Daikanyama select shop carrying wide chinos, workwear, and sneakers.",
+              "area": "Daikanyama"
+            },
+            {
+              "id": "tyo-shop-new-08",
+              "name": "style department (STILL BY HAND Flagship)",
+              "category": "Clothing Store · Tomigaya / Shibuya",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "7-12 Kamiyamacho · Yoyogi Park / Tomigaya",
+              "mapsQuery": "style department STILL BY HAND 7-12 Kamiyamacho Tokyo Japan",
+              "tip": "Cold-weather ink-black and charcoal wide cotton-twill and cotton-cupro pleated trousers.",
+              "desc": "Quiet Tomigaya flagship showcasing understated Japanese craftsmanship and architectural trouser proportions.",
+              "area": "Shibuya / Tomigaya"
+            },
+            {
+              "id": "tyo-shop-new-09",
+              "name": "Ground Y (Shibuya PARCO)",
+              "category": "Clothing Store · Shibuya",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "15-1 Udagawacho · Shibuya PARCO",
+              "mapsQuery": "Ground Y Shibuya PARCO Tokyo Japan",
+              "tip": "Yohji Yamamoto line with black cotton-twill wide balloon and hakama-style trousers, alongside wool pieces.",
+              "desc": "Yohji Yamamoto’s genderless, monochrome label inside Shibuya PARCO.",
+              "area": "Shibuya"
+            },
+            {
+              "id": "tyo-shop-new-10",
+              "name": "KUON Flagship",
+              "category": "Clothing Store · Jingumae / Harajuku",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "2-15-10 Jingumae · Jingumae / Harajuku",
+              "mapsQuery": "KUON Flagship 2-15-10 Jingumae Tokyo Japan",
+              "tip": "Heavy cotton-cupro and sashiko-jacquard wide trousers with deep pleats and drawstring hems.",
+              "desc": "Contemporary menswear built around traditional Japanese boro, sashiko weaving, and traditional textiles.",
+              "area": "Jingumae / Harajuku"
+            }
+          ]
+        },
+        {
+          "title": "Optional Day Trip · Yokohama",
+          "subtitle": "Denimio as the anchor, paired with Meiji red-brick port warehouses and Yamate residences",
+          "items": [
+            {
+              "id": "tyo-yok-denimio",
+              "name": "Denimio · Japanese Denim Destination",
+              "category": "Shopping",
+              "moods": [
+                "indoors",
+                "walking"
+              ],
+              "transit": "~30 min Tokyu Toyoko / Minatomirai Line from Daikanyama/Nakameguro",
+              "mapsQuery": "Denimio Yokohama",
+              "tip": "Specialist Okayama selvedge denim showroom stocking Samurai, Oni, Studio D’Artisan, Momotaro, and Fullcount.",
+              "desc": "Destination showroom for Japanese selvedge denim and workwear.",
+              "area": "Yokohama"
+            },
+            {
+              "id": "tyo-yok-brick",
+              "name": "Yokohama Red Brick Warehouse & Waterfront",
+              "category": "1911–1913 Meiji Port Architecture",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "Minatomirai Line to Bashamichi or Nihon-Odori Sta.",
+              "mapsQuery": "Yokohama Red Brick Warehouse",
+              "tip": "Preserved 1911–1913 customs bond warehouses featuring original freight elevators, fire doors, and ironwork.",
+              "desc": "Historic Meiji red-brick customs warehouses anchoring Yokohama’s historic port.",
+              "area": "Yokohama"
+            },
+            {
+              "id": "tyo-yok-minato",
+              "name": "Minato Mirai Waterfront Walk",
+              "category": "Contemporary Architecture & Waterfront",
+              "moods": [
+                "walking"
+              ],
+              "transit": "Walkable from Red Brick Warehouse along Kishamichi Promenade",
+              "mapsQuery": "Minato Mirai Yokohama",
+              "tip": "Follow the Kishamichi Promenade—a converted 1911 freight rail trestle—across the harbor.",
+              "desc": "Harborfront promenade connecting Yokohama’s historic docks to Minato Mirai.",
+              "area": "Yokohama"
+            },
+            {
+              "id": "tyo-yok-yamate",
+              "name": "Yamate Historic Western Houses",
+              "category": "Meiji/Taisho Foreign Settlement Architecture",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "transit": "Minatomirai Line to Motomachi-Chukagai Sta. + bluff walk",
+              "mapsQuery": "Yamate Western Houses Yokohama",
+              "tip": "Tour Bluff No. 18, Diplomat’s House, and Berrick Hall (designed by J.H. Morgan) overlooking the port.",
+              "desc": "Hillside bluff district of preserved early-20th-century Western-style residences from Yokohama’s treaty-port era.",
+              "area": "Yokohama"
+            }
+          ]
+        },
+        {
+          "title": "3. Flexible On-the-Fly Tokyo Dining",
+          "subtitle": "Intentionally open so you can search nearby in the moment",
+          "items": []
+        }
+      ]
+    }
+  },
+  "groups": {
+    "sap-akarenga": "history",
+    "sap-hokudai": "history",
+    "sap-beer-museum": "history",
+    "sap-t38": "history",
+    "sap-hokkaido-museum": "history",
+    "sap-moerenuma": "history",
+    "sap-hill-buddha": "history",
+    "sap-hokkaido-shrine": "history",
+    "sap-hoheikan": "history",
+    "sap-otaru-banks": "daytrips",
+    "sap-otaru-temiya": "daytrips",
+    "sap-yukakyo": "bathing",
+    "sap-kuranoyu": "neighborhoods",
+    "sap-tanukikoji-denim": "shopping",
+    "sap-jingisukan": "food",
+    "sap-soup-curry": "food",
+    "sap-miso-ramen": "food",
+    "sap-otaru-food": "daytrips",
+    "fuk-acros": "history",
+    "fuk-kurokawa": "history",
+    "fuk-art-museum": "history",
+    "fuk-asian-art": "history",
+    "fuk-hakata-machiya": "history",
+    "fuk-prefectural-art": "history",
+    "fuk-hakata-temples": "history",
+    "fuk-daimyo-yakuin": "neighborhoods",
+    "fuk-ohori-maizuru": "neighborhoods",
+    "fuk-nagasaki": "daytrips",
+    "fuk-kumamoto": "daytrips",
+    "fuk-arita": "daytrips",
+    "fuk-mojiko": "daytrips",
+    "fuk-dazaifu": "daytrips",
+    "fuk-tonkotsu": "food",
+    "fuk-mizutaki": "food",
+    "fuk-yakitori": "food",
+    "fuk-motsunabe-gyoza": "food",
+    "fuk-coffee": "food",
+    "tyo-hillside-tsite": "history",
+    "tyo-asakura": "history",
+    "tyo-top-museum": "history",
+    "tyo-yamatane": "history",
+    "tyo-azabudai": "history",
+    "tyo-teien": "history",
+    "tyo-daikanyama-denim": "shopping",
+    "tyo-ueno-denim": "shopping",
+    "tyo-spincoaster": "food",
+    "tyo-bar-martha": "food",
+    "tyo-shop-new-01": "shopping",
+    "tyo-shop-new-02": "shopping",
+    "tyo-shop-new-03": "shopping",
+    "tyo-shop-new-04": "shopping",
+    "tyo-shop-new-05": "shopping",
+    "tyo-shop-new-06": "shopping",
+    "tyo-shop-new-07": "shopping",
+    "tyo-shop-new-08": "shopping",
+    "tyo-shop-new-09": "shopping",
+    "tyo-shop-new-10": "shopping",
+    "tyo-yok-denimio": "daytrips",
+    "tyo-yok-brick": "daytrips",
+    "tyo-yok-minato": "daytrips",
+    "tyo-yok-yamate": "daytrips",
+    "tyo-open-dining": "food",
+    "sap-koganeyu": "bathing",
+    "sap-hoheikyo": "bathing"
+  }
+}
