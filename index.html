@@ -15,6 +15,7 @@
   <input type="radio" name="city-tab" id="tab-radio-sapporo" class="tab-radio-input" />
   <input type="radio" name="city-tab" id="tab-radio-fukuoka" class="tab-radio-input" />
   <input type="radio" name="city-tab" id="tab-radio-tokyo" class="tab-radio-input" />
+  <input type="radio" name="city-tab" id="tab-radio-phrases" class="tab-radio-input" />
 
   <!-- Main Application Shell (Sibling to the 4 Radio Inputs) -->
   <div class="app-shell flex-1 flex flex-col pb-8 sm:pb-12">
@@ -26,14 +27,14 @@
           <!-- Compact Title Block -->
           <div class="min-w-0 flex-1">
             <h1 class="font-serif text-lg sm:text-2xl font-bold tracking-tight text-sumi leading-tight truncate">
-              Japan Winter 2027 — <span class="italic font-semibold text-indigo">Neer Lazar</span>
+              Japan Winter 2027<span class="header-traveler italic font-semibold text-indigo"> — Neer Lazar</span>
             </h1>
             <p class="text-[11px] sm:text-xs text-sumiMuted truncate">
-              Jan 21 – Feb 10, 2027 (20D/19N) · Sapporo · Fukuoka · Tokyo
+              Jan 21 – Feb 10, 2027 <span class="header-traveler">(20D/19N) · Sapporo · Fukuoka · Tokyo</span>
             </p>
           </div>
-          <button id="food-toggle" type="button" class="header-action" aria-haspopup="dialog">Food nearby</button>
-          <button id="theme-toggle" type="button" class="header-action theme-icon" aria-label="Switch to dark mode">◐</button>
+          <button id="food-toggle" type="button" class="header-action" aria-controls="food-panel" aria-expanded="false">Food nearby</button>
+          <button id="theme-toggle" type="button" class="header-action theme-icon" aria-label="Switch to dark mode">Dark</button>
         </div>
 
 
@@ -43,6 +44,7 @@
           <label for="tab-radio-sapporo" data-tab="sapporo" class="tab-label cursor-pointer"><span class="primary-tab-title">Sapporo</span><span class="primary-tab-date">Jan 22–27</span></label>
           <label for="tab-radio-fukuoka" data-tab="fukuoka" class="tab-label cursor-pointer"><span class="primary-tab-title">Fukuoka</span><span class="primary-tab-date">Jan 27 – Feb 3</span></label>
           <label for="tab-radio-tokyo" data-tab="tokyo" class="tab-label cursor-pointer"><span class="primary-tab-title">Tokyo</span><span class="primary-tab-date">Feb 3–10</span></label>
+          <label for="tab-radio-phrases" data-tab="phrases" class="tab-label cursor-pointer"><span class="primary-tab-title">Phrases</span><span class="primary-tab-date">日本語</span></label>
         </nav>
       </div>
     </header>
@@ -50,6 +52,7 @@
     <!-- Main Content Panels -->
     <main class="flex-1 max-w-5xl w-full mx-auto px-3.5 sm:px-6 py-3 sm:py-5">
 
+      <section id="food-panel" class="food-panel" hidden aria-labelledby="food-heading"><div class="food-heading"><h2 id="food-heading">Food nearby</h2><button type="button" id="food-close" class="tool-button" aria-label="Close food nearby">×</button></div><div class="food-grid" id="food-categories"><a class="tool-button food-choice" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=ramen%20near%20me">Ramen</a><a class="tool-button food-choice" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=pizza%20near%20me">Pizza</a><a class="tool-button food-choice" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=izakaya%20near%20me">Izakaya</a><a class="tool-button food-choice" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=coffee%20shop%20near%20me">Coffee</a><a class="tool-button food-choice" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=sushi%20near%20me">Sushi</a><a class="tool-button food-choice" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=soba%20or%20udon%20restaurant%20near%20me">Soba / Udon</a><a class="tool-button food-choice" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=yakitori%20near%20me">Yakitori</a><a class="tool-button food-choice" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=bakery%20near%20me">Bakery</a></div><p id="food-offline" class="food-note" hidden>Internet connection required.</p></section>
       <!-- =================================================================== -->
       <!-- PANEL 1: MASTER SCHEDULE & LOGISTICS                                -->
       <!-- =================================================================== -->
@@ -343,16 +346,12 @@
       <!-- =================================================================== -->
       <section id="panel-tokyo" class="tab-panel space-y-5 sm:space-y-6" aria-label="Tokyo Itinerary Modules"></section>
 
+      <section id="panel-phrases" class="tab-panel" aria-label="Japanese phrases"><h2 class="phrase-heading">Phrases</h2><p id="speech-status" role="status" hidden></p><div id="phrase-list"></div></section>
     </main>
   </div>
 
-  <div class="backup-controls no-print"><span id="app-status" role="status">v2.4</span><button onclick="exportGuide()">Export selections</button><label>Import saved selections<input type="file" accept="application/json,.json" onchange="importGuide(this)" hidden></label></div>
-  <dialog id="food-dialog" aria-labelledby="food-heading">
-    <div class="food-heading"><h2 id="food-heading">Food nearby</h2><button type="button" id="food-close" class="tool-button" aria-label="Close">×</button></div>
-    <div class="food-grid" id="food-categories"></div>
-    <p class="food-note">Opens Google Maps using your location. Walking times, ratings and opening hours are shown there when available.</p>
-    <p id="food-offline" class="food-note" hidden>Internet connection required for live search.</p>
-  </dialog>
+  <div class="backup-controls no-print"><span id="app-status" role="status">v2.5</span><button onclick="exportGuide()">Export selections</button><label>Import saved selections<input type="file" accept="application/json,.json" onchange="importGuide(this)" hidden></label></div>
+
   <!-- Toast Notification -->
   <div id="toast-banner" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-200 bg-sumi text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg whitespace-nowrap">
     Copied
@@ -363,6 +362,6 @@
 
   
 <script type="module">
-try { const response=await fetch('./destinations.json'); if(!response.ok) throw Error('Data unavailable'); window.GUIDE_DATA=await response.json(); await import('./features.js'); await import('./app.js'); if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(console.warn); } catch(e) { document.body.insertAdjacentHTML('afterbegin','<p role="alert">Unable to load guide. Open the deployed Vercel URL rather than the local index file.</p>'); console.error(e); }
+try { const response=await fetch('./destinations.json'); if(!response.ok) throw Error('Data unavailable'); window.GUIDE_DATA=await response.json(); await import('./features.js'); await import('./app.js'); await import('./phrases.js'); if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(console.warn); } catch(e) { document.body.insertAdjacentHTML('afterbegin','<p role="alert">Unable to load guide. Open the deployed Vercel URL rather than the local index file.</p>'); console.error(e); }
 </script></body>
 </html>

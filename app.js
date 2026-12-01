@@ -19,7 +19,7 @@
             if (raw) {
               var parsed = JSON.parse(raw);
               if (parsed && typeof parsed === 'object') {
-                if (parsed.activeTab && (parsed.activeTab === 'master' || CITIES[parsed.activeTab])) {
+                if (parsed.activeTab && (parsed.activeTab === 'master' || parsed.activeTab === 'phrases' || CITIES[parsed.activeTab])) {
                   state.activeTab = parsed.activeTab;
                 }
                 if (parsed.done && typeof parsed.done === 'object') {
@@ -201,49 +201,7 @@
             if (cityId === 'tokyo' && sec.id === 'shopping') matchingItems.sort(function(a,b){return area(a).localeCompare(area(b));});
             matchingItems.forEach(function (item) {
               if(cityId === 'tokyo' && sec.id === 'shopping' && area(item)!==lastArea){lastArea=area(item);html.push('<h4 class="area-heading">'+escapeHtml(lastArea)+'</h4>');}
-              var isDone = !!state.done[item.id];
-              var isFav = !!state.favorites[item.id];
-
-              var moodPills = item.moods.map(function (m) {
-                var labelMap = {
-                  indoors: 'Indoors',
-                  walking: 'Clear Walk',
-                  evening: 'Evening / Dining'
-                };
-                return '<span class="px-2 py-0.5 rounded-md bg-subtle text-[10px] font-medium text-sumiMuted border border-hairline">' + escapeHtml(labelMap[m] || m) + '</span>';
-              }).join('');
-
-              html.push(
-                '<article data-place="' + item.id + '" class="bg-card border border-hairline rounded-2xl p-4 sm:p-5 flex flex-col justify-between gap-3.5 transition ' + (isDone ? 'opacity-70' : '') + '">' +
-                  '<div class="space-y-2">' +
-                    '<div class="flex flex-wrap items-center justify-between gap-1.5">' +
-                      '<span class="px-2.5 py-0.5 rounded-md bg-amberLight/80 text-amber text-[11px] font-semibold">' + escapeHtml(item.category) + '</span>' +
-                      '<div class="flex items-center gap-1">' + moodPills + '</div>' +
-                    '</div>' +
-                    '<h4 class="font-serif text-lg sm:text-xl font-bold text-sumi leading-snug ' + (isDone ? 'line-through text-sumiMuted' : '') + '">' +
-                      escapeHtml(item.name) +
-                    '</h4>' +
-                    '<p class="place-description text-xs sm:text-sm text-sumiMuted leading-relaxed">' +
-                      escapeHtml(item.desc) +
-                    '</p>' +
-                    '<div class="place-notes text-xs text-sumi bg-washi border border-hairline rounded-xl px-3 py-2 leading-relaxed">' +
-                      '<span class="font-semibold text-indigo">Notes:</span> ' + escapeHtml(item.tip) +
-                    '</div>' +
-                  '</div>' +
-                  '<div class="pt-2.5 border-t border-hairline flex flex-wrap items-center justify-between gap-2">' +
-                    '<span class="place-transit text-[11px] text-sumiFaint font-medium w-full sm:w-auto">' + escapeHtml(item.transit) + '</span>' +
-                    placeMapLinks(item) +
-                    '<div class="flex flex-wrap items-center gap-1.5 ml-auto">' +
-                      '<button type="button" onclick="window.toggleFavorite(\'' + item.id + '\',\'' + cityId + '\')" class="touch-target inline-flex items-center px-3 py-1.5 rounded-xl border text-xs font-semibold cursor-pointer ' + (isFav ? 'bg-amberLight text-amber border-amber' : 'bg-washi hover:bg-subtle text-sumi border-hairline') + '">' +
-                        (isFav ? '★ Shortlisted' : '☆ Shortlist') +
-                      '</button>' +
-                      '<button type="button" onclick="window.toggleDone(\'' + item.id + '\', \'' + cityId + '\')" class="touch-target inline-flex items-center px-3 py-1.5 rounded-xl border text-xs font-semibold cursor-pointer ' + (isDone ? 'bg-cedar text-white border-cedar' : 'bg-subtle hover:bg-hairline text-sumi border-hairline') + '">' +
-                        (isDone ? 'Restore' : 'Mark visited') +
-                      '</button>' +
-                    '</div>' +
-                  '</div>' +
-                '</article>'
-              );
+              html.push('<article data-place="' + escapeHtml(item.id) + '"></article>');
             });
             html.push('</div></div>');
           });
@@ -280,7 +238,7 @@
       // Sync radio button state with JS state (CSS handles actual panel display natively)
       function syncRadioToState(tabId) {
         try {
-          if (tabId !== 'master' && !CITIES[tabId]) return;
+          if (tabId !== 'master' && tabId !== 'phrases' && !CITIES[tabId]) return;
           state.activeTab = tabId;
           saveState();
           var radio = document.getElementById('tab-radio-' + tabId);
@@ -398,7 +356,8 @@
             { id: 'tab-radio-master', tab: 'master' },
             { id: 'tab-radio-sapporo', tab: 'sapporo' },
             { id: 'tab-radio-fukuoka', tab: 'fukuoka' },
-            { id: 'tab-radio-tokyo', tab: 'tokyo' }
+            { id: 'tab-radio-tokyo', tab: 'tokyo' },
+            { id: 'tab-radio-phrases', tab: 'phrases' }
           ];
           radios.forEach(function (entry) {
             var el = document.getElementById(entry.id);
