@@ -1,0 +1,122 @@
+# Japan 2027 — Development changelog
+Updated December 1, 2026
+
+Chronological record of delivered changes and decisions. Latest delivered release: **2.5**. Keep this file beside the app code in GitHub; append each new release rather than rewriting history. A delivered ZIP is not proof that it has been deployed or that every feature works on a physical device.
+
+## HTML era — editorial drafts (2026, before PWA)
+
+| Draft | Added, changed or improved |
+|---|---|
+| Initial HTML guides | Interactive logistics and three-city planning, destination research, map links and flexible exploration. Several early iterations and Gemini revision retained as backups. |
+| 1 | Editorial mobile field guide; organized city sections and category navigation. |
+| 2 | Floating Top button; geothermal research shortlist and navigation adjustments. |
+| 3 | Compact, practical category navigation replaced oversized controls; two-column category buttons became the preferred style. |
+| 4 | Expanded Fukuoka museum research, including Asian Art Museum, Hakata Machiya Folk Museum, Kyushu National Museum and Prefectural Museum; reinforced Nagasaki full-day priority and Sapporo city focus; refined dining descriptions. |
+| 5 | Added ten Tokyo menswear stores with neighborhood addresses, fabrics and cut preferences; expanded shopping research. |
+| 6 | Refined category jumps and grouping, maps for related sites, import/export for shortlist and visited, Expedia hotel links without hotel booking numbers, expanded Sapporo and Yokohama choices. Attempted offline conversion removed Tailwind CDN but omitted complete replacement CSS. |
+| Offline Fixed | Embedded missing styling directly in HTML after Android rendering failure. No phone restart required. |
+| 7 | Removed “Follow your curiosity,” redundant Field Guide headings and other promotional phrasing; tightened spacing. |
+| 8 | Made main navigation substantial, rounded and bold with date labels; introduced two-by-two mobile layout. |
+| 9 | Corrected main navigation to one horizontal row, retaining the larger buttons. User approved this layout. Stable HTML backup. |
+
+Early draft summaries reconstructed from actual archived HTML and accessible discussion; not a complete record of every minor edit. Preserve the historical files rather than reintroducing superseded designs.
+
+## 2.0 — Installable PWA (November 24, 2026)
+**Package:** `Japan_2027_V2_Vercel.zip`
+
+- Converted ninth-draft design into separate HTML, CSS, JavaScript, JSON, manifest, service worker and application icons.
+- Enabled installation through Chrome and offline app-shell/data caching; no build framework or external database.
+- Tokyo heading simplified; replaced Nezu Museum with Azabudai Hills/teamLab Borderless; shopping taxonomy simplified in the app. Underlying older descriptions may retain original terminology.
+- Preserved existing shortlist, visits and import/export.
+- User deployed to Vercel and installed on Windows laptop and Samsung phone. The primary production URL became `https://japan2027v2vercel-app.vercel.app`.
+- Lesson: the first release deliberately looked much like HTML because the architecture changed, not the visual experience. Live offline behavior not independently confirmed.
+
+## 2.1 — Exploration and planning tools (November 24, 2026)
+**Package:** `Japan_2027_V2_1_Vercel.zip`
+
+- Added Neighborhoods, full-content Search, My Day (reorder/remove), and dark mode.
+- Added `features.js`; retained Category mode and main navigation. Area metadata was added to the database.
+- Saved day selections and theme locally on each device.
+- User deployed to the same Vercel production project; screenshot confirmed new modes appeared without reinstalling.
+- Feedback: “Neighborhoods” overflowed its button; hotel banner should link to directions.
+
+### 2.1 Codex handoff (same functional version)
+**Packages:** `Japan_2027_V2_1_Codex_Handoff.zip`, `Japan2027.zip`
+
+- Recovered original 2.1; removed private flight booking codes and their copy buttons from HTML; added HANDOFF.txt. No destination or functional changes. The earlier archive is not the sanitized copy.
+- Shorter ZIP filename supplied after download issue. User uploaded a copy and deployed successfully. This is not a new numbered release.
+
+## 2.2 — Direct hotel directions and Area label
+**Package:** `Japan2027_V2_2.zip`
+
+- Made all three hotel banners clickable Google Maps directions links; no fixed origin so Maps can use the traveler's current location.
+- Renamed Neighborhoods to Area to eliminate text overflow, keeping four exploration buttons in one row.
+- Preserved 62 destinations and storage keys; bumped cache.
+- Syntax and local asset checks reported; live mobile rendering/routing not verified at delivery.
+
+## 2.3 — Maps and Directions throughout
+**Package:** `Japan2027_V2_3.zip`
+
+- Added both Maps (location) and Directions (navigation) for all primary entries in Categories, Area, Search and My Day.
+- Added paired links for related attractions within grouped entries; shared renderer for consistency.
+- Preserved data and saved-state keys; bumped cache.
+- Simulated mobile checks reported across four modes; actual map locations/routing and live caching not independently verified.
+- Feedback: Area's dropdown felt like a legacy form. Wanted modern tappable choices and less unnecessary UI text.
+
+## 2.4 — Completion tracking, compact mode and nearby food (November 26, 2026)
+**Package:** `Japan2027_V2_4.zip`
+
+- Replaced Area dropdown with individual tappable area buttons.
+- Per-city Remaining / Visited / All / Shortlist; mark visited hides completed destinations by default; individual and city-wide restoration; no deletion of research.
+- Added compact/detailed display with expandable details, remembered city/mode/area/search/scroll, smaller theme button and version/cache status. Extended selection export to day and preferences.
+- Added Food Nearby prototype: eight category links to Google Maps near-me searches; no API keys or billing. Google handles results, not verified walking-time ranking.
+- Preserved 62 destinations and storage keys. Existing visited selections retained; default visibility switched to Remaining.
+- Simulated tests reported, but user observed food categories were not apparent and compact/detailed looked similar. Screenshot showed uneven destination-action alignment. These observations prompted 2.5.
+- Deferred GPS-based ordering and Japanese taxi addresses because verified location/address data was unavailable.
+
+## 2.5 — Sage, aligned cards and Japanese phrases (December 1, 2026)
+**Package:** `Japan2027_V2_5.zip` — latest delivered release
+
+### Added
+- Fifth primary tab, Phrases, at end of one-row navigation.
+- Ten phrases in Daily Greetings, Dining & Ordering and Casual Conversation; script, romaji, English and expandable grammar/word-by-word explanations.
+- Normal and Slow (1.0 and 0.65 rates) Japanese pronunciation through browser/device speech synthesis. Prefer local Japanese voice; no embedded sound recordings or paid TTS.
+- New required file `phrases.js`, included in service-worker cache.
+
+### Changed / fixed
+- Only Sage (default, soft muted green) and Dark (charcoal); migrate old light preference, preserve old Dark choice.
+- Removed global Compact/Detailed toggle. All destination cards compact by default, individually expandable Details.
+- Six aligned equal-sized actions in two columns in all exploration modes; individual related maps/directions retained in Details.
+- Food Nearby inline panel with eight clearly visible category links: Ramen, Pizza, Izakaya, Coffee, Sushi, Soba/Udon, Yakitori and Bakery.
+- Preserved destination data, localStorage keys, visited, favorites, My Day and view preferences. Cache version now `japan-2027-v2-5`.
+
+### Verification and open issues
+- Release HANDOFF documents syntax, asset and simulated 390px mobile DOM checks, including six-button alignment, eight food links, ten phrases and mocked speech rates. Normal localhost navigation was blocked; these were not live Vercel or physical Android tests.
+- During this changelog consolidation, all six original PWA ZIPs passed archive integrity checks; destination JSON compared byte-for-byte equal from 2.1 to 2.5. 2.5 package contains 12 files. Source confirms 19 Sapporo, 19 Fukuoka and 24 Tokyo entries. No new live testing performed.
+- 2.5 deployment not yet confirmed. Test real Japanese voice, offline speech, cache updating, actual Maps and state persistence on Samsung. Phrase text is cached; speech may require connectivity/device downloads.
+- In-app Add Phrase editor not included. Edit `phrases.js` for now. No API restaurant ranking, GPS sorting or verified Japanese taxi addresses implemented.
+- No changes to travel dates or hotel arrangements in the 2.5 release.
+
+## Version 2.6 — December 3, 2026
+- Added 19 phrases (29 total), removed duplicate entries, added natural taxi alternative and nasal G note.
+- Compact phrase rows; one expansion at a time with script, usage, breakdown and Normal/Slow playback. Slow rate reduced from 0.65 to 0.50. User confirmed Samsung speech worked in 2.5.
+- Removed separate Shortlist UI/filter; preserved legacy favorites in stored backup data only. Existing shortlist view migrates to Remaining. My Day and visited storage unchanged; five aligned destination actions.
+- Added local receipt photo wallet under Logistics, tax-free flag, date, view/delete and JSON photo export/import; no OCR/API/upload. Visit Japan Web link. No changes to trip timing.
+- iOS safe-area CSS, Apple home-screen icon and web-app metadata; keep device voice selection with Japanese language fallback. Actual Safari speech, camera, downloads, storage and offline tests pending.
+- Include master record and cumulative changelog in ZIP/GitHub; Vercel build copies allowlisted assets only. Cache bumped to v2-6. Destination JSON unchanged.
+- Verification: JS syntax, file references, build output and ZIP integrity checked. Chromium navigation blocked by administrator; no full browser or live iPhone test. See HANDOFF.txt.
+
+## Future releases — entry template
+
+### [Version] — [date]
+**Package / Git commit:**
+**Added:**
+**Changed:**
+**Fixed:**
+**Preserved / migrated:**
+**Deferred / known issues:**
+**Verified:** Distinguish source checks, simulated tests, live phone tests and user-confirmed deployment.
+**User feedback:**
+
+## Evidence and scope
+Source: archived first through ninth HTML drafts, Offline Fixed HTML, six original PWA release ZIPs, their README/HANDOFF files, and accessible conversation. Dates only recorded where established. This is a feature-level release log, not an exhaustive code diff or independent audit of every claimed test. No private booking codes or external research included.

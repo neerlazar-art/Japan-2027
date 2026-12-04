@@ -17,6 +17,32 @@ const phraseGroups = [
  ['東京が大好き。','Tokyo ga daisuki.','I love Tokyo.','Casual. The pattern is [something] + ga daisuki. Ga does not mean I; the person who likes it is understood from context.',[['Tokyo','Tokyo'],['Ga','Marks the thing that is loved or liked'],['Daisuki','Really like / love']]]
  ]}
 ];
+
+phraseGroups[0].items.push(['おはよう。','Ohayou.','Good morning (casual).','Use with friends or people you know well.',[['Ohayou','Casual morning greeting']]]);
+phraseGroups[1].items.push(
+ ['こちらをお願いします。','Kochira o onegaishimasu.','This one, please.','Point to a menu item or product.',[['Kochira','This one / this way'],['O','Object marker'],['Onegaishimasu','Please']]],
+ ['お会計お願いします。','Okaikei onegaishimasu.','Check, please.','Ask for the bill at a restaurant.',[['Okaikei','The bill'],['Onegaishimasu','Please']]],
+ ['美味しかった。','Oishikatta.','That was delicious.','Casual; add desu to be polite to staff.',[['Oishii','Delicious'],['-katta','Past ending replacing -i']]],
+ ['炭酸水','Tansansui','Sparkling water.','Add onegaishimasu when ordering.',[['Tansan','Carbonation'],['Sui','Water']]],
+ ['水一本','Mizu ippon','A bottle of water.','Add onegaishimasu when ordering; point to a bottle if needed.',[['Mizu','Water'],['Ippon','One long/cylindrical item']]],
+ ['ありがとうございました。美味しかったです。','Arigatou gozaimashita. Oishikatta desu.','Thank you very much. It was delicious.','Polite thanks after a meal.',[['Arigatou gozaimashita','Thank you for what was done'],['Oishikatta','Was delicious'],['Desu','Polite ending']]]
+);
+phraseGroups.push({title:'Shopping & Everyday',items:[
+ ['結構です。','Kekkou desu.','No, thank you.','Polite refusal in context; can also mean fine or sufficient.',[['Kekkou','Fine / sufficient'],['Desu','Polite ending']]],
+ ['これはいくらですか。','Kore wa ikura desu ka.','How much is this?','Point to the item.',[['Kore','This'],['Wa','Topic marker'],['Ikura','How much'],['Desu ka','Polite question']]],
+ ['化粧室はどこですか。','Keshoushitsu wa doko desu ka.','Where is the bathroom?','A polite way to ask. Toire wa doko desu ka is also common.',[['Keshoushitsu','Restroom'],['Wa','Topic marker'],['Doko','Where'],['Desu ka','Polite question']]]
+]},{title:'Transportation & Directions',items:[
+ ['この場所をお願いします。','Kono basho o onegaishimasu.','This place, please.','Useful when showing a map; in a taxi, koko made onegaishimasu is natural.',[['Kono','This'],['Basho','Place'],['O','Object marker'],['Onegaishimasu','Please']]],
+ ['ここまでお願いします。','Koko made onegaishimasu.','To here, please.','Show the driver a map or address.',[['Koko','Here'],['Made','As far as / to'],['Onegaishimasu','Please']]],
+ ['すみません、降ります。','Sumimasen, orimasu.','Excuse me, I’m getting off.','Useful on crowded trains.',[['Sumimasen','Excuse me'],['Orimasu','Get off / alight']]],
+ ['右折','Usetsu','Right turn.','Common formal navigation word; migi is simpler in conversation.',[['U','Right'],['Setsu','Turn']]],
+ ['左折','Sasetsu','Left turn.','Common formal navigation word; hidari is simpler in conversation.',[['Sa','Left'],['Setsu','Turn']]],
+ ['直進','Chokushin','Proceed straight.','Common in navigation; massugu is conversational.',[['Choku','Straight'],['Shin','Advance']]],
+ ['右','Migi','Right.','Useful in everyday directions.',[['Migi','Right']]],
+ ['左','Hidari','Left.','Useful in everyday directions.',[['Hidari','Left']]],
+ ['まっすぐ','Massugu','Straight ahead.','Useful in everyday directions; hold the doubled s briefly.',[['Massugu','Straight ahead']]]
+]});
+phraseGroups[2].items[2][3]+=' The particle ga may be pronounced with a nasal G in traditional Tokyo speech, rather than a separate N syllable. Both nasal and hard G occur.';
 const root=document.getElementById('phrase-list');
 const status=document.getElementById('speech-status');
 function node(tag,text,cls){const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n}
@@ -26,11 +52,20 @@ function speak(text,rate,target){
  if(!('speechSynthesis' in window)||!('SpeechSynthesisUtterance' in window)){notify('Japanese speech is not supported in this browser.');return}
  try{
   const engine=window.speechSynthesis;const voices=engine.getVoices();const jp=voices.filter(v=>/^ja(?:[-_]|$)/i.test(v.lang));
-  if(voices.length&&!jp.length){notify('Japanese voice unavailable. Enable or download a Japanese text-to-speech voice in your device settings.');return}
   const voice=jp.find(v=>v.localService)||jp[0];const utterance=new SpeechSynthesisUtterance(text);utterance.lang='ja-JP';if(voice)utterance.voice=voice;utterance.rate=rate;
   engine.cancel();notify('');utterance.onerror=e=>{if(!['canceled','interrupted'].includes(e.error))notify('Japanese playback unavailable. Check your device’s Japanese speech voice and internet connection.')};engine.speak(utterance);
  }catch{notify('Japanese playback unavailable on this device.')}
 }
-for(const group of phraseGroups){const section=node('section','','phrase-section');section.append(node('h3',group.title));for(const [ja,romaji,en,note,words] of group.items){const card=node('article','','phrase-card');const jp=node('div',ja,'phrase-ja');jp.lang='ja';card.append(jp,node('div',romaji,'phrase-romaji'),node('div',en,'phrase-en'));const actions=node('div','','phrase-actions');const playbackStatus=node('p','','phrase-playback-status');playbackStatus.hidden=true;playbackStatus.setAttribute('role','status');for(const [label,rate] of [['▶ Normal',1],['▶ Slow',0.65]]){const button=node('button',label,'tool-button');button.type='button';button.setAttribute('aria-label',label.replace('▶ ','')+' pronunciation: '+romaji);button.onclick=()=>speak(ja,rate,playbackStatus);actions.append(button)}card.append(actions,playbackStatus);const detail=node('details','','phrase-detail');detail.append(node('summary','Details'));const dl=node('dl');for(const [word,meaning] of words){dl.append(node('dt',word),node('dd',meaning))}detail.append(dl,node('p',note));card.append(detail);section.append(card)}root.append(section)}
-// Stop playback on a tab switch so phrases do not speak over the travel guide.
+
+let openPhrase=null;
+for(const group of phraseGroups){
+ const section=node('section','','phrase-section');section.append(node('h3',group.title));
+ for(const [ja,romaji,en,note,words] of group.items){
+  const card=node('article','','phrase-card phrase-compact');const trigger=node('button','','phrase-trigger');trigger.type='button';trigger.setAttribute('aria-expanded','false');const labels=node('span','','phrase-labels');labels.append(node('span',en,'phrase-en'),node('span',romaji,'phrase-romaji'));const chevron=node('span','▾','phrase-chevron');trigger.append(labels,chevron);card.append(trigger);
+  const detail=node('div','','phrase-expanded');detail.hidden=true;const jp=node('div',ja,'phrase-ja');jp.lang='ja';detail.append(jp);const actions=node('div','','phrase-actions');const playbackStatus=node('p','','phrase-playback-status');playbackStatus.hidden=true;playbackStatus.setAttribute('role','status');
+  for(const [label,rate] of [['▶ Normal',1],['▶ Slow',0.5]]){const b=node('button',label,'tool-button');b.type='button';b.setAttribute('aria-label',label.replace('▶ ','')+' pronunciation: '+romaji);b.onclick=()=>speak(ja,rate,playbackStatus);actions.append(b)}
+  const explanation=node('div','','phrase-detail');const dl=node('dl');for(const [word,meaning] of words)dl.append(node('dt',word),node('dd',meaning));explanation.append(dl,node('p',note));detail.append(actions,playbackStatus,explanation);card.append(detail);
+  const close=()=>{detail.hidden=true;trigger.setAttribute('aria-expanded','false');chevron.textContent='▾';};trigger.onclick=()=>{const wasOpen=!detail.hidden;if(openPhrase)openPhrase();openPhrase=null;if('speechSynthesis' in window)window.speechSynthesis.cancel();if(!wasOpen){detail.hidden=false;trigger.setAttribute('aria-expanded','true');chevron.textContent='▴';openPhrase=close;}};section.append(card);
+ }root.append(section);
+}
 document.querySelectorAll('input[name="city-tab"]').forEach(r=>r.addEventListener('change',()=>{if(r.checked&&r.id!=='tab-radio-phrases'&&'speechSynthesis' in window)window.speechSynthesis.cancel()}));

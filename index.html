@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
   <title>Japan Winter 2027 — Neer Lazar · Mobile Field Guide</title>
 
   
 
-<link rel="stylesheet" href="./styles.css"><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#233D55"></head>
+<link rel="stylesheet" href="./styles.css"><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#496653"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="./icon-192.png"></head>
 <body class="bg-washi text-sumi min-h-screen flex flex-col">
 
   <!-- Top-Level Sibling Radio Inputs for Zero-JS Native Tab Switching -->
@@ -243,6 +243,7 @@
           </div>
         </div>
 
+        <section class="receipt-wallet" aria-labelledby="receipt-heading"><div class="receipt-head"><h2 id="receipt-heading">Receipts</h2><button id="receipt-open" class="tool-button" type="button" aria-expanded="false" aria-controls="receipt-body">Open ▾</button></div><div id="receipt-body" hidden><div class="receipt-actions"><label class="tool-button receipt-upload">Photograph receipt<input id="receipt-camera" type="file" accept="image/*" capture="environment"></label><label class="tool-button receipt-upload">Choose photo<input id="receipt-file" type="file" accept="image/*"></label><button class="tool-button" type="button" id="receipt-export">Export receipts</button><label class="tool-button receipt-upload">Import backup<input id="receipt-import" type="file" accept="application/json,.json"></label></div><p id="receipt-status" role="status"></p><div id="receipt-list"></div><p class="receipt-note">Stored on this device. Export a backup before changing phones or clearing browser data. Keep original receipts and official tax-free records.</p><a href="https://www.vjw.digital.go.jp/" target="_blank" rel="noopener noreferrer">Visit Japan Web ↗</a></div></section>
         <!-- Transit & Pass Strategy Box -->
         <div class="bg-card border border-hairline rounded-2xl p-4 sm:p-6 space-y-4">
           <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b border-hairline pb-3">
@@ -350,7 +351,7 @@
     </main>
   </div>
 
-  <div class="backup-controls no-print"><span id="app-status" role="status">v2.5</span><button onclick="exportGuide()">Export selections</button><label>Import saved selections<input type="file" accept="application/json,.json" onchange="importGuide(this)" hidden></label></div>
+  <div class="backup-controls no-print"><span id="app-status" role="status">v2.6</span><button onclick="exportGuide()">Export selections</button><label>Import saved selections<input type="file" accept="application/json,.json" onchange="importGuide(this)" hidden></label></div>
 
   <!-- Toast Notification -->
   <div id="toast-banner" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-200 bg-sumi text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg whitespace-nowrap">
@@ -362,6 +363,6 @@
 
   
 <script type="module">
-try { const response=await fetch('./destinations.json'); if(!response.ok) throw Error('Data unavailable'); window.GUIDE_DATA=await response.json(); await import('./features.js'); await import('./app.js'); await import('./phrases.js'); if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(console.warn); } catch(e) { document.body.insertAdjacentHTML('afterbegin','<p role="alert">Unable to load guide. Open the deployed Vercel URL rather than the local index file.</p>'); console.error(e); }
+try { const response=await fetch('./destinations.json'); if(!response.ok) throw Error('Data unavailable'); window.GUIDE_DATA=await response.json(); await import('./features.js'); await import('./app.js'); await import('./phrases.js'); await import('./receipts.js'); if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(console.warn); } catch(e) { document.body.insertAdjacentHTML('afterbegin','<p role="alert">Unable to load guide. Open the deployed Vercel URL rather than the local index file.</p>'); console.error(e); }
 </script></body>
 </html>

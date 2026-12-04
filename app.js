@@ -32,6 +32,7 @@
                   if (parsed.views.sapporo) state.views.sapporo = parsed.views.sapporo;
                   if (parsed.views.fukuoka) state.views.fukuoka = parsed.views.fukuoka;
                   if (parsed.views.tokyo) state.views.tokyo = parsed.views.tokyo;
+                  Object.keys(state.views).forEach(function(id){if(!['unvisited','visited','all'].includes(state.views[id]))state.views[id]='unvisited';});
                 }
               }
             }
@@ -40,7 +41,7 @@
       }
 
       window.exportGuide=function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({favorites:state.favorites,done:state.done,tools:window.guideExportTools&&window.guideExportTools()})],{type:'application/json'}));a.download='japan-2027-selections.json';a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);};
-      window.importGuide=async function(input){try{var x=JSON.parse(await input.files[0].text());if(!x.favorites||!x.done)throw Error();['favorites','done'].forEach(function(k){Object.keys(x[k]).forEach(function(id){if(typeof x[k][id]==='boolean')state[k][id]=x[k][id];});});if(x.tools&&window.guideImportTools)window.guideImportTools(x.tools);saveState();Object.keys(CITIES).forEach(renderCity);showToast('Selections imported');}catch(e){showToast('Invalid selection file');}input.value='';};
+      window.importGuide=async function(input){try{var x=JSON.parse(await input.files[0].text());if(!x.done||typeof x.done!=='object')throw Error();['favorites','done'].forEach(function(k){Object.keys(x[k]||{}).forEach(function(id){if(typeof x[k][id]==='boolean')state[k][id]=x[k][id];});});if(x.tools&&window.guideImportTools)window.guideImportTools(x.tools);saveState();Object.keys(CITIES).forEach(renderCity);showToast('Selections imported');}catch(e){showToast('Invalid selection file');}input.value='';};
       function saveState() {
         try {
           if (typeof window !== 'undefined' && window.localStorage) {
@@ -222,13 +223,11 @@
 
       function matchesView(item, view) {
         if (view === 'visited') return !!state.done[item.id];
-        if (view === 'favorites') return !!state.favorites[item.id] && !state.done[item.id];
         return view === 'all' || !state.done[item.id];
       }
       window.guideState = {
         view: function(id){return state.views[id] || 'unvisited';},
         done: function(id){return !!state.done[id];},
-        favorite: function(id){return !!state.favorites[id];},
         matches: function(item,id){return matchesView(item, state.views[id] || 'unvisited');},
         setView: function(id,view){state.views[id]=view;saveState();renderCity(id);},
         restoreAll: function(id){if(!confirm('Restore all visited destinations in '+CITIES[id].title+'?'))return; CITIES[id].sections.forEach(function(s){s.items.forEach(function(i){delete state.done[i.id];});});saveState();renderCity(id);showToast('Visited destinations restored');},
@@ -257,14 +256,6 @@
         } catch (e) {}
       };
 
-      window.showGuideShortlist = function (cityId) {
-        try {
-          state.views[cityId] = 'favorites';
-          saveState();
-          renderCity(cityId);
-          window.jumpGuide(null, cityId + '-all');
-        } catch (e) {}
-      };
 
       window.showGuideUnvisited = function (cityId) {
         try {
@@ -286,19 +277,6 @@
 
       window.guideTop = function () { window.scrollTo({top:0,behavior:'smooth'}); };
 
-      window.toggleFavorite = function (itemId, cityId) {
-        try {
-          if (state.favorites[itemId]) {
-            delete state.favorites[itemId];
-            showToast('Removed from shortlist');
-          } else {
-            state.favorites[itemId] = true;
-            showToast('Added to shortlist');
-          }
-          saveState();
-          if (cityId && CITIES[cityId]) rerenderAtPosition(cityId);
-        } catch (e) {}
-      };
 
       window.toggleDone = function (itemId, cityId) {
         try {
