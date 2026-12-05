@@ -1,7 +1,7 @@
 # Japan 2027 — Development changelog
-Updated December 1, 2026
+Updated December 4, 2026
 
-Chronological record of delivered changes and decisions. Latest delivered release: **2.5**. Keep this file beside the app code in GitHub; append each new release rather than rewriting history. A delivered ZIP is not proof that it has been deployed or that every feature works on a physical device.
+Chronological record of delivered changes and decisions. Latest delivered release: **2.6**. Keep this file beside the app code in GitHub; append each new release rather than rewriting history. A delivered ZIP is not proof that it has been deployed or that every feature works on a physical device.
 
 ## HTML era — editorial drafts (2026, before PWA)
 
@@ -120,3 +120,13 @@ Early draft summaries reconstructed from actual archived HTML and accessible dis
 
 ## Evidence and scope
 Source: archived first through ninth HTML drafts, Offline Fixed HTML, six original PWA release ZIPs, their README/HANDOFF files, and accessible conversation. Dates only recorded where established. This is a feature-level release log, not an exhaustive code diff or independent audit of every claimed test. No private booking codes or external research included.
+
+
+## December 4, 2026 — handoff for pending 2.7
+- User reports iPhone home-screen installation succeeded and Japanese audio sounds great; other iPhone features not confirmed.
+- User has transferred to digital Suica on iPhone. Remove every reference to physical Suica and cash reloading; do not add Apple Wallet instructions, reminders or benefits.
+- Change slow Japanese TTS rate from 0.50 to 0.40; keep normal at 1.0 and the existing voice selection. Test actual iPhone behavior.
+- These are pending changes, not a delivered 2.7 release. Use actual 2.6 ZIP as source; preserve existing app data and design.
+
+## 2.7 — December 5, 2026
+Delivered ZIP: Japan2027_V2_7.zip. Collapsed destination actions, single expanded card/details, compact controls and headings, stronger tabs, Area labels, chronological logistics, digital Suica, Relwen correction, Tools Infinity and seven context additions. Otoya preference, 0.40 slow, experimental silent-mode playback. Preserved IDs and storage keys. Syntax/build/archive checks only; physical iPhone testing and deployment pending.

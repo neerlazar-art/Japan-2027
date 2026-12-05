@@ -58,42 +58,15 @@
       <!-- =================================================================== -->
       <section id="panel-master" class="tab-panel space-y-3.5 sm:space-y-5" aria-label="Master Schedule and Logistics">
 
-        <!-- 4 Compact KPI Summary Cards -->
-        <div class="grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-3">
-          <div class="bg-card border border-hairline rounded-xl p-2.5 sm:p-3.5">
-            <div class="text-[10px] font-semibold uppercase tracking-wider text-sumiFaint">Flights</div>
-            <div class="font-serif text-base sm:text-lg font-bold text-sumi leading-snug">4 Legs Ticketed</div>
-            <div class="font-mono text-[10px] sm:text-xs text-sumiMuted mt-0.5">Japan Airlines</div>
-          </div>
-
-          <div class="bg-card border border-hairline rounded-xl p-2.5 sm:p-3.5">
-            <div class="text-[10px] font-semibold uppercase tracking-wider text-sumiFaint">Hotels</div>
-            <div class="font-serif text-base sm:text-lg font-bold text-sumi leading-snug">19 Nights Set</div>
-            <div class="text-[10px] sm:text-xs text-sumiMuted mt-0.5">5 Sapporo · 7 Fukuoka · 7 Tokyo</div>
-          </div>
-
-          <div class="bg-amberLight/60 border border-amber/30 rounded-xl p-2.5 sm:p-3.5">
-            <div class="text-[10px] font-semibold uppercase tracking-wider text-amber">Jan 2–3 Action</div>
-            <div class="font-serif text-base sm:text-lg font-bold text-sumi leading-snug">Smart EX Green</div>
-            <div class="text-[10px] sm:text-xs text-sumiMuted mt-0.5 leading-tight">EX Hayatoku-3 ¥24,320 · Opens Jan 2, 8 PM EST</div>
-          </div>
-
-          <div class="bg-card border border-hairline rounded-xl p-2.5 sm:p-3.5">
-            <div class="text-[10px] font-semibold uppercase tracking-wider text-cedar">Transit &amp; Bag</div>
-            <div class="font-serif text-base sm:text-lg font-bold text-sumi leading-snug">Physical Suica</div>
-            <div class="text-[10px] sm:text-xs text-sumiMuted mt-0.5 leading-tight">All 3 cities + Feb 10 Ginza locker</div>
-          </div>
-
-        </div>
-
         <!-- Master Schedule Container -->
         <div class="bg-card border border-hairline rounded-2xl overflow-hidden">
           <div class="px-3.5 sm:px-5 py-3 border-b border-hairline flex flex-wrap items-center justify-between gap-2">
-            <h2 class="font-serif text-lg sm:text-xl font-bold text-sumi">Master Schedule (Jan 21 – Feb 10, 2027)</h2>
+            <h2 class="font-serif text-lg sm:text-xl font-bold text-sumi">Master Schedule (Jan 2 – Feb 10, 2027)</h2>
             
           </div>
 
           <div id="master-schedule-list" class="divide-y divide-hairline">
+            <div class="p-4 space-y-1"><div class="text-xs font-semibold text-sumi">Jan 2, 8 PM EST / Jan 3, 10 AM JST</div><div class="font-serif text-base font-bold text-sumi">Book Feb 3 Shinkansen</div><p class="text-xs text-sumiMuted">Hakata → Shinagawa · Nozomi Green Car · EX Hayatoku-3 · planned fare ¥24,320 · Seat D, cars 8–10 for Fuji. Booking window and fare subject to confirmation.</p><a class="place-map-button" href="https://smart-ex.jp/en/" target="_blank" rel="noopener noreferrer">Smart EX ↗</a></div>
             <!-- Row 1 -->
             <div class="p-4 sm:px-5 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-card hover:bg-washi/60 transition">
               <div class="space-y-1 min-w-0 flex-1">
@@ -184,7 +157,7 @@
                   <span class="font-mono text-xs text-sumiMuted">~10:00 → 15:15</span>
                 </div>
                 <div class="font-serif text-base sm:text-lg font-bold text-sumi">Hakata → Shinagawa · Nozomi Green Car</div>
-                <p class="text-xs text-sumiMuted">Smart EX <strong class="text-sumi">EX Hayatoku-3</strong> (¥24,320 vs. ¥31,070 walk-up) · Pick <strong class="text-sumi">Seat D (Cars 8–10)</strong> for Mt. Fuji · Book Jan 2 at 8:00 PM EST (Jan 3, 10:00 AM JST); Yamanote Line 3 stops to Ebisu</p>
+                <p class="text-xs text-sumiMuted">Smart EX <strong class="text-sumi">EX Hayatoku-3</strong> (¥24,320 vs. ¥31,070 walk-up) · Pick <strong class="text-sumi">Seat D (Cars 8–10)</strong> for Mt. Fuji; Yamanote Line 3 stops to Ebisu</p>
               </div>
               <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
                 <span class="px-3 py-1.5 rounded-xl bg-white border border-amber/30 font-mono text-xs text-amber font-semibold">Book Jan 2/3</span>
@@ -249,7 +222,7 @@
           <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b border-hairline pb-3">
             <div>
               <span class="text-[11px] font-semibold uppercase tracking-wider text-indigo">Transit &amp; Pass Strategy</span>
-              <h3 class="font-serif text-xl sm:text-2xl font-bold text-sumi">Physical Suica + Smart EX Beats Any JR Pass</h3>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-sumi">Point-to-Point Rail Tickets</h3>
             </div>
             <span class="self-start sm:self-auto font-mono text-xs px-2.5 py-1 rounded-lg bg-subtle border border-hairline text-sumiMuted">
               Saves ~¥25,000+ vs. 7-Day JR Pass
@@ -258,21 +231,14 @@
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs sm:text-sm">
             <div class="p-4 rounded-xl bg-washi border border-hairline space-y-1.5">
-              <div class="font-semibold text-sumi">1. Physical Suica Card &amp; Point-to-Point Tickets</div>
+              <div class="font-semibold text-sumi">1. Point-to-Point Tickets</div>
               <p class="text-sumiMuted text-xs leading-relaxed">
-                Tap your physical Suica across Hokkaido, Kyushu, and Tokyo—including JR Rapid Airport to Sapporo/Otaru, subways, Mojiko, and station lockers. For Kyushu day trips (Nagasaki, Kumamoto, Arita), buy individual tickets (or grab a 5-day JR Northern Kyushu Pass for ¥15,000 if doing 3+ trips).
+                For Kyushu day trips (Nagasaki, Kumamoto, Arita), buy individual tickets (or grab a 5-day JR Northern Kyushu Pass for ¥15,000 if doing 3+ trips).
               </p>
             </div>
 
             <div class="p-4 rounded-xl bg-washi border border-hairline space-y-1.5">
-              <div class="font-semibold text-sumi">2. Smart EX Hayatoku-3 Green Car</div>
-              <p class="text-sumiMuted text-xs leading-relaxed">
-                Your only long-distance rail leg is <strong>Hakata → Shinagawa on Feb 3</strong>. Book <span class="font-mono text-sumi">EX Hayatoku-3</span> on Jan 2 (8:00 PM EST) for <span class="font-mono text-sumi">¥24,320</span> (vs. ¥31,070 walk-up) and choose <strong>Seat D (Cars 8–10)</strong> for Mount Fuji.
-              </p>
-            </div>
-
-            <div class="p-4 rounded-xl bg-washi border border-hairline space-y-1.5">
-              <div class="font-semibold text-sumi">3. Feb 10 Higashi-Ginza Locker Run</div>
+              <div class="font-semibold text-sumi">2. Feb 10 Higashi-Ginza Locker Run</div>
               <p class="text-sumiMuted text-xs leading-relaxed">
                 Prince Smart Inn Ebisu has no post-checkout luggage storage. Take the direct Hibiya Line to <strong>Higashi-ginza Sta.</strong> or walk onward to <strong>Takaracho Sta.</strong> (not Ginza Sta.), stash your carry-on in a Suica locker, and catch one direct train signed <em>Haneda Airport</em> (~25–30 min).
               </p>
@@ -297,7 +263,7 @@
               <div class="font-semibold text-sumi">1. Tops &amp; Outer Layers</div>
               <ul class="text-sumiMuted text-xs leading-relaxed space-y-1 list-disc pl-4">
                 <li><strong class="text-sumi">Alpha Industries M-65 (Large)</strong></li>
-                <li><strong class="text-sumi">Charcoal Relwen Sweater</strong> (50/50 wool-poly, jersey-lined)</li>
+                <li><strong class="text-sumi">Charcoal Relwen Sweater</strong> (50/50 wool-acrylic, jersey-lined)</li>
                 <li><strong class="text-sumi">Navy Birdseye Dobby Relwen Shacket</strong></li>
                 <li><strong class="text-sumi">Sugar Cane Dark Gray Button-Down</strong></li>
                 <li><strong class="text-sumi">Buzz Rickson Sailor Work Shirt</strong> (blue buttons)</li>
@@ -325,7 +291,7 @@
                 <li><strong class="text-sumi">Contact Lenses + Spare Pair of Glasses</strong></li>
                 <li><strong class="text-sumi">Shaving Machine &amp; Toiletries</strong></li>
                 <li><strong class="text-sumi">Chargers / Cables / Power Bank</strong></li>
-                <li><strong class="text-sumi">Passport &amp; Physical Suica Card</strong></li>
+                <li><strong class="text-sumi">Passport</strong></li>
               </ul>
             </div>
           </div>
@@ -351,7 +317,7 @@
     </main>
   </div>
 
-  <div class="backup-controls no-print"><span id="app-status" role="status">v2.6</span><button onclick="exportGuide()">Export selections</button><label>Import saved selections<input type="file" accept="application/json,.json" onchange="importGuide(this)" hidden></label></div>
+  <div class="backup-controls no-print"><span id="app-status" role="status">v2.7</span><button onclick="exportGuide()">Export selections</button><label>Import saved selections<input type="file" accept="application/json,.json" onchange="importGuide(this)" hidden></label></div>
 
   <!-- Toast Notification -->
   <div id="toast-banner" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-200 bg-sumi text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg whitespace-nowrap">

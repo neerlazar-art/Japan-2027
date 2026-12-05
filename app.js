@@ -96,7 +96,7 @@
       }
 
       var extraMaps = {"sap-akarenga": ["Sapporo Clock Tower"], "sap-hokudai": ["Hokkaido University Botanic Garden"], "sap-hokkaido-museum": ["Hokkaido Museum"], "sap-otaru-banks": ["Otaru Art Base", "Former Mitsui Bank Otaru", "Otaru Stained Glass Museum"], "sap-otaru-temiya": ["Otaru North Canal"], "sap-jingisukan": ["Sapporo Beer Garden"], "sap-soup-curry": ["Soup Curry GARAKU Sapporo"], "sap-miso-ramen": ["Menya Saimi Sapporo", "Ramen Shingen Sapporo"], "sap-otaru-food": ["Kitaichi Hall Otaru"], "fuk-art-museum": ["Fukuoka City Museum"], "fuk-nagasaki": ["Dejima Nagasaki", "Glover Garden", "Oura Church", "Nagasaki Atomic Bomb Museum", "Megane Bridge Nagasaki"], "fuk-kumamoto": ["Kumamoto Prefectural Museum of Art", "Suizenji Jojuen"], "fuk-arita": ["Kyushu Ceramic Museum", "Okawachiyama"], "fuk-dazaifu": ["Dazaifu Tenmangu"], "fuk-tonkotsu": ["Ippudo Daimyo"], "fuk-mizutaki": ["Mizutaki Nagano"], "fuk-motsunabe-gyoza": ["Hakata Gion Tetsunabe"], "fuk-coffee": ["REC Coffee Tenjin"], "tyo-daikanyama-denim": ["Hollywood Ranch Market", "Nigel Cabourn Army Gym Nakameguro", "The Real McCoy’s Tokyo", "Loopwheeler Tokyo"], "tyo-ueno-denim": ["Hinoya Ueno", "Americaya Ueno"], "tyo-hillside-tsite": ["Hillside Terrace Daikanyama Tokyo"], "tyo-yok-yamate": ["Bluff No. 18 Yokohama", "Diplomat’s House Yokohama", "Berrick Hall Yokohama"], "sap-moerenuma": ["Moerenuma Park Sapporo", "Glass Pyramid HIDAMARI Sapporo"], "sap-hokkaido-shrine": ["Maruyama Park Sapporo"], "sap-hoheikan": ["Nakajima Park Sapporo"], "sap-tanukikoji-denim": ["Tanukikoji Shopping Street Sapporo", "Chikaho Underground Walkway Sapporo"], "fuk-acros": ["Tenjin Central Park Fukuoka"], "fuk-hakata-temples": ["Kushida Shrine Fukuoka", "Tochoji Temple Fukuoka"], "fuk-daimyo-yakuin": ["Yakuin Fukuoka"], "fuk-ohori-maizuru": ["Maizuru Park Fukuoka", "Fukuoka Castle Ruins"], "tyo-azabudai": ["teamLab Borderless Azabudai Hills Tokyo"], "tyo-yok-brick": ["Yokohama Red Brick Warehouse waterfront"]};
-      function area(i){var n=Number(i.id.slice(-2));if(i.id==='tyo-ueno-denim')return 'Ueno';if(i.id==='tyo-daikanyama-denim')return 'Daikanyama / Nakameguro';return n<=4?'Nakameguro':n<=7?'Daikanyama':n<=9?'Shibuya / Tomigaya':'Jingumae / Harajuku';}
+      function area(i){if(i.id==='tyo-tools-infinity')return 'Jingumae / Harajuku';var n=Number(i.id.slice(-2));if(i.id==='tyo-ueno-denim')return 'Ueno';if(i.id==='tyo-daikanyama-denim')return 'Daikanyama / Nakameguro';return n<=4?'Nakameguro':n<=7?'Daikanyama':n<=9?'Shibuya / Tomigaya':'Jingumae / Harajuku';}
       var hotelDestinations = {
         sapporo: 'Richmond Hotel Sapporo Ekimae, Sapporo, Japan',
         fukuoka: 'Quintessa Hotel Fukuoka Tenjin Comic & Books, Fukuoka, Japan',
@@ -129,7 +129,7 @@
           var navGroups = [
             { id: 'all', label: 'Everything', sub: 'All places', tone: 'ink' },
             { id: 'history', label: 'Museums & Architecture', sub: 'Art, design and history', tone: 'clay' },
-            { id: 'neighborhoods', label: 'Neighborhoods', sub: 'Streets and local life', tone: 'sand' },
+            { id: 'neighborhoods', label: 'Areas', sub: 'Streets and local life', tone: 'sand' },
             { id: 'shopping', label: 'Shopping', sub: 'Clothing & stores', tone: 'ink' },
             { id: 'food', label: 'Food & Drink', sub: 'Restaurants & coffee', tone: 'clay' },
             { id: 'bathing', label: 'Geothermal Onsen', sub: 'Natural hot spring water', tone: 'mist' },
@@ -189,9 +189,9 @@
             if (matchingItems.length === 0) return;
             totalVisibleItems += matchingItems.length;
 
-            html.push('<div id="' + cityId + '-' + sec.id + '" class="space-y-3 editorial-group">');
+            html.push('<div id="' + cityId + '-' + sec.id + '" class="space-y-3 editorial-group group-' + sec.id + '">');
             html.push(
-              '<div class="border-b border-hairline pb-2">' +
+              '<div class="category-heading">' +
                 '<h3 class="font-serif text-xl sm:text-2xl font-bold text-sumi">' + escapeHtml(sec.title) + '</h3>' +
                 
               '</div>'

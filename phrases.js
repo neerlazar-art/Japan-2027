@@ -52,8 +52,8 @@ function speak(text,rate,target){
  if(!('speechSynthesis' in window)||!('SpeechSynthesisUtterance' in window)){notify('Japanese speech is not supported in this browser.');return}
  try{
   const engine=window.speechSynthesis;const voices=engine.getVoices();const jp=voices.filter(v=>/^ja(?:[-_]|$)/i.test(v.lang));
-  const voice=jp.find(v=>v.localService)||jp[0];const utterance=new SpeechSynthesisUtterance(text);utterance.lang='ja-JP';if(voice)utterance.voice=voice;utterance.rate=rate;
-  engine.cancel();notify('');utterance.onerror=e=>{if(!['canceled','interrupted'].includes(e.error))notify('Japanese playback unavailable. Check your device’s Japanese speech voice and internet connection.')};engine.speak(utterance);
+  const voice=jp.find(v=>/otoya/i.test(v.name+' '+v.voiceURI))||jp.find(v=>v.localService)||jp[0];const utterance=new SpeechSynthesisUtterance(text);utterance.lang='ja-JP';if(voice)utterance.voice=voice;utterance.rate=rate;
+  try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){} engine.cancel();notify('');utterance.onerror=e=>{if(!['canceled','interrupted'].includes(e.error))notify('Japanese playback unavailable. Check your device’s Japanese speech voice and internet connection.')};engine.speak(utterance);
  }catch{notify('Japanese playback unavailable on this device.')}
 }
 
@@ -63,7 +63,7 @@ for(const group of phraseGroups){
  for(const [ja,romaji,en,note,words] of group.items){
   const card=node('article','','phrase-card phrase-compact');const trigger=node('button','','phrase-trigger');trigger.type='button';trigger.setAttribute('aria-expanded','false');const labels=node('span','','phrase-labels');labels.append(node('span',en,'phrase-en'),node('span',romaji,'phrase-romaji'));const chevron=node('span','▾','phrase-chevron');trigger.append(labels,chevron);card.append(trigger);
   const detail=node('div','','phrase-expanded');detail.hidden=true;const jp=node('div',ja,'phrase-ja');jp.lang='ja';detail.append(jp);const actions=node('div','','phrase-actions');const playbackStatus=node('p','','phrase-playback-status');playbackStatus.hidden=true;playbackStatus.setAttribute('role','status');
-  for(const [label,rate] of [['▶ Normal',1],['▶ Slow',0.5]]){const b=node('button',label,'tool-button');b.type='button';b.setAttribute('aria-label',label.replace('▶ ','')+' pronunciation: '+romaji);b.onclick=()=>speak(ja,rate,playbackStatus);actions.append(b)}
+  for(const [label,rate] of [['▶ Normal',1],['▶ Slow',0.4]]){const b=node('button',label,'tool-button');b.type='button';b.setAttribute('aria-label',label.replace('▶ ','')+' pronunciation: '+romaji);b.onclick=()=>speak(ja,rate,playbackStatus);actions.append(b)}
   const explanation=node('div','','phrase-detail');const dl=node('dl');for(const [word,meaning] of words)dl.append(node('dt',word),node('dd',meaning));explanation.append(dl,node('p',note));detail.append(actions,playbackStatus,explanation);card.append(detail);
   const close=()=>{detail.hidden=true;trigger.setAttribute('aria-expanded','false');chevron.textContent='▾';};trigger.onclick=()=>{const wasOpen=!detail.hidden;if(openPhrase)openPhrase();openPhrase=null;if('speechSynthesis' in window)window.speechSynthesis.cancel();if(!wasOpen){detail.hidden=false;trigger.setAttribute('aria-expanded','true');chevron.textContent='▴';openPhrase=close;}};section.append(card);
  }root.append(section);

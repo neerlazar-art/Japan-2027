@@ -1,5 +1,5 @@
 # Japan 2027 — Master project record
-Updated December 3, 2026 | Latest delivered release: 2.6
+Updated December 3, 2026 | Latest delivered release: 2.7
 
 ## Start here
 Continue the existing Japan travel plan and personal PWA; do not reconstruct it from scratch. Use `Japan2027_V2_6.zip` as the current delivered source, and `CHANGELOG.md` for release history. The ZIP contains the full destination database, logistics, phrases and application code. Traveler confirmed 2.5 works on Samsung, including Japanese voice; 2.6 is not yet deployed. No fresh travel research was performed for this record.
@@ -26,7 +26,7 @@ Hotels (recorded as arranged in itinerary; original confirmations not independen
 All four flights are marked ticketed in the source. Airline and Expedia records are authoritative; hotel prices, cancellation deadlines and original confirmations are not reproduced here. No private booking codes.
 
 ### Transport action items
-- Physical Suica and point-to-point tickets; no nationwide JR Pass. Consider Northern Kyushu five-day pass only if enough additional excursions justify it (prior quoted ¥15,000; unverified).
+- Digital Suica and point-to-point tickets; no nationwide JR Pass. Consider Northern Kyushu five-day pass only if enough additional excursions justify it (prior quoted ¥15,000; unverified).
 - February 3: book Smart EX Nozomi Green Car, EX Hayatoku-3, preferred D seat in cars 8–10 for Fuji. Earlier quote ¥24,320 vs ¥31,070 regular. Earlier plan: Jan 2 at 8 PM EST / Jan 3 at 10 AM JST; verify booking window, fare and actual reminder before relying on them. No new verification performed.
 - February 10: Ebisu → Higashi-ginza (Hibiya Line) or Takaracho; locker or GINZA SIX B1F Sagawa counter. Direct Toei Asakusa/Keikyu airport-bound train to HND T3. Prior plan ~17:00; verify actual journey, check-in deadline and suitable buffer. Not a reserved train.
 
@@ -50,7 +50,7 @@ Static installable PWA; no framework, paid APIs or backend required. A small Nod
 - Food Nearby: eight immediately accessible buttons (Ramen, Pizza, Izakaya, Coffee, Sushi, Soba/Udon, Yakitori, Bakery) launch Google Maps near-me searches. User accepts this simple approach. No in-app ranking, sponsored-result exclusion or guaranteed 3–5 restaurants/5–15 min walking yet. Do not introduce paid APIs or billing without approval.
 
 ### Personal Japanese phrases
-The source `phrases.js` contains 29 expressions and detailed word explanations. Natural casual Japanese for conversation; retain polite conventional greetings and restaurant expressions. User supplies additional phrases as learned. Collapsed rows show English and romaji; tap one row to reveal Japanese script, word breakdown, usage and Normal/Slow (0.50 rate) playback. Only one expanded at a time. Device Japanese TTS, not recordings. Prefer local Japanese voice; text is offline, speech offline availability depends on device. No in-app Add Phrase editor yet.
+The source `phrases.js` contains 29 expressions and detailed word explanations. Natural casual Japanese for conversation; retain polite conventional greetings and restaurant expressions. User supplies additional phrases as learned. Collapsed rows show English and romaji; tap one row to reveal Japanese script, word breakdown, usage and Normal/Slow (0.40 rate) playback. Only one expanded at a time. Device Japanese TTS, not recordings. Prefer local Japanese voice; text is offline, speech offline availability depends on device. No in-app Add Phrase editor yet.
 
 | Phrase | Romaji | Meaning |
 |---|---|---|
@@ -83,3 +83,8 @@ Preserve source files and full destination research. The 62-entry database (19 S
 Source basis: conversation, available archived HTML files, and actual V2.0–V2.5 ZIPs including README/HANDOFF files and 2.5 HTML/JSON/phrases plus actual 2.6 source and recent conversation. No new external research or full live application testing for this consolidation. Earlier handoff has more detailed travel narrative; actual data files remain authoritative for app content.
 
 Additional phrases (see phrases.js for full Japanese and breakdowns): casual good morning, this one please, check please, that was delicious, sparkling water, bottle of water, thanks after meal, no thank you, how much, restroom, this place please, to here please, getting off, formal and conversational right/left/straight. No duplicate Itadakimasu. Nasal G note added.
+
+
+
+## Current release 2.7 — December 5
+Overrides older UI descriptions: collapsed destination cards reveal compact colored actions on tap, one open at a time. Details also close when another card opens. Compact category headings, Area terminology, stronger primary tabs. Logistics starts with Jan 2/3 booking entry, no KPI cards; digital Suica, Relwen wool/acrylic. Otoya preferred if exposed, slow 0.40, experimental playback audio session. Tools Infinity added from user screenshot, not verified. Seven entries have added context. iPhone testing and deployment pending.

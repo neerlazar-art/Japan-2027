@@ -22,7 +22,8 @@
               "mapsQuery": "Former Hokkaido Government Office Akarenga",
               "tip": "Start here on arrival morning; Akarenga’s newly restored archives cover Hokkaido’s Meiji settlement and indigenous relations.",
               "desc": "1888 American Neo-Baroque red-brick landmark paired with the 1878 wooden Kaitakushi Clock Tower.",
-              "area": "Central Sapporo"
+              "area": "Central Sapporo",
+              "context": "The Kaitakushi administration helped establish Sapporo as a planned capital during the Meiji era. Compare the red-brick government building with the timber clock tower."
             },
             {
               "id": "sap-hokudai",
@@ -98,7 +99,8 @@
               "mapsQuery": "Moerenuma Park Glass Pyramid Sapporo",
               "tip": "Sculptor Isamu Noguchi transformed a former waste-treatment site into a geometric winter earthwork.",
               "desc": "Monumental sculptural park anchored by Noguchi’s glass-and-steel pyramid museum.",
-              "area": "Higashi"
+              "area": "Higashi",
+              "context": "Isamu Noguchi conceived the park as a single sculpture, using geometric landforms and architecture as parts of the landscape."
             },
             {
               "id": "sap-hill-buddha",
@@ -144,7 +146,8 @@
               "mapsQuery": "Hoheikan Sapporo",
               "tip": "Built in 1880 by the Kaitakushi Development Commission and originally opened by Emperor Meiji; tour the ultramarine-trimmed timber interiors and surrounding snowy park.",
               "desc": "Landmark 1880 Western-style wooden guesthouse preserved inside Nakajima Park.",
-              "area": "Nakajima"
+              "area": "Nakajima",
+              "context": "Originally built as a hotel by the Hokkaido Development Commission, Hoheikan was later moved to Nakajima Park. Its Western-style timber architecture reflects early Meiji modernization."
             }
           ]
         },
@@ -203,7 +206,7 @@
           ]
         },
         {
-          "title": "5. Neighborhood Walks, Selvedge Denim & Dining",
+          "title": "5. Area Walks, Selvedge Denim & Dining",
           "subtitle": "Lived-in city life, Hokkaido denim, lamb jingisukan, soup curry & pork/chicken miso ramen",
           "items": [
             {
@@ -332,7 +335,8 @@
               "mapsQuery": "ACROS Fukuoka",
               "tip": "Walk up the exterior stepped-garden terraces (open weekends/clear days) for city views and inspect the soaring atrium inside.",
               "desc": "Emilio Ambasz’s landmark 1995 biophilic civic building merging a 14-tier public forest with a symphony hall.",
-              "area": "Tenjin"
+              "area": "Tenjin",
+              "context": "The stepped garden terraces by Emilio Ambasz integrate a large civic building with the adjacent park."
             },
             {
               "id": "fuk-kurokawa",
@@ -417,7 +421,7 @@
           ]
         },
         {
-          "title": "2. Neighborhood Walks & Kyushu Day Trips (Flexible Point-to-Point)",
+          "title": "2. Area Walks & Kyushu Day Trips (Flexible Point-to-Point)",
           "subtitle": "Daimyo & Yakuin lanes outside your hotel plus 5 history-and-architecture rail trips (go any day you choose)",
           "items": [
             {
@@ -459,7 +463,8 @@
               "mapsQuery": "Dejima Nagasaki",
               "tip": "restored 17th-century Dutch trading post Dejima, 1864 Oura Church & Glover Garden stone villas, Atomic Bomb Museum, Megane-bashi (1634), and vintage streetcars. Local food: Toruko Rice (pork tonkatsu, pilaf & spaghetti) and Fukusaya Castella.",
               "desc": "Cross-cultural Meiji stone villas, 1600s Dutch trade history, and steep harbor streetcar neighborhoods.",
-              "area": "Nagasaki"
+              "area": "Nagasaki",
+              "context": "Dejima illustrates the tightly regulated foreign trade of the Edo period; the hillside Western residences reflect the later treaty-port era."
             },
             {
               "id": "fuk-kumamoto",
@@ -619,7 +624,8 @@
               "mapsQuery": "Daikanyama T-Site Tokyo",
               "tip": "Visit Anjin lounge on the 2nd floor of T-Site for design/photography books and quiet seating.",
               "desc": "Fumihiko Maki’s modernist residential-commercial complex paired with Klein Dytham’s woven-T-facade Tsutaya Books compound.",
-              "area": "Daikanyama"
+              "area": "Daikanyama",
+              "context": "Fumihiko Maki developed Hillside Terrace in phases over decades, making it an example of incremental urban design rather than a single monumental building."
             },
             {
               "id": "tyo-asakura",
@@ -633,7 +639,8 @@
               "mapsQuery": "Kyu Asakura House Daikanyama Tokyo",
               "tip": "Walk the tatami rooms overlooking the hillside moss and stroll garden.",
               "desc": "Preserved 1919 Taisho-era cedar merchant residence and hillside strolling garden.",
-              "area": "Daikanyama"
+              "area": "Daikanyama",
+              "context": "The residence combines traditional Japanese domestic architecture with a garden adapted to the sloping terrain of Daikanyama."
             },
             {
               "id": "tyo-top-museum",
@@ -754,7 +761,7 @@
           ]
         },
         {
-          "title": "Tokyo Clothing Stores · By Neighborhood",
+          "title": "Tokyo Clothing Stores · By Area",
           "subtitle": "Ten additional shops for Japanese menswear, wide trousers, indigo and contemporary design",
           "items": [
             {
@@ -896,6 +903,19 @@
               "tip": "Heavy cotton-cupro and sashiko-jacquard wide trousers with deep pleats and drawstring hems.",
               "desc": "Contemporary menswear built around traditional Japanese boro, sashiko weaving, and traditional textiles.",
               "area": "Jingumae / Harajuku"
+            },
+            {
+              "id": "tyo-tools-infinity",
+              "name": "Tools Infinity",
+              "category": "UES stockist",
+              "moods": [
+                "shopping"
+              ],
+              "transit": "6-9-2 Jingumae, 2F, Shibuya-ku, Tokyo; near Cat Street.",
+              "mapsQuery": "Tools Infinity 6-9-2 Jingumae Shibuya Tokyo Japan",
+              "tip": "Look for UES BSX-1 Pile Boot Socks and waffle thermal apparel. Reported hours 11:00–19:00; Monday 12:00–19:00. Stock and hours not independently verified.",
+              "desc": "Japanese menswear retailer and reported UES stockist.",
+              "area": "Jingumae / Harajuku"
             }
           ]
         },
@@ -1032,6 +1052,7 @@
     "tyo-yok-yamate": "daytrips",
     "tyo-open-dining": "food",
     "sap-koganeyu": "bathing",
-    "sap-hoheikyo": "bathing"
+    "sap-hoheikyo": "bathing",
+    "tyo-tools-infinity": "shopping"
   }
 }
