@@ -137,3 +137,7 @@ Delivered ZIP: Japan2027_V2_7.zip. Collapsed destination actions, single expande
 - Removed KUON, VISVIM, Eliminator, Ground Y, Nigel Cabourn and Real McCoy’s from active recommendations.
 - Bounce replaces locker plan; bold tax-free reminder with details. No scratchpad.
 - Persistent explicit voice selection, no automatic fallback. Physical iPhone testing pending.
+
+
+## Version 2.9 — December 15, 2026
+Restored readable typography with compact padding and stronger separators. Added 12 new museum options (Yamatane already present) and two new Spincoaster bars (original retained) in their respective areas. Sightseeing remains unscheduled; retain closed museums as reference options. Exhibition schedules and bar hours not independently reverified. Existing local storage keys retained.

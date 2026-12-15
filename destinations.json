@@ -695,6 +695,174 @@
               "tip": "Admire the René Lalique glass relief doors and stained glass throughout the former royal residence.",
               "desc": "1933 French Art Deco Prince Asaka residence set inside a tranquil sculpture garden.",
               "area": "Meguro"
+            },
+            {
+              "id": "tyo-kahaku",
+              "name": "National Museum of Nature and Science",
+              "area": "Ueno",
+              "category": "Science and engineering",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "Use Directions for current route.",
+              "mapsQuery": "National Museum of Nature and Science Tokyo Japan",
+              "desc": "Japanese scientific and technological development, historic machinery, astronomy, fossils and natural history.",
+              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
+              "context": "Japanese scientific and technological development, historic machinery, astronomy, fossils and natural history."
+            },
+            {
+              "id": "tyo-shitamachi",
+              "name": "Shitamachi Museum",
+              "area": "Ueno",
+              "category": "Social history",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "Use Directions for current route.",
+              "mapsQuery": "Shitamachi Museum Tokyo Japan",
+              "desc": "Traditional homes, shops and everyday life in old Tokyo near Shinobazu Pond.",
+              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
+              "context": "Traditional homes, shops and everyday life in old Tokyo near Shinobazu Pond."
+            },
+            {
+              "id": "tyo-met-art",
+              "name": "Tokyo Metropolitan Art Museum",
+              "area": "Ueno",
+              "category": "Art and architecture",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "Use Directions for current route.",
+              "mapsQuery": "Tokyo Metropolitan Art Museum Tokyo Japan",
+              "desc": "Rotating exhibitions in a building designed by Kunio Maekawa.",
+              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
+              "context": "Rotating exhibitions in a building designed by Kunio Maekawa."
+            },
+            {
+              "id": "tyo-geidai",
+              "name": "University Art Museum, Tokyo University of the Arts",
+              "area": "Ueno",
+              "category": "Japanese art",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "Use Directions for current route.",
+              "mapsQuery": "University Art Museum, Tokyo University of the Arts Tokyo Japan",
+              "desc": "University collections of fine art and traditional craftsmanship; access depends on exhibitions.",
+              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
+              "context": "University collections of fine art and traditional craftsmanship; access depends on exhibitions."
+            },
+            {
+              "id": "tyo-sompo",
+              "name": "Sompo Museum of Art",
+              "area": "Shinjuku",
+              "category": "Modern art",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "Use Directions for current route.",
+              "mapsQuery": "Sompo Museum of Art Tokyo Japan",
+              "desc": "Corporate-founded museum with Van Gogh’s Sunflowers and Japanese and European modern art.",
+              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
+              "context": "Corporate-founded museum with Van Gogh’s Sunflowers and Japanese and European modern art."
+            },
+            {
+              "id": "tyo-suntory",
+              "name": "Suntory Museum of Art",
+              "area": "Roppongi",
+              "category": "Japanese decorative arts",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "Use Directions for current route.",
+              "mapsQuery": "Suntory Museum of Art Tokyo Japan",
+              "desc": "Japanese paintings, lacquerware, ceramics and textiles in a Kengo Kuma-designed museum.",
+              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
+              "context": "Japanese paintings, lacquerware, ceramics and textiles in a Kengo Kuma-designed museum."
+            },
+            {
+              "id": "tyo-panasonic",
+              "name": "Panasonic Shiodome Museum of Art",
+              "area": "Shiodome",
+              "category": "Art and design",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "Use Directions for current route.",
+              "mapsQuery": "Panasonic Shiodome Museum of Art Tokyo Japan",
+              "desc": "Georges Rouault collection and rotating architecture, craft and design exhibitions.",
+              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
+              "context": "Georges Rouault collection and rotating architecture, craft and design exhibitions."
+            },
+            {
+              "id": "tyo-seikado",
+              "name": "Seikado Bunko Art Museum",
+              "area": "Marunouchi",
+              "category": "Asian antiquities",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "Use Directions for current route.",
+              "mapsQuery": "Seikado Bunko Art Museum Tokyo Japan",
+              "desc": "Iwasaki family collection of East Asian art, ceramics and antiquities.",
+              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
+              "context": "Iwasaki family collection of East Asian art, ceramics and antiquities."
+            },
+            {
+              "id": "tyo-mitsubishi",
+              "name": "Mitsubishi Ichigokan Museum",
+              "area": "Marunouchi",
+              "category": "European art and Meiji architecture",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "Use Directions for current route.",
+              "mapsQuery": "Mitsubishi Ichigokan Museum Tokyo Japan",
+              "desc": "Reconstructed 1894 Josiah Conder building; late nineteenth-century European art. Possible exhibition gap during this trip.",
+              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
+              "context": "Reconstructed 1894 Josiah Conder building; late nineteenth-century European art. Possible exhibition gap during this trip."
+            },
+            {
+              "id": "tyo-idemitsu",
+              "name": "Idemitsu Museum of Arts",
+              "area": "Marunouchi",
+              "category": "Japanese and East Asian art",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "Use Directions for current route.",
+              "mapsQuery": "Idemitsu Museum of Arts Tokyo Japan",
+              "desc": "Industrialist Sazo Idemitsu’s collection of scrolls, paintings and ceramics. Long-term reconstruction; check reopening before visiting.",
+              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
+              "context": "Industrialist Sazo Idemitsu’s collection of scrolls, paintings and ceramics. Long-term reconstruction; check reopening before visiting."
+            },
+            {
+              "id": "tyo-mitsui",
+              "name": "Mitsui Memorial Museum",
+              "area": "Nihonbashi",
+              "category": "Japanese and Asian art",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "Use Directions for current route.",
+              "mapsQuery": "Mitsui Memorial Museum Tokyo Japan",
+              "desc": "Historic Mitsui family collection of tea utensils, paintings and other treasures. Possible exhibition gap during this trip.",
+              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
+              "context": "Historic Mitsui family collection of tea utensils, paintings and other treasures. Possible exhibition gap during this trip."
+            },
+            {
+              "id": "tyo-railway",
+              "name": "Railway Museum",
+              "area": "Omiya / Saitama",
+              "category": "Railway engineering",
+              "moods": [
+                "indoors"
+              ],
+              "transit": "Use Directions for current route.",
+              "mapsQuery": "Railway Museum Saitama Japan",
+              "desc": "Historic rolling stock, Shinkansen development and Japanese railway technology; an independent excursion north of Tokyo.",
+              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
+              "context": "Historic rolling stock, Shinkansen development and Japanese railway technology; an independent excursion north of Tokyo."
             }
           ]
         },
@@ -927,7 +1095,38 @@
         {
           "title": "3. Flexible On-the-Fly Tokyo Dining",
           "subtitle": "Intentionally open so you can search nearby in the moment",
-          "items": []
+          "items": [
+            {
+              "id": "tyo-spincoaster-ebisu",
+              "name": "Spincoaster Music Bar — Ebisu",
+              "area": "Ebisu",
+              "category": "Listening bar",
+              "moods": [
+                "evening",
+                "indoors"
+              ],
+              "transit": "Use Directions for current route.",
+              "mapsQuery": "Spincoaster Music Bar ebisu Tokyo",
+              "desc": "Intimate 11-seat vinyl listening bar with hi-fi DJ equipment and nighttime views.",
+              "tip": "Check current hours at https://bar.spincoaster.com/ before visiting.",
+              "context": "Intimate 11-seat vinyl listening bar with hi-fi DJ equipment and nighttime views."
+            },
+            {
+              "id": "tyo-spincoaster-kagurazaka",
+              "name": "Spincoaster Music Bar — Kagurazaka",
+              "area": "Kagurazaka",
+              "category": "Listening bar",
+              "moods": [
+                "evening",
+                "indoors"
+              ],
+              "transit": "Use Directions for current route.",
+              "mapsQuery": "Spincoaster Music Bar kagurazaka Tokyo",
+              "desc": "Hidden neighborhood listening bar featuring vinyl and cassette music.",
+              "tip": "Check current hours at https://bar.spincoaster.com/ before visiting.",
+              "context": "Hidden neighborhood listening bar featuring vinyl and cassette music."
+            }
+          ]
         },
         {
           "title": "Areas and independent shopping",
@@ -1096,6 +1295,20 @@
     "tyo-nakano": "neighborhoods",
     "tyo-koenji": "neighborhoods",
     "tyo-kichijoji": "neighborhoods",
-    "tyo-and-pheb": "shopping"
+    "tyo-and-pheb": "shopping",
+    "tyo-kahaku": "history",
+    "tyo-shitamachi": "history",
+    "tyo-met-art": "history",
+    "tyo-geidai": "history",
+    "tyo-sompo": "history",
+    "tyo-suntory": "history",
+    "tyo-panasonic": "history",
+    "tyo-seikado": "history",
+    "tyo-mitsubishi": "history",
+    "tyo-idemitsu": "history",
+    "tyo-mitsui": "history",
+    "tyo-railway": "history",
+    "tyo-spincoaster-ebisu": "food",
+    "tyo-spincoaster-kagurazaka": "food"
   }
 }

@@ -91,3 +91,7 @@ Overrides older UI descriptions: collapsed destination cards reveal compact colo
 
 ## Current release 2.8 — December 14
 Compact schedule and status labels; date highlights; persistent packing checklist; Culture and Yokohama categories; seven new Tokyo entries; six approved stores removed (two from a combined entry); Bounce replaces locker plan; expandable tax-free reminder; explicit persistent Japanese voice selection without silent fallback. No transit scratchpad. Verify Bounce, AND PHEB, customs kiosk and physical iPhone playback.
+
+
+## Version 2.9 — December 15, 2026
+Restored readable typography with compact padding and stronger separators. Added 12 new museum options (Yamatane already present) and two new Spincoaster bars (original retained) in their respective areas. Sightseeing remains unscheduled; retain closed museums as reference options. Exhibition schedules and bar hours not independently reverified. Existing local storage keys retained.
