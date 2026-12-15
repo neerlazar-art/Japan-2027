@@ -47,14 +47,13 @@ const root=document.getElementById('phrase-list');
 const status=document.getElementById('speech-status');
 function node(tag,text,cls){const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n}
 function message(text,target=status){target.textContent=text;target.hidden=!text}
+const voiceSelect=node('select');const voiceWrap=node('label','Voice: ','voice-choice');voiceWrap.append(voiceSelect);root.before(voiceWrap);let preferred='otoya';try{preferred=localStorage.getItem('japan2027-voice')||'otoya'}catch{};let activeUtterance;
+function refreshVoices(){const voices=window.speechSynthesis?.getVoices().filter(v=>/^ja(?:[-_]|$)/i.test(v.lang))||[];voiceSelect.replaceChildren(new Option('Otoya (preferred)','otoya'));for(const v of voices)voiceSelect.add(new Option(v.name,v.voiceURI));if(preferred!=='otoya'&&!voices.some(v=>v.voiceURI===preferred))voiceSelect.add(new Option('Saved voice unavailable',preferred));voiceSelect.value=preferred;return voices}
+voiceSelect.onchange=()=>{preferred=voiceSelect.value;try{localStorage.setItem('japan2027-voice',preferred)}catch{}};refreshVoices();window.speechSynthesis?.addEventListener('voiceschanged',refreshVoices);
 function speak(text,rate,target){
- const notify=text=>message(text,target); document.querySelectorAll('.phrase-playback-status').forEach(n=>message('',n));
- if(!('speechSynthesis' in window)||!('SpeechSynthesisUtterance' in window)){notify('Japanese speech is not supported in this browser.');return}
- try{
-  const engine=window.speechSynthesis;const voices=engine.getVoices();const jp=voices.filter(v=>/^ja(?:[-_]|$)/i.test(v.lang));
-  const voice=jp.find(v=>/otoya/i.test(v.name+' '+v.voiceURI))||jp.find(v=>v.localService)||jp[0];const utterance=new SpeechSynthesisUtterance(text);utterance.lang='ja-JP';if(voice)utterance.voice=voice;utterance.rate=rate;
-  try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){} engine.cancel();notify('');utterance.onerror=e=>{if(!['canceled','interrupted'].includes(e.error))notify('Japanese playback unavailable. Check your device’s Japanese speech voice and internet connection.')};engine.speak(utterance);
- }catch{notify('Japanese playback unavailable on this device.')}
+ const notify=t=>message(t,target);document.querySelectorAll('.phrase-playback-status').forEach(n=>message('',n));
+ if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){notify('Japanese speech unavailable.');return}
+ try{const engine=window.speechSynthesis;const voices=refreshVoices();const voice=preferred==='otoya'?voices.find(v=>/otoya|おとや/i.test(v.name+' '+v.voiceURI)):voices.find(v=>v.voiceURI===preferred);if(!voice){notify('Preferred voice unavailable. Choose another Japanese voice or retry after voices load.');return}engine.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=voice.lang;u.voice=voice;u.rate=rate;activeUtterance=u;try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch{}notify('Selected voice: '+voice.name);u.onerror=e=>{if(!['canceled','interrupted'].includes(e.error))notify('Playback failed: '+e.error)};engine.speak(u)}catch{notify('Japanese playback unavailable.')}
 }
 
 let openPhrase=null;

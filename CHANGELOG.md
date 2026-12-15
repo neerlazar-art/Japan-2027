@@ -130,3 +130,10 @@ Source: archived first through ninth HTML drafts, Offline Fixed HTML, six origin
 
 ## 2.7 — December 5, 2026
 Delivered ZIP: Japan2027_V2_7.zip. Collapsed destination actions, single expanded card/details, compact controls and headings, stronger tabs, Area labels, chronological logistics, digital Suica, Relwen correction, Tools Infinity and seven context additions. Otoya preference, 0.40 slow, experimental silent-mode playback. Preserved IDs and storage keys. Syntax/build/archive checks only; physical iPhone testing and deployment pending.
+
+## 2.8 — December 14, 2026
+- Compact schedule and app spacing, current-date highlights, persistent packing checklist.
+- Culture and Yokohama labels; independent Nakano, Koenji, Kichijoji and three Yoyogi walks plus AND PHEB.
+- Removed KUON, VISVIM, Eliminator, Ground Y, Nigel Cabourn and Real McCoy’s from active recommendations.
+- Bounce replaces locker plan; bold tax-free reminder with details. No scratchpad.
+- Persistent explicit voice selection, no automatic fallback. Physical iPhone testing pending.

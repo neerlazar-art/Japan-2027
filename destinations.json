@@ -704,7 +704,7 @@
           "items": [
             {
               "id": "tyo-daikanyama-denim",
-              "name": "Daikanyama & Nakameguro Menswear Walk: Hollywood Ranch Market, Nigel Cabourn The Army Gym & The Real McCoy’s / Loopwheeler",
+              "name": "Daikanyama & Nakameguro Menswear Walk: Hollywood Ranch Market & Loopwheeler",
               "category": "Walkable From Hotel (7–15 min)",
               "moods": [
                 "walking",
@@ -712,7 +712,7 @@
               ],
               "transit": "Sarugakucho / Daikanyama / Nakameguro Meguro River",
               "mapsQuery": "Hollywood Ranch Market Daikanyama Tokyo",
-              "tip": "Explore Hollywood Ranch Market, Nigel Cabourn The Army Gym (Nakameguro), and The Real McCoy’s / Loopwheeler alongside the curated shop list below.",
+              "tip": "Explore Hollywood Ranch Market and Loopwheeler alongside the curated shop list.",
               "desc": "Tokyo’s highest concentration of indigo craft, military workwear, and independent menswear workshops.",
               "area": "Daikanyama / Nakameguro"
             },
@@ -807,20 +807,6 @@
               "area": "Nakameguro"
             },
             {
-              "id": "tyo-shop-new-04",
-              "name": "VISVIM GENERAL STORE",
-              "category": "Clothing Store · Nakameguro",
-              "moods": [
-                "walking",
-                "indoors"
-              ],
-              "transit": "1-22-11 Aobadai · Nakameguro",
-              "mapsQuery": "VISVIM GENERAL STORE 1-22-11 Aobadai Tokyo Japan",
-              "tip": "High-end natural-dyed cotton-linen wide trousers and hakama-inspired silhouettes.",
-              "desc": "Hiroki Nakamura’s flagship space showcasing natural-dye craft, footwear, and traditional Japanese silhouettes.",
-              "area": "Nakameguro"
-            },
-            {
               "id": "tyo-shop-new-05",
               "name": "OKURA",
               "category": "Clothing Store · Daikanyama",
@@ -832,20 +818,6 @@
               "mapsQuery": "OKURA 20-11 Sarugakucho Tokyo Japan",
               "tip": "Indigo-dyed cotton-linen wide trousers, sashiko hakama pants and noragi silhouettes in a traditional storehouse setting.",
               "desc": "Housed in a traditional kura storehouse, dedicated to natural Japanese indigo and sashiko textiles.",
-              "area": "Daikanyama"
-            },
-            {
-              "id": "tyo-shop-new-06",
-              "name": "Eliminator",
-              "category": "Clothing Store · Daikanyama",
-              "moods": [
-                "walking",
-                "indoors"
-              ],
-              "transit": "26-13 Sarugakucho · Daikanyama",
-              "mapsQuery": "Eliminator 26-13 Sarugakucho Tokyo Japan",
-              "tip": "Architectural UK-meets-Japan tailoring; structured wide trousers in technical cotton and heavy twill.",
-              "desc": "Sharp Daikanyama menswear shop blending British subcultural tailoring with Japanese technical fabrics.",
               "area": "Daikanyama"
             },
             {
@@ -875,34 +847,6 @@
               "tip": "Cold-weather ink-black and charcoal wide cotton-twill and cotton-cupro pleated trousers.",
               "desc": "Quiet Tomigaya flagship showcasing understated Japanese craftsmanship and architectural trouser proportions.",
               "area": "Shibuya / Tomigaya"
-            },
-            {
-              "id": "tyo-shop-new-09",
-              "name": "Ground Y (Shibuya PARCO)",
-              "category": "Clothing Store · Shibuya",
-              "moods": [
-                "walking",
-                "indoors"
-              ],
-              "transit": "15-1 Udagawacho · Shibuya PARCO",
-              "mapsQuery": "Ground Y Shibuya PARCO Tokyo Japan",
-              "tip": "Yohji Yamamoto line with black cotton-twill wide balloon and hakama-style trousers, alongside wool pieces.",
-              "desc": "Yohji Yamamoto’s genderless, monochrome label inside Shibuya PARCO.",
-              "area": "Shibuya"
-            },
-            {
-              "id": "tyo-shop-new-10",
-              "name": "KUON Flagship",
-              "category": "Clothing Store · Jingumae / Harajuku",
-              "moods": [
-                "walking",
-                "indoors"
-              ],
-              "transit": "2-15-10 Jingumae · Jingumae / Harajuku",
-              "mapsQuery": "KUON Flagship 2-15-10 Jingumae Tokyo Japan",
-              "tip": "Heavy cotton-cupro and sashiko-jacquard wide trousers with deep pleats and drawstring hems.",
-              "desc": "Contemporary menswear built around traditional Japanese boro, sashiko weaving, and traditional textiles.",
-              "area": "Jingumae / Harajuku"
             },
             {
               "id": "tyo-tools-infinity",
@@ -984,6 +928,102 @@
           "title": "3. Flexible On-the-Fly Tokyo Dining",
           "subtitle": "Intentionally open so you can search nearby in the moment",
           "items": []
+        },
+        {
+          "title": "Areas and independent shopping",
+          "items": [
+            {
+              "id": "tyo-sangubashi",
+              "name": "Sangubashi-dori",
+              "area": "Yoyogi",
+              "category": "Area walk",
+              "moods": [
+                "walking"
+              ],
+              "transit": "Use Directions for current route",
+              "mapsQuery": "Sangubashi-dori Tokyo Japan",
+              "desc": "Quiet village street near Sangubashi Station with local eateries, cafés and shops. Start or end a west-side Yoyogi Park walk toward Tomigaya and Yoyogi-Uehara.",
+              "tip": "Quiet village street near Sangubashi Station with local eateries, cafés and shops. Start or end a west-side Yoyogi Park walk toward Tomigaya and Yoyogi-Uehara."
+            },
+            {
+              "id": "tyo-uehara",
+              "name": "Yoyogi-Uehara & Hachiman-dori",
+              "area": "Yoyogi",
+              "category": "Area walk",
+              "moods": [
+                "walking"
+              ],
+              "transit": "Use Directions for current route",
+              "mapsQuery": "Yoyogi-Uehara & Hachiman-dori Tokyo Japan",
+              "desc": "Hilly side streets with independent clothing boutiques, lifestyle stores, bakeries and counter restaurants. Walk uphill from Yoyogi-Hachiman toward Yoyogi-Uehara.",
+              "tip": "Hilly side streets with independent clothing boutiques, lifestyle stores, bakeries and counter restaurants. Walk uphill from Yoyogi-Hachiman toward Yoyogi-Uehara."
+            },
+            {
+              "id": "tyo-tomigaya",
+              "name": "Tomigaya 1-Chome & Kamiyamacho (Oku-Shibuya)",
+              "area": "Yoyogi",
+              "category": "Area walk",
+              "moods": [
+                "walking"
+              ],
+              "transit": "Use Directions for current route",
+              "mapsQuery": "Tomigaya 1-Chome & Kamiyamacho (Oku-Shibuya) Tokyo Japan",
+              "desc": "Independent menswear, leather goods, ateliers and coffee including Fuglen Tokyo. Explore Tomigaya-dori and parallel alleys toward Kamiyamacho.",
+              "tip": "Independent menswear, leather goods, ateliers and coffee including Fuglen Tokyo. Explore Tomigaya-dori and parallel alleys toward Kamiyamacho."
+            },
+            {
+              "id": "tyo-nakano",
+              "name": "Nakano",
+              "area": "Nakano",
+              "category": "Area walk",
+              "moods": [
+                "walking"
+              ],
+              "transit": "Use Directions for current route",
+              "mapsQuery": "Nakano Tokyo Japan",
+              "desc": "Nakano Broadway, shopping arcades, side streets and evening izakayas. JR Chūō–Sōbu Line; explore independently.",
+              "tip": "Nakano Broadway, shopping arcades, side streets and evening izakayas. JR Chūō–Sōbu Line; explore independently."
+            },
+            {
+              "id": "tyo-koenji",
+              "name": "Koenji",
+              "area": "Koenji",
+              "category": "Area walk",
+              "moods": [
+                "walking"
+              ],
+              "transit": "Use Directions for current route",
+              "mapsQuery": "Koenji Tokyo Japan",
+              "desc": "Vintage clothing, independent boutiques, cafés and nightlife; AND PHEB. JR Chūō–Sōbu Line.",
+              "tip": "Vintage clothing, independent boutiques, cafés and nightlife; AND PHEB. JR Chūō–Sōbu Line."
+            },
+            {
+              "id": "tyo-kichijoji",
+              "name": "Kichijoji",
+              "area": "Kichijoji",
+              "category": "Area walk",
+              "moods": [
+                "walking"
+              ],
+              "transit": "Use Directions for current route",
+              "mapsQuery": "Kichijoji Tokyo Japan",
+              "desc": "Nakamichi-dori shops, Harmonica Yokocho and Inokashira Park. JR Chūō–Sōbu Line.",
+              "tip": "Nakamichi-dori shops, Harmonica Yokocho and Inokashira Park. JR Chūō–Sōbu Line."
+            },
+            {
+              "id": "tyo-and-pheb",
+              "name": "AND PHEB",
+              "area": "Koenji",
+              "category": "Menswear",
+              "moods": [
+                "walking"
+              ],
+              "transit": "Use Directions for current route",
+              "mapsQuery": "AND PHEB Tokyo Japan",
+              "desc": "Japanese heritage menswear and workwear. Supplied address: 4-8-7 Koenji-minami, Suginami-ku; verify current location and hours before visiting.",
+              "tip": "Japanese heritage menswear and workwear. Supplied address: 4-8-7 Koenji-minami, Suginami-ku; verify current location and hours before visiting."
+            }
+          ]
         }
       ]
     }
@@ -1039,13 +1079,9 @@
     "tyo-shop-new-01": "shopping",
     "tyo-shop-new-02": "shopping",
     "tyo-shop-new-03": "shopping",
-    "tyo-shop-new-04": "shopping",
     "tyo-shop-new-05": "shopping",
-    "tyo-shop-new-06": "shopping",
     "tyo-shop-new-07": "shopping",
     "tyo-shop-new-08": "shopping",
-    "tyo-shop-new-09": "shopping",
-    "tyo-shop-new-10": "shopping",
     "tyo-yok-denimio": "daytrips",
     "tyo-yok-brick": "daytrips",
     "tyo-yok-minato": "daytrips",
@@ -1053,6 +1089,13 @@
     "tyo-open-dining": "food",
     "sap-koganeyu": "bathing",
     "sap-hoheikyo": "bathing",
-    "tyo-tools-infinity": "shopping"
+    "tyo-tools-infinity": "shopping",
+    "tyo-sangubashi": "neighborhoods",
+    "tyo-uehara": "neighborhoods",
+    "tyo-tomigaya": "neighborhoods",
+    "tyo-nakano": "neighborhoods",
+    "tyo-koenji": "neighborhoods",
+    "tyo-kichijoji": "neighborhoods",
+    "tyo-and-pheb": "shopping"
   }
 }

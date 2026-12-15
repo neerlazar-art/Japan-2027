@@ -1,5 +1,5 @@
 # Japan 2027 — Master project record
-Updated December 3, 2026 | Latest delivered release: 2.7
+Updated December 14, 2026 | Latest delivered release: 2.8
 
 ## Start here
 Continue the existing Japan travel plan and personal PWA; do not reconstruct it from scratch. Use `Japan2027_V2_6.zip` as the current delivered source, and `CHANGELOG.md` for release history. The ZIP contains the full destination database, logistics, phrases and application code. Traveler confirmed 2.5 works on Samsung, including Japanese voice; 2.6 is not yet deployed. No fresh travel research was performed for this record.
@@ -28,7 +28,7 @@ All four flights are marked ticketed in the source. Airline and Expedia records 
 ### Transport action items
 - Digital Suica and point-to-point tickets; no nationwide JR Pass. Consider Northern Kyushu five-day pass only if enough additional excursions justify it (prior quoted ¥15,000; unverified).
 - February 3: book Smart EX Nozomi Green Car, EX Hayatoku-3, preferred D seat in cars 8–10 for Fuji. Earlier quote ¥24,320 vs ¥31,070 regular. Earlier plan: Jan 2 at 8 PM EST / Jan 3 at 10 AM JST; verify booking window, fare and actual reminder before relying on them. No new verification performed.
-- February 10: Ebisu → Higashi-ginza (Hibiya Line) or Takaracho; locker or GINZA SIX B1F Sagawa counter. Direct Toei Asakusa/Keikyu airport-bound train to HND T3. Prior plan ~17:00; verify actual journey, check-in deadline and suitable buffer. Not a reserved train.
+- February 10: Bounce near Ebisu (not booked); retrieve luggage and travel from Ebisu to Haneda T3. Complete tax-free customs confirmation before baggage drop.
 
 ## Travel decisions and interests
 Flexible exploration, not a rigid daily schedule. History, Meiji industrial architecture, modern architecture, museums, neighborhood life, Japanese menswear, regional food and genuine geothermal onsen. No generic motivational language. Sushi and fish are fine; loves dashi; dislikes eel, shrimp, lobster and crab. No repeated seafood warnings.
@@ -88,3 +88,6 @@ Additional phrases (see phrases.js for full Japanese and breakdowns): casual goo
 
 ## Current release 2.7 — December 5
 Overrides older UI descriptions: collapsed destination cards reveal compact colored actions on tap, one open at a time. Details also close when another card opens. Compact category headings, Area terminology, stronger primary tabs. Logistics starts with Jan 2/3 booking entry, no KPI cards; digital Suica, Relwen wool/acrylic. Otoya preferred if exposed, slow 0.40, experimental playback audio session. Tools Infinity added from user screenshot, not verified. Seven entries have added context. iPhone testing and deployment pending.
+
+## Current release 2.8 — December 14
+Compact schedule and status labels; date highlights; persistent packing checklist; Culture and Yokohama categories; seven new Tokyo entries; six approved stores removed (two from a combined entry); Bounce replaces locker plan; expandable tax-free reminder; explicit persistent Japanese voice selection without silent fallback. No transit scratchpad. Verify Bounce, AND PHEB, customs kiosk and physical iPhone playback.

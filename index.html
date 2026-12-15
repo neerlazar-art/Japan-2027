@@ -1,333 +1,249 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
-  <title>Japan Winter 2027 — Neer Lazar · Mobile Field Guide</title>
-
-  
-
-<link rel="stylesheet" href="./styles.css"><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#496653"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="./icon-192.png"></head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" name="viewport"/>
+<title>Japan Winter 2027 — Neer Lazar · Mobile Field Guide</title>
+<link href="./styles.css" rel="stylesheet"/><link href="./manifest.webmanifest" rel="manifest"/><meta content="#496653" name="theme-color"/><meta content="yes" name="apple-mobile-web-app-capable"/><link href="./icon-192.png" rel="apple-touch-icon"/></head>
 <body class="bg-washi text-sumi min-h-screen flex flex-col">
-
-  <!-- Top-Level Sibling Radio Inputs for Zero-JS Native Tab Switching -->
-  <input type="radio" name="city-tab" id="tab-radio-master" class="tab-radio-input" checked />
-  <input type="radio" name="city-tab" id="tab-radio-sapporo" class="tab-radio-input" />
-  <input type="radio" name="city-tab" id="tab-radio-fukuoka" class="tab-radio-input" />
-  <input type="radio" name="city-tab" id="tab-radio-tokyo" class="tab-radio-input" />
-  <input type="radio" name="city-tab" id="tab-radio-phrases" class="tab-radio-input" />
-
-  <!-- Main Application Shell (Sibling to the 4 Radio Inputs) -->
-  <div class="app-shell flex-1 flex flex-col pb-8 sm:pb-12">
-
-    <!-- Sticky Mobile-First Editorial Header & Navigation -->
-    <header class="sticky top-0 z-30 bg-washi/95 backdrop-blur border-b border-hairline shadow-2xs">
-      <div class="max-w-5xl mx-auto px-3.5 sm:px-6 pt-2 sm:pt-3 pb-0">
-        <div class="flex items-center justify-between gap-2 pb-1.5 sm:pb-2">
-          <!-- Compact Title Block -->
-          <div class="min-w-0 flex-1">
-            <h1 class="font-serif text-lg sm:text-2xl font-bold tracking-tight text-sumi leading-tight truncate">
+<!-- Top-Level Sibling Radio Inputs for Zero-JS Native Tab Switching -->
+<input checked="" class="tab-radio-input" id="tab-radio-master" name="city-tab" type="radio"/>
+<input class="tab-radio-input" id="tab-radio-sapporo" name="city-tab" type="radio"/>
+<input class="tab-radio-input" id="tab-radio-fukuoka" name="city-tab" type="radio"/>
+<input class="tab-radio-input" id="tab-radio-tokyo" name="city-tab" type="radio"/>
+<input class="tab-radio-input" id="tab-radio-phrases" name="city-tab" type="radio"/>
+<!-- Main Application Shell (Sibling to the 4 Radio Inputs) -->
+<div class="app-shell flex-1 flex flex-col pb-8 sm:pb-12">
+<!-- Sticky Mobile-First Editorial Header & Navigation -->
+<header class="sticky top-0 z-30 bg-washi/95 backdrop-blur border-b border-hairline shadow-2xs">
+<div class="max-w-5xl mx-auto px-3.5 sm:px-6 pt-2 sm:pt-3 pb-0">
+<div class="flex items-center justify-between gap-2 pb-1.5 sm:pb-2">
+<!-- Compact Title Block -->
+<div class="min-w-0 flex-1">
+<h1 class="font-serif text-lg sm:text-2xl font-bold tracking-tight text-sumi leading-tight truncate">
               Japan Winter 2027<span class="header-traveler italic font-semibold text-indigo"> — Neer Lazar</span>
-            </h1>
-            <p class="text-[11px] sm:text-xs text-sumiMuted truncate">
+</h1>
+<p class="text-[11px] sm:text-xs text-sumiMuted truncate">
               Jan 21 – Feb 10, 2027 <span class="header-traveler">(20D/19N) · Sapporo · Fukuoka · Tokyo</span>
-            </p>
-          </div>
-          <button id="food-toggle" type="button" class="header-action" aria-controls="food-panel" aria-expanded="false">Food nearby</button>
-          <button id="theme-toggle" type="button" class="header-action theme-icon" aria-label="Switch to dark mode">Dark</button>
-        </div>
+</p>
+</div>
+<button aria-controls="food-panel" aria-expanded="false" class="header-action" id="food-toggle" type="button">Food nearby</button>
+<button aria-label="Switch to dark mode" class="header-action theme-icon" id="theme-toggle" type="button">Dark</button>
+</div>
+<!-- Native <label> Tab Bar Wired Directly to Radio Inputs -->
+<nav aria-label="Trip Sections" class="tab-bar primary-tabs">
+<label class="tab-label cursor-pointer" data-tab="master" for="tab-radio-master"><span class="primary-tab-title">Logistics</span><span class="primary-tab-date">Jan 21 – Feb 10</span></label>
+<label class="tab-label cursor-pointer" data-tab="sapporo" for="tab-radio-sapporo"><span class="primary-tab-title">Sapporo</span><span class="primary-tab-date">Jan 22–27</span></label>
+<label class="tab-label cursor-pointer" data-tab="fukuoka" for="tab-radio-fukuoka"><span class="primary-tab-title">Fukuoka</span><span class="primary-tab-date">Jan 27 – Feb 3</span></label>
+<label class="tab-label cursor-pointer" data-tab="tokyo" for="tab-radio-tokyo"><span class="primary-tab-title">Tokyo</span><span class="primary-tab-date">Feb 3–10</span></label>
+<label class="tab-label cursor-pointer" data-tab="phrases" for="tab-radio-phrases"><span class="primary-tab-title">Phrases</span><span class="primary-tab-date">日本語</span></label>
+</nav>
+</div>
+</header>
+<!-- Main Content Panels -->
+<main class="flex-1 max-w-5xl w-full mx-auto px-3.5 sm:px-6 py-3 sm:py-5">
+<section aria-labelledby="food-heading" class="food-panel" hidden="" id="food-panel"><div class="food-heading"><h2 id="food-heading">Food nearby</h2><button aria-label="Close food nearby" class="tool-button" id="food-close" type="button">×</button></div><div class="food-grid" id="food-categories"><a class="tool-button food-choice" href="https://www.google.com/maps/search/?api=1&amp;query=ramen%20near%20me" rel="noopener noreferrer" target="_blank">Ramen</a><a class="tool-button food-choice" href="https://www.google.com/maps/search/?api=1&amp;query=pizza%20near%20me" rel="noopener noreferrer" target="_blank">Pizza</a><a class="tool-button food-choice" href="https://www.google.com/maps/search/?api=1&amp;query=izakaya%20near%20me" rel="noopener noreferrer" target="_blank">Izakaya</a><a class="tool-button food-choice" href="https://www.google.com/maps/search/?api=1&amp;query=coffee%20shop%20near%20me" rel="noopener noreferrer" target="_blank">Coffee</a><a class="tool-button food-choice" href="https://www.google.com/maps/search/?api=1&amp;query=sushi%20near%20me" rel="noopener noreferrer" target="_blank">Sushi</a><a class="tool-button food-choice" href="https://www.google.com/maps/search/?api=1&amp;query=soba%20or%20udon%20restaurant%20near%20me" rel="noopener noreferrer" target="_blank">Soba / Udon</a><a class="tool-button food-choice" href="https://www.google.com/maps/search/?api=1&amp;query=yakitori%20near%20me" rel="noopener noreferrer" target="_blank">Yakitori</a><a class="tool-button food-choice" href="https://www.google.com/maps/search/?api=1&amp;query=bakery%20near%20me" rel="noopener noreferrer" target="_blank">Bakery</a></div><p class="food-note" hidden="" id="food-offline">Internet connection required.</p></section>
+<!-- =================================================================== -->
+<!-- PANEL 1: MASTER SCHEDULE & LOGISTICS                                -->
+<!-- =================================================================== -->
+<section aria-label="Master Schedule and Logistics" class="tab-panel space-y-3.5 sm:space-y-5" id="panel-master">
+<!-- Master Schedule Container -->
+<div class="bg-card border border-hairline rounded-2xl overflow-hidden">
+<div class="px-3.5 sm:px-5 py-3 border-b border-hairline flex flex-wrap items-center justify-between gap-2">
+<h2 class="font-serif text-lg sm:text-xl font-bold text-sumi">Master Schedule</h2>
+<span class="schedule-date">Jan 2 – Feb 10, 2027</span></div>
+<div class="divide-y divide-hairline" id="master-schedule-list">
+<div class="schedule-row" data-end="2027-01-03" data-start="2027-01-02"><div class="text-xs font-semibold text-sumi">Jan 2, 8 PM EST / Jan 3, 10 AM JST</div><div class="font-serif text-base font-bold text-sumi">Book Feb 3 Shinkansen</div><p class="text-xs text-sumiMuted">Hakata → Shinagawa · Nozomi Green Car · EX Hayatoku-3 · planned fare ¥24,320 · Seat D, cars 8–10 for Fuji. Booking window and fare subject to confirmation.</p><a class="place-map-button" href="https://smart-ex.jp/en/" rel="noopener noreferrer" target="_blank">Smart EX ↗</a></div>
+<!-- Row 1 -->
+<div class="schedule-row" data-end="2027-01-22" data-start="2027-01-21">
+<div class="space-y-1 min-w-0 flex-1">
+<div class="schedule-meta">
+<span class="schedule-date">Outbound Flight</span>
+<span class="schedule-date">Jan 21 → Jan 22</span>
+<span class="schedule-date">00:40 → 05:00 (+1)</span>
+<span class="schedule-status">Ticketed</span></div>
+<div class="font-serif text-base sm:text-lg font-bold text-sumi">New York (JFK) → Tokyo Haneda (HND)</div>
+<p class="text-xs text-sumiMuted">Japan Airlines JL 3 · Seat 55G · 3-hr layover at HND before domestic connection</p>
+</div>
 
+</div>
+<!-- Row 2 -->
+<div class="schedule-row" data-end="2027-01-22" data-start="2027-01-22">
+<div class="space-y-1 min-w-0 flex-1">
+<div class="schedule-meta">
+<span class="schedule-date">Domestic Flight 1</span>
+<span class="schedule-date">Jan 22</span>
+<span class="schedule-date">08:00 → 09:35</span>
+<span class="schedule-status">Ticketed</span></div>
+<div class="font-serif text-base sm:text-lg font-bold text-sumi">Tokyo Haneda (HND T1) → Sapporo New Chitose (CTS T0)</div>
+<p class="text-xs text-sumiMuted">Japan Airlines JL 505 (A350-900) · Seat 35G · JR Rapid Airport 37 min to Sapporo Station</p>
+</div>
 
-        <!-- Native <label> Tab Bar Wired Directly to Radio Inputs -->
-        <nav aria-label="Trip Sections" class="tab-bar primary-tabs">
-          <label for="tab-radio-master" data-tab="master" class="tab-label cursor-pointer"><span class="primary-tab-title">Logistics</span><span class="primary-tab-date">Jan 21 – Feb 10</span></label>
-          <label for="tab-radio-sapporo" data-tab="sapporo" class="tab-label cursor-pointer"><span class="primary-tab-title">Sapporo</span><span class="primary-tab-date">Jan 22–27</span></label>
-          <label for="tab-radio-fukuoka" data-tab="fukuoka" class="tab-label cursor-pointer"><span class="primary-tab-title">Fukuoka</span><span class="primary-tab-date">Jan 27 – Feb 3</span></label>
-          <label for="tab-radio-tokyo" data-tab="tokyo" class="tab-label cursor-pointer"><span class="primary-tab-title">Tokyo</span><span class="primary-tab-date">Feb 3–10</span></label>
-          <label for="tab-radio-phrases" data-tab="phrases" class="tab-label cursor-pointer"><span class="primary-tab-title">Phrases</span><span class="primary-tab-date">日本語</span></label>
-        </nav>
-      </div>
-    </header>
+</div>
+<!-- Row 3 -->
+<div class="schedule-row" data-end="2027-01-27" data-start="2027-01-22">
+<div class="space-y-1 min-w-0 flex-1">
+<div class="schedule-meta">
+<span class="schedule-date">Sapporo Hotel · 5 Nights</span>
+<span class="schedule-date">Jan 22 – Jan 27</span>
+<a class="schedule-status" href="https://www.expedia.com/trips" rel="noopener noreferrer" target="_blank">Expedia trips ↗</a></div>
+<div class="font-serif text-base sm:text-lg font-bold text-sumi">Richmond Hotel Sapporo Ekimae</div><p class="text-xs text-sumiMuted">1-1-7 Kita 3 Nishi, Chuo-ku, Sapporo</p>
+<p class="text-xs text-sumiMuted">Check-in 14:00 / Check-out 11:00 · Directly across from JR Sapporo Station · <a class="text-indigo font-semibold underline" href="https://www.google.com/maps/search/?api=1&amp;query=Richmond+Hotel+Sapporo+Ekimae" rel="noopener noreferrer" target="_blank">Maps ↗</a></p>
+</div>
 
-    <!-- Main Content Panels -->
-    <main class="flex-1 max-w-5xl w-full mx-auto px-3.5 sm:px-6 py-3 sm:py-5">
+</div>
+<!-- Row 4 -->
+<div class="schedule-row" data-end="2027-01-27" data-start="2027-01-27">
+<div class="space-y-1 min-w-0 flex-1">
+<div class="schedule-meta">
+<span class="schedule-date">Domestic Flight 2</span>
+<span class="schedule-date">Jan 27</span>
+<span class="schedule-date">11:15 → 14:00</span>
+<span class="schedule-status">Ticketed</span></div>
+<div class="font-serif text-base sm:text-lg font-bold text-sumi">Sapporo (CTS) → Fukuoka (FUK)</div>
+<p class="text-xs text-sumiMuted">Japan Airlines JAL 3510 · Seat 29H · 11-min Kuko Subway Line direct from FUK to Tenjin Sta.</p>
+</div>
 
-      <section id="food-panel" class="food-panel" hidden aria-labelledby="food-heading"><div class="food-heading"><h2 id="food-heading">Food nearby</h2><button type="button" id="food-close" class="tool-button" aria-label="Close food nearby">×</button></div><div class="food-grid" id="food-categories"><a class="tool-button food-choice" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=ramen%20near%20me">Ramen</a><a class="tool-button food-choice" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=pizza%20near%20me">Pizza</a><a class="tool-button food-choice" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=izakaya%20near%20me">Izakaya</a><a class="tool-button food-choice" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=coffee%20shop%20near%20me">Coffee</a><a class="tool-button food-choice" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=sushi%20near%20me">Sushi</a><a class="tool-button food-choice" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=soba%20or%20udon%20restaurant%20near%20me">Soba / Udon</a><a class="tool-button food-choice" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=yakitori%20near%20me">Yakitori</a><a class="tool-button food-choice" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=bakery%20near%20me">Bakery</a></div><p id="food-offline" class="food-note" hidden>Internet connection required.</p></section>
-      <!-- =================================================================== -->
-      <!-- PANEL 1: MASTER SCHEDULE & LOGISTICS                                -->
-      <!-- =================================================================== -->
-      <section id="panel-master" class="tab-panel space-y-3.5 sm:space-y-5" aria-label="Master Schedule and Logistics">
+</div>
+<!-- Row 5 -->
+<div class="schedule-row" data-end="2027-02-03" data-start="2027-01-27">
+<div class="space-y-1 min-w-0 flex-1">
+<div class="schedule-meta">
+<span class="schedule-date">Fukuoka Hotel · 7 Nights</span>
+<span class="schedule-date">Jan 27 – Feb 3</span>
+<a class="schedule-status" href="https://www.expedia.com/trips" rel="noopener noreferrer" target="_blank">Expedia trips ↗</a></div>
+<div class="font-serif text-base sm:text-lg font-bold text-sumi">Quintessa Hotel Fukuoka Tenjin Comic &amp; Books</div><p class="text-xs text-sumiMuted">3-2-10 Tenjin, Chuo-ku, Fukuoka</p>
+<p class="text-xs text-sumiMuted">Standard Double · Check-in 15:00 / Check-out 11:00 · Tenjin / Daimyo border · <a class="text-indigo font-semibold underline" href="https://www.google.com/maps/search/?api=1&amp;query=Quintessa+Hotel+Fukuoka+Tenjin+Comic+Books" rel="noopener noreferrer" target="_blank">Maps ↗</a></p>
+</div>
 
-        <!-- Master Schedule Container -->
-        <div class="bg-card border border-hairline rounded-2xl overflow-hidden">
-          <div class="px-3.5 sm:px-5 py-3 border-b border-hairline flex flex-wrap items-center justify-between gap-2">
-            <h2 class="font-serif text-lg sm:text-xl font-bold text-sumi">Master Schedule (Jan 2 – Feb 10, 2027)</h2>
-            
-          </div>
+</div>
+<!-- Row 6 -->
+<div class="schedule-row" data-end="2027-02-03" data-start="2027-02-03">
+<div class="space-y-1 min-w-0 flex-1">
+<div class="schedule-meta">
+<span class="schedule-date">Shinkansen · Action Item</span>
+<span class="schedule-date">Feb 3</span>
+<span class="schedule-date">~10:00 → 15:15</span>
+<span class="schedule-status">Book Jan 2/3</span><span class="schedule-status">Calendar Reminder Set</span></div>
+<div class="font-serif text-base sm:text-lg font-bold text-sumi">Hakata → Shinagawa · Nozomi Green Car</div>
+<p class="text-xs text-sumiMuted">Smart EX <strong class="text-sumi">EX Hayatoku-3</strong> (¥24,320 vs. ¥31,070 walk-up) · Pick <strong class="text-sumi">Seat D (Cars 8–10)</strong> for Mt. Fuji; Yamanote Line 3 stops to Ebisu</p>
+</div>
 
-          <div id="master-schedule-list" class="divide-y divide-hairline">
-            <div class="p-4 space-y-1"><div class="text-xs font-semibold text-sumi">Jan 2, 8 PM EST / Jan 3, 10 AM JST</div><div class="font-serif text-base font-bold text-sumi">Book Feb 3 Shinkansen</div><p class="text-xs text-sumiMuted">Hakata → Shinagawa · Nozomi Green Car · EX Hayatoku-3 · planned fare ¥24,320 · Seat D, cars 8–10 for Fuji. Booking window and fare subject to confirmation.</p><a class="place-map-button" href="https://smart-ex.jp/en/" target="_blank" rel="noopener noreferrer">Smart EX ↗</a></div>
-            <!-- Row 1 -->
-            <div class="p-4 sm:px-5 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-card hover:bg-washi/60 transition">
-              <div class="space-y-1 min-w-0 flex-1">
-                <div class="flex flex-wrap items-center gap-2">
-                  <span class="px-2.5 py-0.5 rounded-md bg-indigoLight text-indigo text-[11px] font-semibold">Outbound Flight</span>
-                  <span class="text-xs font-semibold text-sumi">Thu, Jan 21 → Fri, Jan 22, 2027</span>
-                  <span class="font-mono text-xs text-sumiMuted">00:40 → 05:00 (+1)</span>
-                </div>
-                <div class="font-serif text-base sm:text-lg font-bold text-sumi">New York (JFK) → Tokyo Haneda (HND)</div>
-                <p class="text-xs text-sumiMuted">Japan Airlines JL 3 · Seat 55G · 3-hr layover at HND before domestic connection</p>
-              </div>
-              <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
-                
-                <span class="text-[11px] font-semibold text-cedar">Ticketed</span>
-              </div>
-            </div>
+</div>
+<!-- Row 7 -->
+<div class="schedule-row" data-end="2027-02-10" data-start="2027-02-03">
+<div class="space-y-1 min-w-0 flex-1">
+<div class="schedule-meta">
+<span class="schedule-date">Tokyo Hotel · 7 Nights</span>
+<span class="schedule-date">Feb 3 – Feb 10</span>
+<a class="schedule-status" href="https://www.expedia.com/trips" rel="noopener noreferrer" target="_blank">Expedia trips ↗</a></div>
+<div class="font-serif text-base sm:text-lg font-bold text-sumi">Prince Smart Inn Ebisu</div><p class="text-xs text-sumiMuted">3-11-25 Ebisuminami, Shibuya-ku, Tokyo</p>
+<p class="text-xs text-sumiMuted">Standard Double · Check-in 15:00 / Check-out 11:00 (Pre-check-in luggage storage only; no post-checkout storage) · <a class="text-indigo font-semibold underline" href="https://www.google.com/maps/search/?api=1&amp;query=Prince+Smart+Inn+Ebisu+Tokyo" rel="noopener noreferrer" target="_blank">Maps ↗</a></p>
+</div>
 
-            <!-- Row 2 -->
-            <div class="p-4 sm:px-5 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-card hover:bg-washi/60 transition">
-              <div class="space-y-1 min-w-0 flex-1">
-                <div class="flex flex-wrap items-center gap-2">
-                  <span class="px-2.5 py-0.5 rounded-md bg-indigoLight text-indigo text-[11px] font-semibold">Domestic Flight 1</span>
-                  <span class="text-xs font-semibold text-sumi">Fri, Jan 22, 2027</span>
-                  <span class="font-mono text-xs text-sumiMuted">08:00 → 09:35</span>
-                </div>
-                <div class="font-serif text-base sm:text-lg font-bold text-sumi">Tokyo Haneda (HND T1) → Sapporo New Chitose (CTS T0)</div>
-                <p class="text-xs text-sumiMuted">Japan Airlines JL 505 (A350-900) · Seat 35G · JR Rapid Airport 37 min to Sapporo Station</p>
-              </div>
-              <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
-                
-                <span class="text-[11px] font-semibold text-cedar">Ticketed</span>
-              </div>
-            </div>
+</div>
+<!-- Row 8 -->
+<div class="schedule-row" data-end="2027-02-10" data-start="2027-02-10">
+<div class="space-y-1 min-w-0 flex-1"><div class="schedule-meta">Feb 10 · Luggage &amp; transit</div><strong>Ebisu → Haneda Terminal 3</strong><p>Check out by 11:00. Reserve Bounce storage near Ebisu for all bags, including a large suitcase if needed. Retrieve luggage and depart from Ebisu with extra airport time.</p><details><summary> Bounce reservation details</summary><p>Not yet booked. See confirmation email for address, hours, pickup and booking number.</p><a href="https://bounce.com/" rel="noopener" target="_blank">Bounce ↗</a></details><p><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Ebisu+Station&amp;destination=Haneda+Airport+Terminal+3&amp;travelmode=transit" rel="noopener" target="_blank">Airport directions ↗</a></p><strong>Tax-Free Refund — DO NOT FORGET</strong><p>Complete customs confirmation before checking luggage containing tax-free goods. Allow extra time.</p><details><summary>Details</summary><p>Keep passport, purchases and receipts accessible. Follow airport customs instructions before baggage drop; present goods if requested. Refunds are handled by the retailer or refund provider. Confirm the process and retain records. Exact Terminal 3 kiosk location not yet verified.</p><a href="https://www.customs.go.jp/english/" rel="noopener" target="_blank">Japan Customs ↗</a></details></div>
 
-            <!-- Row 3 -->
-            <div class="p-4 sm:px-5 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-card hover:bg-washi/60 transition">
-              <div class="space-y-1 min-w-0 flex-1">
-                <div class="flex flex-wrap items-center gap-2">
-                  <span class="px-2.5 py-0.5 rounded-md bg-subtle text-sumi border border-hairline text-[11px] font-semibold">Sapporo Hotel · 5 Nights</span>
-                  <span class="text-xs font-semibold text-sumi">Fri, Jan 22 – Wed, Jan 27, 2027</span>
-                </div>
-                <div class="font-serif text-base sm:text-lg font-bold text-sumi">Richmond Hotel Sapporo Ekimae</div><p class="text-xs text-sumiMuted">1-1-7 Kita 3 Nishi, Chuo-ku, Sapporo</p>
-                <p class="text-xs text-sumiMuted">Check-in 14:00 / Check-out 11:00 · Directly across from JR Sapporo Station · <a href="https://www.google.com/maps/search/?api=1&query=Richmond+Hotel+Sapporo+Ekimae" target="_blank" rel="noopener noreferrer" class="text-indigo font-semibold underline">Maps ↗</a></p>
-              </div>
-              <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
-                <a href="https://www.expedia.com/trips" target="_blank" rel="noopener noreferrer" class="touch-target text-indigo font-semibold">Expedia trips ↗</a>
-              </div>
-            </div>
+</div>
+<!-- Row 9 -->
+<div class="schedule-row" data-end="2027-02-10" data-start="2027-02-10">
+<div class="space-y-1 min-w-0 flex-1">
+<div class="schedule-meta">
+<span class="schedule-date">Return Flight</span>
+<span class="schedule-date">Feb 10</span>
+<span class="schedule-date">19:45 → 18:35</span>
+<span class="schedule-status">Ticketed</span></div>
+<div class="font-serif text-base sm:text-lg font-bold text-sumi">Tokyo Haneda (HND) → New York (JFK)</div>
+<p class="text-xs text-sumiMuted">Japan Airlines JL 4 · Seat 54C · Evening departure arriving JFK same evening</p>
+</div>
 
-            <!-- Row 4 -->
-            <div class="p-4 sm:px-5 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-card hover:bg-washi/60 transition">
-              <div class="space-y-1 min-w-0 flex-1">
-                <div class="flex flex-wrap items-center gap-2">
-                  <span class="px-2.5 py-0.5 rounded-md bg-indigoLight text-indigo text-[11px] font-semibold">Domestic Flight 2</span>
-                  <span class="text-xs font-semibold text-sumi">Wed, Jan 27, 2027</span>
-                  <span class="font-mono text-xs text-sumiMuted">11:15 → 14:00</span>
-                </div>
-                <div class="font-serif text-base sm:text-lg font-bold text-sumi">Sapporo (CTS) → Fukuoka (FUK)</div>
-                <p class="text-xs text-sumiMuted">Japan Airlines JAL 3510 · Seat 29H · 11-min Kuko Subway Line direct from FUK to Tenjin Sta.</p>
-              </div>
-              <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
-                
-                <span class="text-[11px] font-semibold text-cedar">Ticketed</span>
-              </div>
-            </div>
-
-            <!-- Row 5 -->
-            <div class="p-4 sm:px-5 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-card hover:bg-washi/60 transition">
-              <div class="space-y-1 min-w-0 flex-1">
-                <div class="flex flex-wrap items-center gap-2">
-                  <span class="px-2.5 py-0.5 rounded-md bg-subtle text-sumi border border-hairline text-[11px] font-semibold">Fukuoka Hotel · 7 Nights</span>
-                  <span class="text-xs font-semibold text-sumi">Wed, Jan 27 – Wed, Feb 3, 2027</span>
-                </div>
-                <div class="font-serif text-base sm:text-lg font-bold text-sumi">Quintessa Hotel Fukuoka Tenjin Comic &amp; Books</div><p class="text-xs text-sumiMuted">3-2-10 Tenjin, Chuo-ku, Fukuoka</p>
-                <p class="text-xs text-sumiMuted">Standard Double · Check-in 15:00 / Check-out 11:00 · Tenjin / Daimyo border · <a href="https://www.google.com/maps/search/?api=1&query=Quintessa+Hotel+Fukuoka+Tenjin+Comic+Books" target="_blank" rel="noopener noreferrer" class="text-indigo font-semibold underline">Maps ↗</a></p>
-              </div>
-              <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
-                <a href="https://www.expedia.com/trips" target="_blank" rel="noopener noreferrer" class="touch-target text-indigo font-semibold">Expedia trips ↗</a>
-              </div>
-            </div>
-
-            <!-- Row 6 -->
-            <div class="p-4 sm:px-5 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-amberLight/35 hover:bg-amberLight/50 transition">
-              <div class="space-y-1 min-w-0 flex-1">
-                <div class="flex flex-wrap items-center gap-2">
-                  <span class="px-2.5 py-0.5 rounded-md bg-amber text-white text-[11px] font-semibold">Shinkansen · Action Item</span>
-                  <span class="text-xs font-semibold text-sumi">Wed, Feb 3, 2027</span>
-                  <span class="font-mono text-xs text-sumiMuted">~10:00 → 15:15</span>
-                </div>
-                <div class="font-serif text-base sm:text-lg font-bold text-sumi">Hakata → Shinagawa · Nozomi Green Car</div>
-                <p class="text-xs text-sumiMuted">Smart EX <strong class="text-sumi">EX Hayatoku-3</strong> (¥24,320 vs. ¥31,070 walk-up) · Pick <strong class="text-sumi">Seat D (Cars 8–10)</strong> for Mt. Fuji; Yamanote Line 3 stops to Ebisu</p>
-              </div>
-              <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
-                <span class="px-3 py-1.5 rounded-xl bg-white border border-amber/30 font-mono text-xs text-amber font-semibold">Book Jan 2/3</span>
-                <span class="text-[11px] font-semibold text-amber">Calendar Reminder Set</span>
-              </div>
-            </div>
-
-            <!-- Row 7 -->
-            <div class="p-4 sm:px-5 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-card hover:bg-washi/60 transition">
-              <div class="space-y-1 min-w-0 flex-1">
-                <div class="flex flex-wrap items-center gap-2">
-                  <span class="px-2.5 py-0.5 rounded-md bg-subtle text-sumi border border-hairline text-[11px] font-semibold">Tokyo Hotel · 7 Nights</span>
-                  <span class="text-xs font-semibold text-sumi">Wed, Feb 3 – Wed, Feb 10, 2027</span>
-                </div>
-                <div class="font-serif text-base sm:text-lg font-bold text-sumi">Prince Smart Inn Ebisu</div><p class="text-xs text-sumiMuted">3-11-25 Ebisuminami, Shibuya-ku, Tokyo</p>
-                <p class="text-xs text-sumiMuted">Standard Double · Check-in 15:00 / Check-out 11:00 (Pre-check-in luggage storage only; no post-checkout storage) · <a href="https://www.google.com/maps/search/?api=1&query=Prince+Smart+Inn+Ebisu+Tokyo" target="_blank" rel="noopener noreferrer" class="text-indigo font-semibold underline">Maps ↗</a></p>
-              </div>
-              <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
-                <a href="https://www.expedia.com/trips" target="_blank" rel="noopener noreferrer" class="touch-target text-indigo font-semibold">Expedia trips ↗</a>
-              </div>
-            </div>
-
-            <!-- Row 8 -->
-            <div class="p-4 sm:px-5 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-indigoLight/30 hover:bg-indigoLight/45 transition">
-              <div class="space-y-1 min-w-0 flex-1">
-                <div class="flex flex-wrap items-center gap-2">
-                  <span class="px-2.5 py-0.5 rounded-md bg-indigo text-white text-[11px] font-semibold">Final Afternoon Luggage &amp; Transit</span>
-                  <span class="text-xs font-semibold text-sumi">Wed, Feb 10, 2027</span>
-                  <span class="font-mono text-xs text-sumiMuted">11:00 → 17:00</span>
-                </div>
-                <div class="font-serif text-base sm:text-lg font-bold text-sumi">Ebisu → Higashi-Ginza / Takaracho Coin Locker → Haneda T3</div>
-                <p class="text-xs text-sumiMuted">Direct Hibiya Line from Ebisu to <a href="https://www.google.com/maps/search/?api=1&query=Higashi-ginza+Station+Tokyo" target="_blank" rel="noopener noreferrer" class="text-indigo font-semibold underline">Higashi-ginza Sta. ↗</a> or walk onward to <a href="https://www.google.com/maps/search/?api=1&query=Takaracho+Station+Tokyo" target="_blank" rel="noopener noreferrer" class="text-indigo font-semibold underline">Takaracho Sta. ↗</a>; stash carry-on in Suica coin locker (or GINZA SIX B1F Sagawa counter). Around 17:00, take direct Toei Asakusa / Keikyu Airport Line train bound for Haneda Airport (~25–30 min, zero transfers).</p>
-              </div>
-              <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
-                <span class="px-3 py-1.5 rounded-xl bg-white border border-indigo/25 font-mono text-xs text-indigo font-semibold">0 Transfers</span>
-                <span class="text-[11px] font-semibold text-indigo">Suica Locker Plan</span>
-              </div>
-            </div>
-
-            <!-- Row 9 -->
-            <div class="p-4 sm:px-5 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-card hover:bg-washi/60 transition">
-              <div class="space-y-1 min-w-0 flex-1">
-                <div class="flex flex-wrap items-center gap-2">
-                  <span class="px-2.5 py-0.5 rounded-md bg-indigoLight text-indigo text-[11px] font-semibold">Return Flight</span>
-                  <span class="text-xs font-semibold text-sumi">Wed, Feb 10, 2027</span>
-                  <span class="font-mono text-xs text-sumiMuted">19:45 → 18:35</span>
-                </div>
-                <div class="font-serif text-base sm:text-lg font-bold text-sumi">Tokyo Haneda (HND) → New York (JFK)</div>
-                <p class="text-xs text-sumiMuted">Japan Airlines JL 4 · Seat 54C · Evening departure arriving JFK same evening</p>
-              </div>
-              <div class="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0">
-                
-                <span class="text-[11px] font-semibold text-cedar">Ticketed</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <section class="receipt-wallet" aria-labelledby="receipt-heading"><div class="receipt-head"><h2 id="receipt-heading">Receipts</h2><button id="receipt-open" class="tool-button" type="button" aria-expanded="false" aria-controls="receipt-body">Open ▾</button></div><div id="receipt-body" hidden><div class="receipt-actions"><label class="tool-button receipt-upload">Photograph receipt<input id="receipt-camera" type="file" accept="image/*" capture="environment"></label><label class="tool-button receipt-upload">Choose photo<input id="receipt-file" type="file" accept="image/*"></label><button class="tool-button" type="button" id="receipt-export">Export receipts</button><label class="tool-button receipt-upload">Import backup<input id="receipt-import" type="file" accept="application/json,.json"></label></div><p id="receipt-status" role="status"></p><div id="receipt-list"></div><p class="receipt-note">Stored on this device. Export a backup before changing phones or clearing browser data. Keep original receipts and official tax-free records.</p><a href="https://www.vjw.digital.go.jp/" target="_blank" rel="noopener noreferrer">Visit Japan Web ↗</a></div></section>
-        <!-- Transit & Pass Strategy Box -->
-        <div class="bg-card border border-hairline rounded-2xl p-4 sm:p-6 space-y-4">
-          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b border-hairline pb-3">
-            <div>
-              <span class="text-[11px] font-semibold uppercase tracking-wider text-indigo">Transit &amp; Pass Strategy</span>
-              <h3 class="font-serif text-xl sm:text-2xl font-bold text-sumi">Point-to-Point Rail Tickets</h3>
-            </div>
-            <span class="self-start sm:self-auto font-mono text-xs px-2.5 py-1 rounded-lg bg-subtle border border-hairline text-sumiMuted">
+</div>
+</div>
+</div>
+<section aria-labelledby="receipt-heading" class="receipt-wallet"><div class="receipt-head"><h2 id="receipt-heading">Receipts</h2><button aria-controls="receipt-body" aria-expanded="false" class="tool-button" id="receipt-open" type="button">Open ▾</button></div><div hidden="" id="receipt-body"><div class="receipt-actions"><label class="tool-button receipt-upload">Photograph receipt<input accept="image/*" capture="environment" id="receipt-camera" type="file"/></label><label class="tool-button receipt-upload">Choose photo<input accept="image/*" id="receipt-file" type="file"/></label><button class="tool-button" id="receipt-export" type="button">Export receipts</button><label class="tool-button receipt-upload">Import backup<input accept="application/json,.json" id="receipt-import" type="file"/></label></div><p id="receipt-status" role="status"></p><div id="receipt-list"></div><p class="receipt-note">Stored on this device. Export a backup before changing phones or clearing browser data. Keep original receipts and official tax-free records.</p><a href="https://www.vjw.digital.go.jp/" rel="noopener noreferrer" target="_blank">Visit Japan Web ↗</a></div></section>
+<!-- Transit & Pass Strategy Box -->
+<div class="bg-card border border-hairline rounded-2xl p-4 sm:p-6 space-y-4">
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b border-hairline pb-3">
+<div>
+<span class="text-[11px] font-semibold uppercase tracking-wider text-indigo">Transit &amp; Pass Strategy</span>
+<h3 class="font-serif text-xl sm:text-2xl font-bold text-sumi">Point-to-Point Rail Tickets</h3>
+</div>
+<span class="self-start sm:self-auto font-mono text-xs px-2.5 py-1 rounded-lg bg-subtle border border-hairline text-sumiMuted">
               Saves ~¥25,000+ vs. 7-Day JR Pass
             </span>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs sm:text-sm">
-            <div class="p-4 rounded-xl bg-washi border border-hairline space-y-1.5">
-              <div class="font-semibold text-sumi">1. Point-to-Point Tickets</div>
-              <p class="text-sumiMuted text-xs leading-relaxed">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs sm:text-sm">
+<div class="p-4 rounded-xl bg-washi border border-hairline space-y-1.5">
+<div class="font-semibold text-sumi">1. Point-to-Point Tickets</div>
+<p class="text-sumiMuted text-xs leading-relaxed">
                 For Kyushu day trips (Nagasaki, Kumamoto, Arita), buy individual tickets (or grab a 5-day JR Northern Kyushu Pass for ¥15,000 if doing 3+ trips).
               </p>
-            </div>
+</div>
 
-            <div class="p-4 rounded-xl bg-washi border border-hairline space-y-1.5">
-              <div class="font-semibold text-sumi">2. Feb 10 Higashi-Ginza Locker Run</div>
-              <p class="text-sumiMuted text-xs leading-relaxed">
-                Prince Smart Inn Ebisu has no post-checkout luggage storage. Take the direct Hibiya Line to <strong>Higashi-ginza Sta.</strong> or walk onward to <strong>Takaracho Sta.</strong> (not Ginza Sta.), stash your carry-on in a Suica locker, and catch one direct train signed <em>Haneda Airport</em> (~25–30 min).
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- 20-Day Packing Checklist -->
-        <div class="bg-card border border-hairline rounded-2xl p-4 sm:p-6 space-y-4">
-          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b border-hairline pb-3">
-            <div>
-              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber">Carry-On + Startt Backpack</span>
-              <h3 class="font-serif text-xl sm:text-2xl font-bold text-sumi">20-Day Packing Checklist</h3>
-            </div>
-            <span class="self-start sm:self-auto font-mono text-xs px-2.5 py-1 rounded-lg bg-subtle border border-hairline text-sumiMuted">
-              15°F – 60°F
-            </span>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs sm:text-sm">
-            <div class="p-4 rounded-xl bg-washi border border-hairline space-y-1.5">
-              <div class="font-semibold text-sumi">1. Tops &amp; Outer Layers</div>
-              <ul class="text-sumiMuted text-xs leading-relaxed space-y-1 list-disc pl-4">
-                <li><strong class="text-sumi">Alpha Industries M-65 (Large)</strong></li>
-                <li><strong class="text-sumi">Charcoal Relwen Sweater</strong> (50/50 wool-acrylic, jersey-lined)</li>
-                <li><strong class="text-sumi">Navy Birdseye Dobby Relwen Shacket</strong></li>
-                <li><strong class="text-sumi">Sugar Cane Dark Gray Button-Down</strong></li>
-                <li><strong class="text-sumi">Buzz Rickson Sailor Work Shirt</strong> (blue buttons)</li>
-                <li><strong class="text-sumi">2 Long-Sleeve Tees + 2 Thermal Base Tops</strong></li>
-              </ul>
-            </div>
-
-            <div class="p-4 rounded-xl bg-washi border border-hairline space-y-1.5">
-              <div class="font-semibold text-sumi">2. Pants, Footwear &amp; Bags</div>
-              <ul class="text-sumiMuted text-xs leading-relaxed space-y-1 list-disc pl-4">
-                <li><strong class="text-sumi">Taylor Stitch British Khaki</strong> (tobacco · fly in these)</li>
-                <li><strong class="text-sumi">Samurai Heavy Selvedge Jeans</strong></li>
-                <li><strong class="text-sumi">FOB Factory Hemp Denim Work Pants</strong></li>
-                <li><strong class="text-sumi">Red Wing Iron Rangers</strong> (Vibram Christy · fly in these)</li>
-                <li><strong class="text-sumi">Chunky Black Slip-On ECCOs</strong></li>
-                <li><strong class="text-sumi">Carry-On Roller + Startt Backpack</strong></li>
-                <li><strong class="text-sumi">Sapporo Ice Cleats</strong> (buy in Sapporo ~¥1,200)</li>
-              </ul>
-            </div>
-
-            <div class="p-4 rounded-xl bg-washi border border-hairline space-y-1.5">
-              <div class="font-semibold text-sumi">3. Basics, Vision &amp; Tech</div>
-              <ul class="text-sumiMuted text-xs leading-relaxed space-y-1 list-disc pl-4">
-                <li><strong class="text-sumi">Socks &amp; Underwear</strong></li>
-                <li><strong class="text-sumi">Contact Lenses + Spare Pair of Glasses</strong></li>
-                <li><strong class="text-sumi">Shaving Machine &amp; Toiletries</strong></li>
-                <li><strong class="text-sumi">Chargers / Cables / Power Bank</strong></li>
-                <li><strong class="text-sumi">Passport</strong></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- =================================================================== -->
-      <!-- PANEL 2: SAPPORO & OTARU (JAN 22–27, 2027)                          -->
-      <!-- =================================================================== -->
-      <section id="panel-sapporo" class="tab-panel space-y-5 sm:space-y-6" aria-label="Sapporo and Otaru Itinerary Modules"></section>
-
-      <!-- =================================================================== -->
-      <!-- PANEL 3: FUKUOKA (JAN 27–FEB 3, 2027)                               -->
-      <!-- =================================================================== -->
-      <section id="panel-fukuoka" class="tab-panel space-y-5 sm:space-y-6" aria-label="Fukuoka Itinerary Modules"></section>
-
-      <!-- =================================================================== -->
-      <!-- PANEL 4: TOKYO: EBISU / DAIKANYAMA / NAKAMEGURO (FEB 3–10, 2027)    -->
-      <!-- =================================================================== -->
-      <section id="panel-tokyo" class="tab-panel space-y-5 sm:space-y-6" aria-label="Tokyo Itinerary Modules"></section>
-
-      <section id="panel-phrases" class="tab-panel" aria-label="Japanese phrases"><h2 class="phrase-heading">Phrases</h2><p id="speech-status" role="status" hidden></p><div id="phrase-list"></div></section>
-    </main>
-  </div>
-
-  <div class="backup-controls no-print"><span id="app-status" role="status">v2.7</span><button onclick="exportGuide()">Export selections</button><label>Import saved selections<input type="file" accept="application/json,.json" onchange="importGuide(this)" hidden></label></div>
-
-  <!-- Toast Notification -->
-  <div id="toast-banner" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-200 bg-sumi text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg whitespace-nowrap">
+</div>
+</div>
+<!-- 20-Day Packing Checklist -->
+<div class="packing-panel bg-card border border-hairline rounded-2xl" id="packing-checklist"><details><summary>20-Day Packing Checklist <span id="packing-progress"></span></summary><button class="tool-button" id="packing-reset" type="button">Reset</button><div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs sm:text-sm">
+<div class="p-4 rounded-xl bg-washi border border-hairline space-y-1.5">
+<div class="font-semibold text-sumi">1. Tops &amp; Outer Layers</div>
+<ul class="text-sumiMuted text-xs leading-relaxed space-y-1 list-disc pl-4">
+<li><label><input data-pack="0" type="checkbox"/><strong class="text-sumi">Alpha Industries M-65 (Large)</strong></label></li>
+<li><label><input data-pack="1" type="checkbox"/><strong class="text-sumi">Charcoal Relwen Sweater</strong> (50/50 wool-acrylic, jersey-lined)</label></li>
+<li><label><input data-pack="2" type="checkbox"/><strong class="text-sumi">Navy Birdseye Dobby Relwen Shacket</strong></label></li>
+<li><label><input data-pack="3" type="checkbox"/><strong class="text-sumi">Sugar Cane Dark Gray Button-Down</strong></label></li>
+<li><label><input data-pack="4" type="checkbox"/><strong class="text-sumi">Buzz Rickson Sailor Work Shirt</strong> (blue buttons)</label></li>
+<li><label><input data-pack="5" type="checkbox"/><strong class="text-sumi">2 Long-Sleeve Tees + 2 Thermal Base Tops</strong></label></li>
+</ul>
+</div>
+<div class="p-4 rounded-xl bg-washi border border-hairline space-y-1.5">
+<div class="font-semibold text-sumi">2. Pants, Footwear &amp; Bags</div>
+<ul class="text-sumiMuted text-xs leading-relaxed space-y-1 list-disc pl-4">
+<li><label><input data-pack="6" type="checkbox"/><strong class="text-sumi">Taylor Stitch British Khaki</strong> (tobacco · fly in these)</label></li>
+<li><label><input data-pack="7" type="checkbox"/><strong class="text-sumi">Samurai Heavy Selvedge Jeans</strong></label></li>
+<li><label><input data-pack="8" type="checkbox"/><strong class="text-sumi">FOB Factory Hemp Denim Work Pants</strong></label></li>
+<li><label><input data-pack="9" type="checkbox"/><strong class="text-sumi">Red Wing Iron Rangers</strong> (Vibram Christy · fly in these)</label></li>
+<li><label><input data-pack="10" type="checkbox"/><strong class="text-sumi">Chunky Black Slip-On ECCOs</strong></label></li>
+<li><label><input data-pack="11" type="checkbox"/><strong class="text-sumi">Carry-On Roller + Startt Backpack</strong></label></li>
+<li><label><input data-pack="12" type="checkbox"/><strong class="text-sumi">Sapporo Ice Cleats</strong> (buy in Sapporo ~¥1,200)</label></li>
+</ul>
+</div>
+<div class="p-4 rounded-xl bg-washi border border-hairline space-y-1.5">
+<div class="font-semibold text-sumi">3. Basics, Vision &amp; Tech</div>
+<ul class="text-sumiMuted text-xs leading-relaxed space-y-1 list-disc pl-4">
+<li><label><input data-pack="13" type="checkbox"/><strong class="text-sumi">Socks &amp; Underwear</strong></label></li>
+<li><label><input data-pack="14" type="checkbox"/><strong class="text-sumi">Contact Lenses + Spare Pair of Glasses</strong></label></li>
+<li><label><input data-pack="15" type="checkbox"/><strong class="text-sumi">Shaving Machine &amp; Toiletries</strong></label></li>
+<li><label><input data-pack="16" type="checkbox"/><strong class="text-sumi">Chargers / Cables / Power Bank</strong></label></li>
+<li><label><input data-pack="17" type="checkbox"/><strong class="text-sumi">Passport</strong></label></li>
+</ul>
+</div>
+</div></details></div>
+</section>
+<!-- =================================================================== -->
+<!-- PANEL 2: SAPPORO & OTARU (JAN 22–27, 2027)                          -->
+<!-- =================================================================== -->
+<section aria-label="Sapporo and Otaru Itinerary Modules" class="tab-panel space-y-5 sm:space-y-6" id="panel-sapporo"></section>
+<!-- =================================================================== -->
+<!-- PANEL 3: FUKUOKA (JAN 27–FEB 3, 2027)                               -->
+<!-- =================================================================== -->
+<section aria-label="Fukuoka Itinerary Modules" class="tab-panel space-y-5 sm:space-y-6" id="panel-fukuoka"></section>
+<!-- =================================================================== -->
+<!-- PANEL 4: TOKYO: EBISU / DAIKANYAMA / NAKAMEGURO (FEB 3–10, 2027)    -->
+<!-- =================================================================== -->
+<section aria-label="Tokyo Itinerary Modules" class="tab-panel space-y-5 sm:space-y-6" id="panel-tokyo"></section>
+<section aria-label="Japanese phrases" class="tab-panel" id="panel-phrases"><h2 class="phrase-heading">Phrases</h2><p hidden="" id="speech-status" role="status"></p><div id="phrase-list"></div></section>
+</main>
+</div>
+<div class="backup-controls no-print"><span id="app-status" role="status">v2.8</span><button onclick="exportGuide()">Export selections</button><label>Import saved selections<input accept="application/json,.json" hidden="" onchange="importGuide(this)" type="file"/></label></div>
+<!-- Toast Notification -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-200 bg-sumi text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg whitespace-nowrap" id="toast-banner">
     Copied
   </div>
-
-  <!-- Floating Jump-to-Top Button -->
-  <button class="guide-back no-print" type="button" onclick="window.guideTop()">↑ <span id="guide-back-label">Top</span></button>
-
-  
+<!-- Floating Jump-to-Top Button -->
+<button class="guide-back no-print" onclick="window.guideTop()" type="button">↑ <span id="guide-back-label">Top</span></button>
 <script type="module">
 try { const response=await fetch('./destinations.json'); if(!response.ok) throw Error('Data unavailable'); window.GUIDE_DATA=await response.json(); await import('./features.js'); await import('./app.js'); await import('./phrases.js'); await import('./receipts.js'); if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(console.warn); } catch(e) { document.body.insertAdjacentHTML('afterbegin','<p role="alert">Unable to load guide. Open the deployed Vercel URL rather than the local index file.</p>'); console.error(e); }
 </script></body>
