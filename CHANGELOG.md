@@ -1,7 +1,7 @@
 # Japan 2027 — Development changelog
 Updated December 4, 2026
 
-Chronological record of delivered changes and decisions. Latest delivered release: **2.6**. Keep this file beside the app code in GitHub; append each new release rather than rewriting history. A delivered ZIP is not proof that it has been deployed or that every feature works on a physical device.
+Chronological record of delivered changes and decisions. Latest delivered release: **3.0**. Keep this file beside the app code in GitHub; append each new release rather than rewriting history. A delivered ZIP is not proof that it has been deployed or that every feature works on a physical device.
 
 ## HTML era — editorial drafts (2026, before PWA)
 
@@ -141,3 +141,12 @@ Delivered ZIP: Japan2027_V2_7.zip. Collapsed destination actions, single expande
 
 ## Version 2.9 — December 15, 2026
 Restored readable typography with compact padding and stronger separators. Added 12 new museum options (Yamatane already present) and two new Spincoaster bars (original retained) in their respective areas. Sightseeing remains unscheduled; retain closed museums as reference options. Exhibition schedules and bar hours not independently reverified. Existing local storage keys retained.
+
+
+## 3.0 — December 26, 2026
+- Darker Sage; larger English/Romaji phrase text, aligned interlinear meanings, single Kyoko-first voice and no selector.
+- Persistent hide/restore of individual areas; auto-hide fully visited areas; explicit restoration of visited entries.
+- Pre-trip tasks separated from Master Schedule; Visit Japan Web accessible directly; external links open separately.
+- Concise destination details; 24 additional entries including B-SIDE LABEL shops, Hands, Loft, Kappabashi, Smart Clothing Store, Fukuoka UES stockists, distinct UNIQUE & SONS and UNIQUE JEAN STORE, and Shimokitazawa. Existing ID and storage keys unchanged. 104 unique destinations.
+- Closed Hands Be Sapporo and unverified Smart Clothing Store Kichijoji marked accordingly. New data uses retailer/manufacturer sites where available.
+- Syntax, static build, data validation and simulated state/phrase tests passed. Physical iPhone testing and Vercel deployment pending; local graphical browser unavailable.

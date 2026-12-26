@@ -211,16 +211,16 @@
           "items": [
             {
               "id": "sap-tanukikoji-denim",
-              "name": "Tanukikoji Blocks 6–7, Chikaho & Unique Jean Store",
-              "category": "Showa City Life & Hokkaido Denim",
+              "name": "Tanukikoji Blocks 6–7 & Chikaho",
+              "category": "Showa City Life & Shopping Arcades",
               "moods": [
                 "walking",
                 "indoors"
               ],
               "transit": "Walk via Chikaho underground avenue to Odori / Susukino",
-              "mapsQuery": "Unique Jean Store Sapporo",
-              "tip": "Contrast eastern Tanukikoji with retro wooden kissaten coffee shops in Blocks 6–7, and visit Unique Jean Store for Japanese selvedge denim & workwear.",
-              "desc": "Cold-climate subterranean urbanism, Showa-era arcades, and Hokkaido’s flagship clothing shop.",
+              "mapsQuery": "Tanukikoji Shopping Street Sapporo",
+              "tip": "Explore the retro coffee shops around Blocks 6–7.",
+              "desc": "Covered shopping arcades and Sapporo’s underground pedestrian network.",
               "area": "Tanukikoji"
             },
             {
@@ -308,6 +308,86 @@
               "tip": "Large outdoor baths in a mountain setting; day-use details and winter transit not independently verified.",
               "desc": "Natural hot spring bathing surrounded by snowy woodland.",
               "area": "Jozankei"
+            }
+          ]
+        },
+        {
+          "title": "Shopping additions — 3.0",
+          "items": [
+            {
+              "id": "sap-hands",
+              "name": "Hands Sapporo",
+              "area": "Sapporo Station",
+              "category": "Lifestyle & stationery",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "Hands Sapporo Tokyu Department Store 8F, Kita 4 Nishi 2, Chuo-ku, Sapporo sapporo Japan",
+              "desc": "Kitchen tools, stationery, practical gifts and B-SIDE LABEL stickers.",
+              "address": "Tokyu Department Store 8F, Kita 4 Nishi 2, Chuo-ku, Sapporo",
+              "hours": "10:00–20:00",
+              "website": "https://info.hands.net/en/list/sapporo/"
+            },
+            {
+              "id": "sap-loft",
+              "name": "Moyuk Sapporo Loft",
+              "area": "Tanukikoji",
+              "category": "Stationery & lifestyle",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "Moyuk Sapporo Loft Moyuk Sapporo 3F, Minami 2 Nishi 3-20, Chuo-ku, Sapporo sapporo Japan",
+              "desc": "Stationery, design goods and B-SIDE LABEL stickers.",
+              "address": "Moyuk Sapporo 3F, Minami 2 Nishi 3-20, Chuo-ku, Sapporo",
+              "hours": "10:00–21:00",
+              "website": "https://www.loft.co.jp/shop_list/detail.php?shop_id=277"
+            },
+            {
+              "id": "sap-hands-be",
+              "name": "Hands Be — Stellar Place (closed)",
+              "area": "Sapporo Station",
+              "category": "Former lifestyle shop",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "Sapporo Stellar Place Japan",
+              "desc": "Former branch at Stellar Place; closed in 2019. Hands Sapporo in Tokyu is the nearby current alternative.",
+              "address": "Stellar Place Center 5F, Sapporo Station",
+              "website": "https://info.hands.net/company/enkaku.html"
+            },
+            {
+              "id": "sap-unique-sons",
+              "name": "UNIQUE & SONS",
+              "area": "Nakanoshima",
+              "category": "UES stockist",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "UNIQUE&SON’S 2-6 Nakanoshima 1-jo 2-chome Sapporo Japan",
+              "desc": "Japanese heritage menswear and denim: UES, Pherrow’s, Full Count, Sugar Cane, Warehouse and Loop & Weft.",
+              "address": "Nakanoshima 1-jo 2-chome 2-6, Toyohira-ku, Sapporo",
+              "hours": "11:00–20:00 (reported)",
+              "website": "https://www.unique-jean.co.jp/help/about",
+              "tip": "Look for UES pile boot socks (BSX-1) and waffle-knit thermal apparel. The UES directory and store opening notice list 2-6; the online store contact page lists neighboring 2-7, Metro Building 2F."
+            },
+            {
+              "id": "sap-unique-jean",
+              "name": "UNIQUE JEAN STORE",
+              "area": "Nakanoshima",
+              "category": "Denim & casualwear",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "UNIQUE JEAN STORE 1-22 Nakanoshima 2-jo 2-chome Sapporo Japan",
+              "desc": "American casual clothing, imported European labels and contemporary denim. Separate sister store from UNIQUE & SONS.",
+              "address": "2-jo 2-chome 1-22 Nakanoshima, M’s Nakanoshima 1F, Toyohira-ku, Sapporo",
+              "hours": "11:00–20:00 (reported)",
+              "website": "https://www.unique-jean.co.jp/help/about"
             }
           ]
         }
@@ -599,6 +679,88 @@
               "area": "Daimyo / Tenjin"
             }
           ]
+        },
+        {
+          "title": "Shopping additions — 3.0",
+          "items": [
+            {
+              "id": "fuk-hands-hakata",
+              "name": "Hands — Hakata Station",
+              "area": "Hakata Station",
+              "category": "Lifestyle & stationery",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "Hands — Hakata Station AMU Plaza Hakata 1–5F, 1-1 Hakataeki Chuo-gai, Fukuoka fukuoka Japan",
+              "desc": "Japanese stationery, design goods, useful travel and everyday items.",
+              "address": "AMU Plaza Hakata 1–5F, 1-1 Hakataeki Chuo-gai, Fukuoka",
+              "hours": "10:00–20:00",
+              "website": "https://info.hands.net/en/list/hakata/"
+            },
+            {
+              "id": "fuk-smart-daimyo",
+              "name": "Smart Clothing Store — Daimyo",
+              "area": "Daimyo",
+              "category": "Heritage menswear",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "Smart Clothing Store — Daimyo 1-2-52 Daimyo, Chuo-ku, Fukuoka fukuoka Japan",
+              "desc": "Pherrow’s Japanese heritage clothing, denim, workwear, shirts and casual apparel.",
+              "address": "1-2-52 Daimyo, Chuo-ku, Fukuoka",
+              "hours": "12:00–20:00",
+              "website": "https://www.pherrows.com/about/"
+            },
+            {
+              "id": "fuk-lotus",
+              "name": "LOTUS",
+              "area": "Imaizumi",
+              "category": "UES stockist",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "LOTUS 1-19-10 Imaizumi, #101, Chuo-ku, Fukuoka fukuoka Japan",
+              "desc": "Japanese heritage menswear, casualwear and accessories.",
+              "address": "1-19-10 Imaizumi, #101, Chuo-ku, Fukuoka",
+              "website": "https://brooklyn-fukuoka.com/lotus/contact/",
+              "tip": "Look for UES pile boot socks (BSX-1) and waffle-knit thermal apparel.",
+              "hours": "11:00–19:00; irregular closures"
+            },
+            {
+              "id": "fuk-dstock",
+              "name": "Hakata D-STOCK",
+              "area": "Sumiyoshi",
+              "category": "UES stockist",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "Hakata D-STOCK 2-6-17 Sumiyoshi, Hakata-ku, Fukuoka fukuoka Japan",
+              "desc": "Japanese denim, workwear and flannel.",
+              "address": "2-6-17 Sumiyoshi, Hakata-ku, Fukuoka",
+              "website": "https://d-stock.jp/?page_id=10",
+              "tip": "Look for UES pile boot socks (BSX-1) and waffle-knit thermal apparel.",
+              "hours": "10:00–20:00; closed Wednesdays"
+            },
+            {
+              "id": "fuk-brooklyn",
+              "name": "BROOKLYN",
+              "area": "Nishijin",
+              "category": "UES stockist",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "BROOKLYN 5-4-20 Nishijin, Sawara-ku, Fukuoka fukuoka Japan",
+              "desc": "Heritage casualwear and denim.",
+              "address": "5-4-20 Nishijin, Sawara-ku, Fukuoka",
+              "website": "https://japaneseselvagejeans.com/pages/about",
+              "tip": "Look for UES pile boot socks (BSX-1) and waffle-knit thermal apparel."
+            }
+          ]
         }
       ]
     },
@@ -704,11 +866,9 @@
               "moods": [
                 "indoors"
               ],
-              "transit": "Use Directions for current route.",
               "mapsQuery": "National Museum of Nature and Science Tokyo Japan",
               "desc": "Japanese scientific and technological development, historic machinery, astronomy, fossils and natural history.",
-              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
-              "context": "Japanese scientific and technological development, historic machinery, astronomy, fossils and natural history."
+              "tip": "Check exhibition and opening hours."
             },
             {
               "id": "tyo-shitamachi",
@@ -718,11 +878,9 @@
               "moods": [
                 "indoors"
               ],
-              "transit": "Use Directions for current route.",
               "mapsQuery": "Shitamachi Museum Tokyo Japan",
               "desc": "Traditional homes, shops and everyday life in old Tokyo near Shinobazu Pond.",
-              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
-              "context": "Traditional homes, shops and everyday life in old Tokyo near Shinobazu Pond."
+              "tip": "Check exhibition and opening hours."
             },
             {
               "id": "tyo-met-art",
@@ -732,11 +890,9 @@
               "moods": [
                 "indoors"
               ],
-              "transit": "Use Directions for current route.",
               "mapsQuery": "Tokyo Metropolitan Art Museum Tokyo Japan",
               "desc": "Rotating exhibitions in a building designed by Kunio Maekawa.",
-              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
-              "context": "Rotating exhibitions in a building designed by Kunio Maekawa."
+              "tip": "Check exhibition and opening hours."
             },
             {
               "id": "tyo-geidai",
@@ -746,11 +902,9 @@
               "moods": [
                 "indoors"
               ],
-              "transit": "Use Directions for current route.",
               "mapsQuery": "University Art Museum, Tokyo University of the Arts Tokyo Japan",
               "desc": "University collections of fine art and traditional craftsmanship; access depends on exhibitions.",
-              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
-              "context": "University collections of fine art and traditional craftsmanship; access depends on exhibitions."
+              "tip": "Check exhibition and opening hours."
             },
             {
               "id": "tyo-sompo",
@@ -760,11 +914,9 @@
               "moods": [
                 "indoors"
               ],
-              "transit": "Use Directions for current route.",
               "mapsQuery": "Sompo Museum of Art Tokyo Japan",
               "desc": "Corporate-founded museum with Van Gogh’s Sunflowers and Japanese and European modern art.",
-              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
-              "context": "Corporate-founded museum with Van Gogh’s Sunflowers and Japanese and European modern art."
+              "tip": "Check exhibition and opening hours."
             },
             {
               "id": "tyo-suntory",
@@ -774,11 +926,9 @@
               "moods": [
                 "indoors"
               ],
-              "transit": "Use Directions for current route.",
               "mapsQuery": "Suntory Museum of Art Tokyo Japan",
               "desc": "Japanese paintings, lacquerware, ceramics and textiles in a Kengo Kuma-designed museum.",
-              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
-              "context": "Japanese paintings, lacquerware, ceramics and textiles in a Kengo Kuma-designed museum."
+              "tip": "Check exhibition and opening hours."
             },
             {
               "id": "tyo-panasonic",
@@ -788,11 +938,9 @@
               "moods": [
                 "indoors"
               ],
-              "transit": "Use Directions for current route.",
               "mapsQuery": "Panasonic Shiodome Museum of Art Tokyo Japan",
               "desc": "Georges Rouault collection and rotating architecture, craft and design exhibitions.",
-              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
-              "context": "Georges Rouault collection and rotating architecture, craft and design exhibitions."
+              "tip": "Check exhibition and opening hours."
             },
             {
               "id": "tyo-seikado",
@@ -802,11 +950,9 @@
               "moods": [
                 "indoors"
               ],
-              "transit": "Use Directions for current route.",
               "mapsQuery": "Seikado Bunko Art Museum Tokyo Japan",
               "desc": "Iwasaki family collection of East Asian art, ceramics and antiquities.",
-              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
-              "context": "Iwasaki family collection of East Asian art, ceramics and antiquities."
+              "tip": "Check exhibition and opening hours."
             },
             {
               "id": "tyo-mitsubishi",
@@ -816,11 +962,9 @@
               "moods": [
                 "indoors"
               ],
-              "transit": "Use Directions for current route.",
               "mapsQuery": "Mitsubishi Ichigokan Museum Tokyo Japan",
               "desc": "Reconstructed 1894 Josiah Conder building; late nineteenth-century European art. Possible exhibition gap during this trip.",
-              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
-              "context": "Reconstructed 1894 Josiah Conder building; late nineteenth-century European art. Possible exhibition gap during this trip."
+              "tip": "Check exhibition and opening hours."
             },
             {
               "id": "tyo-idemitsu",
@@ -830,11 +974,9 @@
               "moods": [
                 "indoors"
               ],
-              "transit": "Use Directions for current route.",
               "mapsQuery": "Idemitsu Museum of Arts Tokyo Japan",
               "desc": "Industrialist Sazo Idemitsu’s collection of scrolls, paintings and ceramics. Long-term reconstruction; check reopening before visiting.",
-              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
-              "context": "Industrialist Sazo Idemitsu’s collection of scrolls, paintings and ceramics. Long-term reconstruction; check reopening before visiting."
+              "tip": "Check exhibition and opening hours."
             },
             {
               "id": "tyo-mitsui",
@@ -844,11 +986,9 @@
               "moods": [
                 "indoors"
               ],
-              "transit": "Use Directions for current route.",
               "mapsQuery": "Mitsui Memorial Museum Tokyo Japan",
               "desc": "Historic Mitsui family collection of tea utensils, paintings and other treasures. Possible exhibition gap during this trip.",
-              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
-              "context": "Historic Mitsui family collection of tea utensils, paintings and other treasures. Possible exhibition gap during this trip."
+              "tip": "Check exhibition and opening hours."
             },
             {
               "id": "tyo-railway",
@@ -858,11 +998,9 @@
               "moods": [
                 "indoors"
               ],
-              "transit": "Use Directions for current route.",
               "mapsQuery": "Railway Museum Saitama Japan",
               "desc": "Historic rolling stock, Shinkansen development and Japanese railway technology; an independent excursion north of Tokyo.",
-              "tip": "Check current opening and exhibition schedule before visiting; retained as a flexible option.",
-              "context": "Historic rolling stock, Shinkansen development and Japanese railway technology; an independent excursion north of Tokyo."
+              "tip": "Check exhibition and opening hours."
             }
           ]
         },
@@ -910,7 +1048,8 @@
               "mapsQuery": "Spincoaster Music Bar Yoyogi Tokyo",
               "tip": "High-resolution vinyl & analog listening bar spinning nu-disco, house, jazz, and electronic records on a custom hi-fi sound system.",
               "desc": "Audiophile vinyl bar designed around pure acoustic immersion.",
-              "area": "Yoyogi / Shinjuku"
+              "area": "Shinjuku",
+              "website": "https://bar.spincoaster.com/"
             },
             {
               "id": "tyo-bar-martha",
@@ -1027,7 +1166,7 @@
               "mapsQuery": "Tools Infinity 6-9-2 Jingumae Shibuya Tokyo Japan",
               "tip": "Look for UES BSX-1 Pile Boot Socks and waffle thermal apparel. Reported hours 11:00–19:00; Monday 12:00–19:00. Stock and hours not independently verified.",
               "desc": "Japanese menswear retailer and reported UES stockist.",
-              "area": "Jingumae / Harajuku"
+              "area": "Harajuku"
             }
           ]
         },
@@ -1105,11 +1244,9 @@
                 "evening",
                 "indoors"
               ],
-              "transit": "Use Directions for current route.",
               "mapsQuery": "Spincoaster Music Bar ebisu Tokyo",
               "desc": "Intimate 11-seat vinyl listening bar with hi-fi DJ equipment and nighttime views.",
-              "tip": "Check current hours at https://bar.spincoaster.com/ before visiting.",
-              "context": "Intimate 11-seat vinyl listening bar with hi-fi DJ equipment and nighttime views."
+              "website": "https://bar.spincoaster.com/"
             },
             {
               "id": "tyo-spincoaster-kagurazaka",
@@ -1120,11 +1257,9 @@
                 "evening",
                 "indoors"
               ],
-              "transit": "Use Directions for current route.",
               "mapsQuery": "Spincoaster Music Bar kagurazaka Tokyo",
               "desc": "Hidden neighborhood listening bar featuring vinyl and cassette music.",
-              "tip": "Check current hours at https://bar.spincoaster.com/ before visiting.",
-              "context": "Hidden neighborhood listening bar featuring vinyl and cassette music."
+              "website": "https://bar.spincoaster.com/"
             }
           ]
         },
@@ -1139,10 +1274,8 @@
               "moods": [
                 "walking"
               ],
-              "transit": "Use Directions for current route",
               "mapsQuery": "Sangubashi-dori Tokyo Japan",
-              "desc": "Quiet village street near Sangubashi Station with local eateries, cafés and shops. Start or end a west-side Yoyogi Park walk toward Tomigaya and Yoyogi-Uehara.",
-              "tip": "Quiet village street near Sangubashi Station with local eateries, cafés and shops. Start or end a west-side Yoyogi Park walk toward Tomigaya and Yoyogi-Uehara."
+              "desc": "Quiet village street near Sangubashi Station with local eateries, cafés and shops. Start or end a west-side Yoyogi Park walk toward Tomigaya and Yoyogi-Uehara."
             },
             {
               "id": "tyo-uehara",
@@ -1152,10 +1285,8 @@
               "moods": [
                 "walking"
               ],
-              "transit": "Use Directions for current route",
               "mapsQuery": "Yoyogi-Uehara & Hachiman-dori Tokyo Japan",
-              "desc": "Hilly side streets with independent clothing boutiques, lifestyle stores, bakeries and counter restaurants. Walk uphill from Yoyogi-Hachiman toward Yoyogi-Uehara.",
-              "tip": "Hilly side streets with independent clothing boutiques, lifestyle stores, bakeries and counter restaurants. Walk uphill from Yoyogi-Hachiman toward Yoyogi-Uehara."
+              "desc": "Hilly side streets with independent clothing boutiques, lifestyle stores, bakeries and counter restaurants. Walk uphill from Yoyogi-Hachiman toward Yoyogi-Uehara."
             },
             {
               "id": "tyo-tomigaya",
@@ -1165,10 +1296,8 @@
               "moods": [
                 "walking"
               ],
-              "transit": "Use Directions for current route",
               "mapsQuery": "Tomigaya 1-Chome & Kamiyamacho (Oku-Shibuya) Tokyo Japan",
-              "desc": "Independent menswear, leather goods, ateliers and coffee including Fuglen Tokyo. Explore Tomigaya-dori and parallel alleys toward Kamiyamacho.",
-              "tip": "Independent menswear, leather goods, ateliers and coffee including Fuglen Tokyo. Explore Tomigaya-dori and parallel alleys toward Kamiyamacho."
+              "desc": "Independent menswear, leather goods, ateliers and coffee including Fuglen Tokyo. Explore Tomigaya-dori and parallel alleys toward Kamiyamacho."
             },
             {
               "id": "tyo-nakano",
@@ -1178,10 +1307,8 @@
               "moods": [
                 "walking"
               ],
-              "transit": "Use Directions for current route",
               "mapsQuery": "Nakano Tokyo Japan",
-              "desc": "Nakano Broadway, shopping arcades, side streets and evening izakayas. JR Chūō–Sōbu Line; explore independently.",
-              "tip": "Nakano Broadway, shopping arcades, side streets and evening izakayas. JR Chūō–Sōbu Line; explore independently."
+              "desc": "Nakano Broadway, shopping arcades, side streets and evening izakayas. JR Chūō–Sōbu Line; explore independently."
             },
             {
               "id": "tyo-koenji",
@@ -1191,10 +1318,9 @@
               "moods": [
                 "walking"
               ],
-              "transit": "Use Directions for current route",
               "mapsQuery": "Koenji Tokyo Japan",
               "desc": "Vintage clothing, independent boutiques, cafés and nightlife; AND PHEB. JR Chūō–Sōbu Line.",
-              "tip": "Vintage clothing, independent boutiques, cafés and nightlife; AND PHEB. JR Chūō–Sōbu Line."
+              "tip": "Vintage: Safari, Slat and Whistler; heritage menswear: AND PHEB."
             },
             {
               "id": "tyo-kichijoji",
@@ -1204,10 +1330,8 @@
               "moods": [
                 "walking"
               ],
-              "transit": "Use Directions for current route",
               "mapsQuery": "Kichijoji Tokyo Japan",
-              "desc": "Nakamichi-dori shops, Harmonica Yokocho and Inokashira Park. JR Chūō–Sōbu Line.",
-              "tip": "Nakamichi-dori shops, Harmonica Yokocho and Inokashira Park. JR Chūō–Sōbu Line."
+              "desc": "Nakamichi-dori shops, Harmonica Yokocho and Inokashira Park. JR Chūō–Sōbu Line."
             },
             {
               "id": "tyo-and-pheb",
@@ -1217,10 +1341,221 @@
               "moods": [
                 "walking"
               ],
-              "transit": "Use Directions for current route",
-              "mapsQuery": "AND PHEB Tokyo Japan",
-              "desc": "Japanese heritage menswear and workwear. Supplied address: 4-8-7 Koenji-minami, Suginami-ku; verify current location and hours before visiting.",
-              "tip": "Japanese heritage menswear and workwear. Supplied address: 4-8-7 Koenji-minami, Suginami-ku; verify current location and hours before visiting."
+              "mapsQuery": "andPheb 4-8-7 Koenji-minami Tokyo Japan",
+              "desc": "Japanese heritage menswear and workwear, with selected contemporary Japanese labels.",
+              "address": "4-8-7 Koenji-minami, 1F, Suginami-ku, Tokyo",
+              "hours": "Mon–Fri 13:00–20:00; Sat/Sun/holidays 11:00–20:00",
+              "website": "https://andpheb.com/en/",
+              "transit": "3-minute walk from Koenji Station"
+            }
+          ]
+        },
+        {
+          "title": "Shopping additions — 3.0",
+          "items": [
+            {
+              "id": "tyo-bside-harajuku",
+              "name": "B-SIDE LABEL — Harajuku",
+              "area": "Harajuku",
+              "category": "Stickers & stationery",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "B-SIDE LABEL Harajuku 4-25-6 Jingumae, Hanae Building B1, Shibuya Japan",
+              "desc": "Original Japanese illustrated stickers and other goods.",
+              "address": "4-25-6 Jingumae, Hanae Building B1, Shibuya",
+              "hours": "11:00–20:00; closed third Wednesday except holidays",
+              "website": "https://shop.bside-label.com/en/pages/shop"
+            },
+            {
+              "id": "tyo-bside-shimokitazawa",
+              "name": "B-SIDE LABEL — Shimokitazawa",
+              "area": "Shimokitazawa",
+              "category": "Stickers & stationery",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "B-SIDE LABEL Shimokitazawa 2-36-2 Kitazawa, Setagaya Japan",
+              "desc": "Original Japanese illustrated stickers and other goods.",
+              "address": "2-36-2 Kitazawa, Setagaya",
+              "hours": "Weekdays 12:00–20:00; weekends/holidays 11:00–20:00; closed third Wednesday except holidays",
+              "website": "https://shop.bside-label.com/en/pages/shop"
+            },
+            {
+              "id": "tyo-bside-kichijoji",
+              "name": "B-SIDE LABEL — Kichijoji",
+              "area": "Kichijoji",
+              "category": "Stickers & stationery",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "B-SIDE LABEL Kichijoji 1-16-11 Kichijoji Minamicho, Musashino Japan",
+              "desc": "Original Japanese illustrated stickers and other goods.",
+              "address": "1-16-11 Kichijoji Minamicho, Musashino",
+              "hours": "11:00–20:00; closed third Wednesday except holidays",
+              "website": "https://shop.bside-label.com/en/pages/shop"
+            },
+            {
+              "id": "tyo-bside-ueno",
+              "name": "B-SIDE LABEL — Ueno",
+              "area": "Ueno",
+              "category": "Stickers & stationery",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "B-SIDE LABEL Ueno ecute Ueno 3F inside JR Ueno Station, 7-1-1 Ueno, Taito Japan",
+              "desc": "Original Japanese illustrated stickers and other goods.",
+              "address": "ecute Ueno 3F inside JR Ueno Station, 7-1-1 Ueno, Taito",
+              "hours": "09:00–21:00; Fri until 22:00",
+              "website": "https://shop.bside-label.com/en/pages/shop"
+            },
+            {
+              "id": "tyo-bside-yokohama",
+              "name": "B-SIDE LABEL — Yokohama",
+              "area": "Yokohama",
+              "category": "Stickers & stationery",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "B-SIDE LABEL Yokohama Red Brick Warehouse No. 1, 1F, 1-1-1 Shinko, Naka-ku, Yokohama Japan",
+              "desc": "Original Japanese illustrated stickers and other goods.",
+              "address": "Red Brick Warehouse No. 1, 1F, 1-1-1 Shinko, Naka-ku, Yokohama",
+              "hours": "10:00–19:00; seasonal variations",
+              "website": "https://shop.bside-label.com/en/pages/shop"
+            },
+            {
+              "id": "tyo-hands-shibuya",
+              "name": "Hands — Shibuya Scramble Square",
+              "area": "Shibuya",
+              "category": "Lifestyle & stationery",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "Hands — Shibuya Scramble Square Shibuya Scramble Square 10F, 2-24-12 Shibuya  Japan",
+              "desc": "Japanese stationery, design goods, useful travel and everyday items.",
+              "address": "Shibuya Scramble Square 10F, 2-24-12 Shibuya",
+              "hours": "10:00–21:00",
+              "website": "https://info.hands.net/en/list/shibuya-sq/"
+            },
+            {
+              "id": "tyo-hands-shinjuku",
+              "name": "Hands — Shinjuku",
+              "area": "Shinjuku",
+              "category": "Lifestyle & stationery",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "Hands — Shinjuku Takashimaya Times Square 2–8F, 5-24-2 Sendagaya  Japan",
+              "desc": "Japanese stationery, design goods, useful travel and everyday items.",
+              "address": "Takashimaya Times Square 2–8F, 5-24-2 Sendagaya",
+              "hours": "10:00–21:00",
+              "website": "https://info.hands.net/en/list/shinjuku/"
+            },
+            {
+              "id": "tyo-hands-ginza",
+              "name": "Hands — Ginza",
+              "area": "Ginza",
+              "category": "Lifestyle & stationery",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "Hands — Ginza Marronnier Gate 5–9F, 2-2-14 Ginza  Japan",
+              "desc": "Japanese stationery, design goods, useful travel and everyday items.",
+              "address": "Marronnier Gate 5–9F, 2-2-14 Ginza",
+              "hours": "11:00–21:00",
+              "website": "https://info.hands.net/en/list/ginza/"
+            },
+            {
+              "id": "tyo-hands-tokyo",
+              "name": "Hands — Marunouchi",
+              "area": "Marunouchi",
+              "category": "Lifestyle & stationery",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "Hands — Marunouchi Daimaru Tokyo 8–10F, 1-9-1 Marunouchi  Japan",
+              "desc": "Japanese stationery, design goods, useful travel and everyday items.",
+              "address": "Daimaru Tokyo 8–10F, 1-9-1 Marunouchi",
+              "hours": "10:00–20:00",
+              "website": "https://info.hands.net/en/list/tokyo/"
+            },
+            {
+              "id": "tyo-hands-be-shinjuku",
+              "name": "Hands Be — Seibu Shinjuku PePe",
+              "area": "Shinjuku",
+              "category": "Lifestyle & stationery",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "Hands Be — Seibu Shinjuku PePe Seibu Shinjuku PePe 4F, 1-30-1 Kabukicho  Japan",
+              "desc": "Japanese stationery, design goods, useful travel and everyday items.",
+              "address": "Seibu Shinjuku PePe 4F, 1-30-1 Kabukicho",
+              "hours": "11:00–21:30",
+              "website": "https://be.hands.net/shop/en/be_pepe/"
+            },
+            {
+              "id": "tyo-kappabashi",
+              "name": "Kappabashi Kitchenware Street — Peeler & Lemon Squeezer",
+              "area": "Asakusa / Kappabashi",
+              "category": "Japanese kitchen tools",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "Kappabashi Dougu Street Tokyo Japan",
+              "desc": "Specialist kitchenware shops selling utensils and cookware.",
+              "website": "https://www.kappabashi.or.jp/en/shops/73/",
+              "tip": "Buy: Japanese vegetable peeler (look for Iidaya Ever Peeler) and lemon squeezer. Iidaya, 11:00–18:00, is a specialist in kitchen tools; lemon squeezer stock unconfirmed."
+            },
+            {
+              "id": "tyo-smart-harajuku",
+              "name": "Smart Clothing Store — Harajuku",
+              "area": "Harajuku",
+              "category": "Heritage menswear",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "Smart Clothing Store — Harajuku 6-7-16 Jingumae, Shibuya, Tokyo  Japan",
+              "desc": "Pherrow’s Japanese heritage clothing, denim, workwear, shirts and casual apparel.",
+              "address": "6-7-16 Jingumae, Shibuya, Tokyo",
+              "hours": "12:00–20:00",
+              "website": "https://www.pherrows.com/about/"
+            },
+            {
+              "id": "tyo-smart-kichijoji",
+              "name": "Smart Clothing Store — Kichijoji (unverified)",
+              "area": "Kichijoji",
+              "category": "Heritage menswear",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "Smart Clothing Store Kichijoji Tokyo Japan",
+              "desc": "Reported Kichijoji branch; not listed in Pherrow’s current official directory. Location and hours unconfirmed.",
+              "website": "https://www.pherrows.com/about/"
+            },
+            {
+              "id": "tyo-shimokitazawa",
+              "name": "Shimokitazawa",
+              "area": "Shimokitazawa",
+              "category": "Vintage shopping & cafes",
+              "moods": [
+                "walking",
+                "indoors"
+              ],
+              "mapsQuery": "Shimokitazawa Station Tokyo Japan",
+              "desc": "Independent cafés, record stores and a dense concentration of vintage shops, including New York Joe Exchange, Flamingo and Chicago."
             }
           ]
         }
@@ -1309,6 +1644,30 @@
     "tyo-mitsui": "history",
     "tyo-railway": "history",
     "tyo-spincoaster-ebisu": "food",
-    "tyo-spincoaster-kagurazaka": "food"
+    "tyo-spincoaster-kagurazaka": "food",
+    "tyo-bside-harajuku": "shopping",
+    "tyo-bside-shimokitazawa": "shopping",
+    "tyo-bside-kichijoji": "shopping",
+    "tyo-bside-ueno": "shopping",
+    "tyo-bside-yokohama": "daytrips",
+    "sap-hands": "shopping",
+    "sap-loft": "shopping",
+    "sap-hands-be": "shopping",
+    "fuk-hands-hakata": "shopping",
+    "tyo-hands-shibuya": "shopping",
+    "tyo-hands-shinjuku": "shopping",
+    "tyo-hands-ginza": "shopping",
+    "tyo-hands-tokyo": "shopping",
+    "tyo-hands-be-shinjuku": "shopping",
+    "tyo-kappabashi": "shopping",
+    "tyo-smart-harajuku": "shopping",
+    "fuk-smart-daimyo": "shopping",
+    "tyo-smart-kichijoji": "shopping",
+    "fuk-lotus": "shopping",
+    "fuk-dstock": "shopping",
+    "fuk-brooklyn": "shopping",
+    "sap-unique-sons": "shopping",
+    "sap-unique-jean": "shopping",
+    "tyo-shimokitazawa": "neighborhoods"
   }
 }

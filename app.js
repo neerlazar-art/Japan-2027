@@ -9,6 +9,7 @@
         activeTab: 'master',
         done: {},
         favorites: {},
+        hiddenAreas: {},
         views: { sapporo: 'unvisited', fukuoka: 'unvisited', tokyo: 'unvisited' }
       };
 
@@ -28,6 +29,7 @@
                 if (parsed.favorites && typeof parsed.favorites === 'object') {
                   state.favorites = parsed.favorites;
                 }
+                if (parsed.hiddenAreas && typeof parsed.hiddenAreas === 'object') state.hiddenAreas = parsed.hiddenAreas;
                 if (parsed.views && typeof parsed.views === 'object' && parsed.viewVersion === 24) {
                   if (parsed.views.sapporo) state.views.sapporo = parsed.views.sapporo;
                   if (parsed.views.fukuoka) state.views.fukuoka = parsed.views.fukuoka;
@@ -40,8 +42,8 @@
         } catch (e) {}
       }
 
-      window.exportGuide=function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({favorites:state.favorites,done:state.done,tools:window.guideExportTools&&window.guideExportTools()})],{type:'application/json'}));a.download='japan-2027-selections.json';a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);};
-      window.importGuide=async function(input){try{var x=JSON.parse(await input.files[0].text());if(!x.done||typeof x.done!=='object')throw Error();['favorites','done'].forEach(function(k){Object.keys(x[k]||{}).forEach(function(id){if(typeof x[k][id]==='boolean')state[k][id]=x[k][id];});});if(x.tools&&window.guideImportTools)window.guideImportTools(x.tools);saveState();Object.keys(CITIES).forEach(renderCity);showToast('Selections imported');}catch(e){showToast('Invalid selection file');}input.value='';};
+      window.exportGuide=function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({favorites:state.favorites,done:state.done,hiddenAreas:state.hiddenAreas,tools:window.guideExportTools&&window.guideExportTools()})],{type:'application/json'}));a.download='japan-2027-selections.json';a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);};
+      window.importGuide=async function(input){try{var x=JSON.parse(await input.files[0].text());if(!x.done||typeof x.done!=='object')throw Error();['favorites','done'].forEach(function(k){Object.keys(x[k]||{}).forEach(function(id){if(typeof x[k][id]==='boolean')state[k][id]=x[k][id];});});if(x.hiddenAreas&&typeof x.hiddenAreas==='object'){for(const id of Object.keys(CITIES)){if(Array.isArray(x.hiddenAreas[id]))state.hiddenAreas[id]=x.hiddenAreas[id].filter(a=>typeof a==='string');}}if(x.tools&&window.guideImportTools)window.guideImportTools(x.tools);saveState();Object.keys(CITIES).forEach(renderCity);showToast('Selections imported');}catch(e){showToast('Invalid selection file');}input.value='';};
       function saveState() {
         try {
           if (typeof window !== 'undefined' && window.localStorage) {
@@ -95,8 +97,8 @@
         } catch (e) {}
       }
 
-      var extraMaps = {"sap-akarenga": ["Sapporo Clock Tower"], "sap-hokudai": ["Hokkaido University Botanic Garden"], "sap-hokkaido-museum": ["Hokkaido Museum"], "sap-otaru-banks": ["Otaru Art Base", "Former Mitsui Bank Otaru", "Otaru Stained Glass Museum"], "sap-otaru-temiya": ["Otaru North Canal"], "sap-jingisukan": ["Sapporo Beer Garden"], "sap-soup-curry": ["Soup Curry GARAKU Sapporo"], "sap-miso-ramen": ["Menya Saimi Sapporo", "Ramen Shingen Sapporo"], "sap-otaru-food": ["Kitaichi Hall Otaru"], "fuk-art-museum": ["Fukuoka City Museum"], "fuk-nagasaki": ["Dejima Nagasaki", "Glover Garden", "Oura Church", "Nagasaki Atomic Bomb Museum", "Megane Bridge Nagasaki"], "fuk-kumamoto": ["Kumamoto Prefectural Museum of Art", "Suizenji Jojuen"], "fuk-arita": ["Kyushu Ceramic Museum", "Okawachiyama"], "fuk-dazaifu": ["Dazaifu Tenmangu"], "fuk-tonkotsu": ["Ippudo Daimyo"], "fuk-mizutaki": ["Mizutaki Nagano"], "fuk-motsunabe-gyoza": ["Hakata Gion Tetsunabe"], "fuk-coffee": ["REC Coffee Tenjin"], "tyo-daikanyama-denim": ["Hollywood Ranch Market", "Loopwheeler Tokyo"], "tyo-ueno-denim": ["Hinoya Ueno", "Americaya Ueno"], "tyo-hillside-tsite": ["Hillside Terrace Daikanyama Tokyo"], "tyo-yok-yamate": ["Bluff No. 18 Yokohama", "Diplomat’s House Yokohama", "Berrick Hall Yokohama"], "sap-moerenuma": ["Moerenuma Park Sapporo", "Glass Pyramid HIDAMARI Sapporo"], "sap-hokkaido-shrine": ["Maruyama Park Sapporo"], "sap-hoheikan": ["Nakajima Park Sapporo"], "sap-tanukikoji-denim": ["Tanukikoji Shopping Street Sapporo", "Chikaho Underground Walkway Sapporo"], "fuk-acros": ["Tenjin Central Park Fukuoka"], "fuk-hakata-temples": ["Kushida Shrine Fukuoka", "Tochoji Temple Fukuoka"], "fuk-daimyo-yakuin": ["Yakuin Fukuoka"], "fuk-ohori-maizuru": ["Maizuru Park Fukuoka", "Fukuoka Castle Ruins"], "tyo-azabudai": ["teamLab Borderless Azabudai Hills Tokyo"], "tyo-yok-brick": ["Yokohama Red Brick Warehouse waterfront"]};
-      function area(i){if(i.id==='tyo-tools-infinity')return 'Jingumae / Harajuku';var n=Number(i.id.slice(-2));if(i.id==='tyo-ueno-denim')return 'Ueno';if(i.id==='tyo-daikanyama-denim')return 'Daikanyama / Nakameguro';return n<=4?'Nakameguro':n<=7?'Daikanyama':n<=9?'Shibuya / Tomigaya':'Jingumae / Harajuku';}
+      var extraMaps = {"sap-akarenga": ["Sapporo Clock Tower"], "sap-hokudai": ["Hokkaido University Botanic Garden"], "sap-hokkaido-museum": ["Hokkaido Museum"], "sap-otaru-banks": ["Otaru Art Base", "Former Mitsui Bank Otaru", "Otaru Stained Glass Museum"], "sap-otaru-temiya": ["Otaru North Canal"], "sap-jingisukan": ["Sapporo Beer Garden"], "sap-soup-curry": ["Soup Curry GARAKU Sapporo"], "sap-miso-ramen": ["Menya Saimi Sapporo", "Ramen Shingen Sapporo"], "sap-otaru-food": ["Kitaichi Hall Otaru"], "fuk-art-museum": ["Fukuoka City Museum"], "fuk-nagasaki": ["Dejima Nagasaki", "Glover Garden", "Oura Church", "Nagasaki Atomic Bomb Museum", "Megane Bridge Nagasaki"], "fuk-kumamoto": ["Kumamoto Prefectural Museum of Art", "Suizenji Jojuen"], "fuk-arita": ["Kyushu Ceramic Museum", "Okawachiyama"], "fuk-dazaifu": ["Dazaifu Tenmangu"], "fuk-tonkotsu": ["Ippudo Daimyo"], "fuk-mizutaki": ["Mizutaki Nagano"], "fuk-motsunabe-gyoza": ["Hakata Gion Tetsunabe"], "fuk-coffee": ["REC Coffee Tenjin"], "tyo-daikanyama-denim": ["Hollywood Ranch Market", "Loopwheeler Tokyo"], "tyo-ueno-denim": ["Hinoya Ueno", "Americaya Ueno"], "tyo-hillside-tsite": ["Hillside Terrace Daikanyama Tokyo"], "tyo-yok-yamate": ["Bluff No. 18 Yokohama", "Diplomat’s House Yokohama", "Berrick Hall Yokohama"], "sap-moerenuma": ["Moerenuma Park Sapporo", "Glass Pyramid HIDAMARI Sapporo"], "sap-hokkaido-shrine": ["Maruyama Park Sapporo"], "sap-hoheikan": ["Nakajima Park Sapporo"], "sap-tanukikoji-denim": ["Chikaho Underground Walkway Sapporo"], "fuk-acros": ["Tenjin Central Park Fukuoka"], "fuk-hakata-temples": ["Kushida Shrine Fukuoka", "Tochoji Temple Fukuoka"], "fuk-daimyo-yakuin": ["Yakuin Fukuoka"], "fuk-ohori-maizuru": ["Maizuru Park Fukuoka", "Fukuoka Castle Ruins"], "tyo-azabudai": ["teamLab Borderless Azabudai Hills Tokyo"], "tyo-yok-brick": ["Yokohama Red Brick Warehouse waterfront"]};
+      function area(i){return i.area || 'Other';}
       var hotelDestinations = {
         sapporo: 'Richmond Hotel Sapporo Ekimae, Sapporo, Japan',
         fukuoka: 'Quintessa Hotel Fukuoka Tenjin Comic & Books, Fukuoka, Japan',
@@ -149,7 +151,7 @@
             });
           });
 
-          navGroups = navGroups.filter(function(g){return g.id === 'all' || grouped[g.id].some(function(i){return matchesView(i, currentView);});});
+          navGroups = navGroups.filter(function(g){return g.id === 'all' || grouped[g.id].some(function(i){return matchesView(i, currentView, cityId);});});
           html.push(
             '<div id="' + cityId + '-nav" class="editorial-intro">' +
               
@@ -183,7 +185,7 @@
 
           orderedSections.forEach(function (sec) {
             var matchingItems = sec.items.filter(function (item) {
-              return matchesView(item, currentView);
+              return matchesView(item, currentView, cityId);
             });
 
             if (matchingItems.length === 0) return;
@@ -221,14 +223,20 @@
         } catch (e) {}
       }
 
-      function matchesView(item, view) {
+      function manuallyHidden(id,a){return Array.isArray(state.hiddenAreas[id]) && state.hiddenAreas[id].includes(a);}
+      function areaItems(id,a){return CITIES[id].sections.flatMap(s=>s.items).filter(i=>area(i)===a);}
+      function matchesView(item, view, id) {
         if (view === 'visited') return !!state.done[item.id];
-        return view === 'all' || !state.done[item.id];
+        return view === 'all' || (!state.done[item.id] && !manuallyHidden(id,area(item)));
       }
       window.guideState = {
         view: function(id){return state.views[id] || 'unvisited';},
         done: function(id){return !!state.done[id];},
-        matches: function(item,id){return matchesView(item, state.views[id] || 'unvisited');},
+        matches: function(item,id){return matchesView(item, state.views[id] || 'unvisited',id);},
+        hiddenAreas: function(id){return [...new Set(CITIES[id].sections.flatMap(s=>s.items).map(area))].sort().map(a=>{const entries=areaItems(id,a);return {area:a,manual:manuallyHidden(id,a),complete:entries.every(i=>state.done[i.id]),remaining:entries.filter(i=>!state.done[i.id]).length};}).filter(x=>x.manual||x.complete);},
+        hideArea: function(id,a){if(!manuallyHidden(id,a))state.hiddenAreas[id]=[...(state.hiddenAreas[id]||[]),a];saveState();rerenderAtPosition(id);showToast('Area hidden');},
+        restoreArea: function(id,a){state.hiddenAreas[id]=(state.hiddenAreas[id]||[]).filter(x=>x!==a);saveState();rerenderAtPosition(id);showToast('Area restored');},
+        resetArea: function(id,a){if(!confirm('Make all destinations in '+a+' remaining again?'))return;areaItems(id,a).forEach(i=>delete state.done[i.id]);state.hiddenAreas[id]=(state.hiddenAreas[id]||[]).filter(x=>x!==a);saveState();rerenderAtPosition(id);showToast('Area destinations restored');},
         setView: function(id,view){state.views[id]=view;saveState();renderCity(id);},
         restoreAll: function(id){if(!confirm('Restore all visited destinations in '+CITIES[id].title+'?'))return; CITIES[id].sections.forEach(function(s){s.items.forEach(function(i){delete state.done[i.id];});});saveState();renderCity(id);showToast('Visited destinations restored');},
       };

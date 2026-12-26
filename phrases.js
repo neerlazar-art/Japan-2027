@@ -47,14 +47,54 @@ const root=document.getElementById('phrase-list');
 const status=document.getElementById('speech-status');
 function node(tag,text,cls){const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n}
 function message(text,target=status){target.textContent=text;target.hidden=!text}
-const voiceSelect=node('select');const voiceWrap=node('label','Voice: ','voice-choice');voiceWrap.append(voiceSelect);root.before(voiceWrap);let preferred='otoya';try{preferred=localStorage.getItem('japan2027-voice')||'otoya'}catch{};let activeUtterance;
-function refreshVoices(){const voices=window.speechSynthesis?.getVoices().filter(v=>/^ja(?:[-_]|$)/i.test(v.lang))||[];voiceSelect.replaceChildren(new Option('Otoya (preferred)','otoya'));for(const v of voices)voiceSelect.add(new Option(v.name,v.voiceURI));if(preferred!=='otoya'&&!voices.some(v=>v.voiceURI===preferred))voiceSelect.add(new Option('Saved voice unavailable',preferred));voiceSelect.value=preferred;return voices}
-voiceSelect.onchange=()=>{preferred=voiceSelect.value;try{localStorage.setItem('japan2027-voice',preferred)}catch{}};refreshVoices();window.speechSynthesis?.addEventListener('voiceschanged',refreshVoices);
+// Single reliable playback voice. Device/browser speech only; no voice selector.
+let activeUtterance;
 function speak(text,rate,target){
  const notify=t=>message(t,target);document.querySelectorAll('.phrase-playback-status').forEach(n=>message('',n));
  if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){notify('Japanese speech unavailable.');return}
- try{const engine=window.speechSynthesis;const voices=refreshVoices();const voice=preferred==='otoya'?voices.find(v=>/otoya|おとや/i.test(v.name+' '+v.voiceURI)):voices.find(v=>v.voiceURI===preferred);if(!voice){notify('Preferred voice unavailable. Choose another Japanese voice or retry after voices load.');return}engine.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=voice.lang;u.voice=voice;u.rate=rate;activeUtterance=u;try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch{}notify('Selected voice: '+voice.name);u.onerror=e=>{if(!['canceled','interrupted'].includes(e.error))notify('Playback failed: '+e.error)};engine.speak(u)}catch{notify('Japanese playback unavailable.')}
+ try{
+  const engine=window.speechSynthesis;
+  const japanese=engine.getVoices().filter(v=>/^ja(?:[-_]|$)/i.test(v.lang));
+  const kyoko=japanese.filter(v=>/kyoko|きょうこ/i.test(v.name+' '+v.voiceURI));
+  const voice=kyoko.find(v=>v.localService&&v.default)||kyoko.find(v=>v.localService)||kyoko[0];
+  engine.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=voice?.lang||'ja-JP';if(voice)u.voice=voice;u.rate=rate;activeUtterance=u;
+  try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch{}
+  u.onerror=e=>{if(!['canceled','interrupted'].includes(e.error))notify('Japanese playback unavailable. Check your device voice settings.')};
+  engine.speak(u);
+ }catch{notify('Japanese playback unavailable.')}
 }
+// Compact glosses are aligned beneath spoken Romaji units. Particles use functional labels.
+const glosses={
+ 'Ohayou gozaimasu.':[['Ohayou','Good morning'],['gozaimasu','Polite ending']],
+ 'Konnichiwa.':[['Konnichiwa','Hello']],
+ 'Konbanwa.':[['Konbanwa','Good evening']],
+ 'Ohayou.':[['Ohayou','Good morning']],
+ 'Onegaishimasu.':[['Onegaishimasu','Please']],
+ 'Arigatou gozaimasu.':[['Arigatou','Thank you'],['gozaimasu','Polite ending']],
+ 'Itadakimasu.':[['Itadakimasu','I gratefully receive']],
+ 'Gochisousama deshita.':[['Gochisousama','A feast / thanks for meal'],['deshita','Was (polite)']],
+ 'Kochira o onegaishimasu.':[['Kochira','This one'],['o','Object marker'],['onegaishimasu','Please']],
+ 'Okaikei onegaishimasu.':[['Okaikei','The bill'],['onegaishimasu','Please']],
+ 'Oishikatta.':[['Oishikatta','Was delicious']],
+ 'Tansansui':[['Tansan','Carbonation'],['sui','Water']],
+ 'Mizu ippon':[['Mizu','Water'],['ippon','One bottle']],
+ 'Arigatou gozaimashita. Oishikatta desu.':[['Arigatou','Thank you'],['gozaimashita','Polite past'],['Oishikatta','Was delicious'],['desu','Polite ending']],
+ 'Sapporo ni ita.':[['Sapporo','Sapporo'],['ni','In / at'],['ita','Was there']],
+ 'Ima wa daisuki na Tokyo ni iru.':[['Ima','Now'],['wa','Topic marker'],['daisuki','Really love'],['na','Links to noun'],['Tokyo','Tokyo'],['ni','In / at'],['iru','Am / exist']],
+ 'Tokyo ga daisuki.':[['Tokyo','Tokyo'],['ga','Marks subject'],['daisuki','Really love']],
+ 'Kekkou desu.':[['Kekkou','Fine / sufficient'],['desu','Polite ending']],
+ 'Kore wa ikura desu ka.':[['Kore','This'],['wa','Topic marker'],['ikura','How much'],['desu','Polite ending'],['ka','Question']],
+ 'Keshoushitsu wa doko desu ka.':[['Keshoushitsu','Restroom'],['wa','Topic marker'],['doko','Where'],['desu','Is (polite)'],['ka','Question']],
+ 'Kono basho o onegaishimasu.':[['Kono','This'],['basho','Place'],['o','Object marker'],['onegaishimasu','Please']],
+ 'Koko made onegaishimasu.':[['Koko','Here'],['made','As far as'],['onegaishimasu','Please']],
+ 'Sumimasen, orimasu.':[['Sumimasen','Excuse me'],['orimasu','Getting off']],
+ 'Usetsu':[['U','Right'],['setsu','Turn']],
+ 'Sasetsu':[['Sa','Left'],['setsu','Turn']],
+ 'Chokushin':[['Choku','Straight'],['shin','Advance']],
+ 'Migi':[['Migi','Right']],
+ 'Hidari':[['Hidari','Left']],
+ 'Massugu':[['Massugu','Straight ahead']]
+};
 
 let openPhrase=null;
 for(const group of phraseGroups){
@@ -63,7 +103,7 @@ for(const group of phraseGroups){
   const card=node('article','','phrase-card phrase-compact');const trigger=node('button','','phrase-trigger');trigger.type='button';trigger.setAttribute('aria-expanded','false');const labels=node('span','','phrase-labels');labels.append(node('span',en,'phrase-en'),node('span',romaji,'phrase-romaji'));const chevron=node('span','▾','phrase-chevron');trigger.append(labels,chevron);card.append(trigger);
   const detail=node('div','','phrase-expanded');detail.hidden=true;const jp=node('div',ja,'phrase-ja');jp.lang='ja';detail.append(jp);const actions=node('div','','phrase-actions');const playbackStatus=node('p','','phrase-playback-status');playbackStatus.hidden=true;playbackStatus.setAttribute('role','status');
   for(const [label,rate] of [['▶ Normal',1],['▶ Slow',0.4]]){const b=node('button',label,'tool-button');b.type='button';b.setAttribute('aria-label',label.replace('▶ ','')+' pronunciation: '+romaji);b.onclick=()=>speak(ja,rate,playbackStatus);actions.append(b)}
-  const explanation=node('div','','phrase-detail');const dl=node('dl');for(const [word,meaning] of words)dl.append(node('dt',word),node('dd',meaning));explanation.append(dl,node('p',note));detail.append(actions,playbackStatus,explanation);card.append(detail);
+  const explanation=node('div','','phrase-detail');const gloss=node('div','','phrase-gloss');gloss.setAttribute('aria-label','Word-by-word meaning');for(const [word,meaning] of (glosses[romaji]||words)){const unit=node('div','','gloss-unit');unit.append(node('strong',word,'gloss-romaji'),node('span',meaning,'gloss-english'));gloss.append(unit)}explanation.append(node('p',note));detail.prepend(gloss);detail.append(actions,playbackStatus,explanation);card.append(detail);
   const close=()=>{detail.hidden=true;trigger.setAttribute('aria-expanded','false');chevron.textContent='▾';};trigger.onclick=()=>{const wasOpen=!detail.hidden;if(openPhrase)openPhrase();openPhrase=null;if('speechSynthesis' in window)window.speechSynthesis.cancel();if(!wasOpen){detail.hidden=false;trigger.setAttribute('aria-expanded','true');chevron.textContent='▴';openPhrase=close;}};section.append(card);
  }root.append(section);
 }

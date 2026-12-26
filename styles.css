@@ -1549,3 +1549,27 @@ html,body,html[data-theme=dark] body{background:var(--color-washi);color:var(--c
 /* 2.9: readable type, compact spacing, stronger separators */
 :root{--entry-divider:#a0ad9d}html[data-theme=dark]{--entry-divider:#626c65}
 .schedule-row{padding:10px 12px!important;line-height:1.4}.schedule-row+.schedule-row{border-top:2px solid var(--entry-divider)!important}.schedule-row p{font-size:15px;line-height:1.4;color:var(--color-sumi);margin:4px 0!important}.schedule-meta{font-size:14px;gap:4px 8px;margin-bottom:4px}.schedule-date,.schedule-row>.text-xs{font-size:14px;font-weight:650;color:var(--color-sumi)}.schedule-status{font-size:13px;font-weight:650;color:var(--color-sumi)}.schedule-row .font-serif{font-size:18px;line-height:1.3}.schedule-row details{font-size:15px}.destination-card,.phrase-card{border-color:var(--entry-divider);border-width:1.5px}.destination-trigger,.phrase-trigger{padding:10px 12px}.destination-title{font-size:19px}.place-meta{font-size:14px;color:var(--color-sumi)}.destination-details,.destination-details p,.destination-details h4{font-size:15px;line-height:1.45}.destination-actions>*,.day-order>*,.phrase-actions>*,.receipt-actions>*,.food-grid>*,.area-buttons>*{font-size:14px!important;min-height:40px!important}.phrase-trigger .phrase-en{font-size:16px}.phrase-trigger .phrase-romaji,.phrase-detail,.phrase-note,#speech-status,.voice-choice{font-size:14px}.packing-panel summary{font-size:18px}.packing-panel #packing-progress,.packing-panel li,.receipt-note,#receipt-status,.receipt-row .receipt-date,.receipt-row .receipt-tax{font-size:14px}.category-heading h3{font-size:18px}.primary-tab-date{font-size:11px}.editorial-tile{font-size:14px}.hotel-directions{font-size:14px}.tool-button{font-size:14px}.schedule-row .place-map-button{font-size:14px}html[data-theme=dark]{background:#202326}
+
+/* 3.0: muted Sage, readable phrases, compact trip preparation and reversible areas */
+:root,html[data-theme=sage]{--color-washi:#C5CFBF;--color-card:#D6DFCF;--color-subtle:#BFCDBB;--color-hairline:#92A38D;--color-indigoLight:#C2D1BF;--tool-bg:#C5D1C0;--tool-card:#D6DFCF;--entry-divider:#81947D}
+.pretrip-panel{background:var(--color-card);border:1.5px solid var(--entry-divider);border-radius:14px;padding:10px 12px;line-height:1.4}
+.pretrip-panel h2{font:700 18px/1.3 Georgia,serif;color:var(--color-sumi);margin-bottom:5px}
+.pretrip-task{padding:5px 0 7px}.pretrip-task.current-leg{background:var(--color-subtle);box-shadow:inset 3px 0 var(--action);padding-left:8px}
+.pretrip-task>.text-xs{font-size:14px}.pretrip-title{font:700 18px/1.3 Georgia,serif;margin:3px 0}.pretrip-description{font-size:15px;color:var(--color-sumi);margin:4px 0;font-weight:400}
+.pretrip-panel .place-map-button,.visit-japan-link{display:inline-flex;align-items:center;font-size:14px;margin-top:4px;min-height:40px}
+.hidden-areas{width:100%;border-top:1px solid var(--entry-divider);padding:6px 0;font-size:15px;color:var(--color-sumi)}
+.hidden-areas summary{font-weight:650;cursor:pointer;padding:5px 0}
+.hidden-area-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:8px 0;border-top:1px solid var(--color-hairline)}
+.hidden-area-row>div{flex:1 1 110px;min-width:0}.hidden-area-row small{display:block;color:var(--color-sumiMuted);font-size:13px;line-height:1.3}
+.hidden-area-row .tool-button,.area-actions .tool-button{min-height:40px;font-size:14px}.area-actions{margin-top:6px}
+.phrase-trigger .phrase-en{font-size:18px;line-height:1.3;font-weight:750}
+.phrase-trigger .phrase-romaji{font-size:18px;line-height:1.35;color:var(--color-sumi);font-weight:550}
+.phrase-expanded .phrase-ja{font-size:19px;margin:6px 0 9px;color:var(--color-sumiMuted)}
+.phrase-detail,.phrase-detail p,.phrase-note,.phrase-playback-status,#speech-status{font-size:17px;line-height:1.45}
+.phrase-gloss{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px 5px;padding:5px 0 9px}
+.gloss-unit{display:flex;flex:0 1 auto;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;padding:7px 9px;border:1px solid var(--color-hairline);background:var(--color-subtle);border-radius:7px;max-width:100%;min-width:0}
+.gloss-romaji{font-size:18px;color:var(--color-sumi);line-height:1.25;overflow-wrap:anywhere}
+.gloss-english{font-size:16px;color:var(--color-sumiMuted);line-height:1.3;max-width:135px;overflow-wrap:anywhere;margin-top:4px}
+.phrase-actions>button{font-size:16px!important;min-height:44px!important;padding:6px 12px!important}
+.phrase-section h3{font-size:20px}
+.destination-details>.place-map-button{margin:5px 0;font-size:14px}

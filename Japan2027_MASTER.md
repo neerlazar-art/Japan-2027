@@ -1,5 +1,5 @@
 # Japan 2027 — Master project record
-Updated December 14, 2026 | Latest delivered release: 2.8
+Updated December 26, 2026 | Latest delivered release: 3.0
 
 ## Start here
 Continue the existing Japan travel plan and personal PWA; do not reconstruct it from scratch. Use `Japan2027_V2_6.zip` as the current delivered source, and `CHANGELOG.md` for release history. The ZIP contains the full destination database, logistics, phrases and application code. Traveler confirmed 2.5 works on Samsung, including Japanese voice; 2.6 is not yet deployed. No fresh travel research was performed for this record.
@@ -95,3 +95,15 @@ Compact schedule and status labels; date highlights; persistent packing checklis
 
 ## Version 2.9 — December 15, 2026
 Restored readable typography with compact padding and stronger separators. Added 12 new museum options (Yamatane already present) and two new Spincoaster bars (original retained) in their respective areas. Sightseeing remains unscheduled; retain closed museums as reference options. Exhibition schedules and bar hours not independently reverified. Existing local storage keys retained.
+
+
+## Version 3.0 — December 26, 2026
+- Same logistics and independent destination-guide model: no fixed sightseeing schedule.
+- Sage background #C5CFBF and card #D6DFCF, preserve 2.9 reading sizes and stronger dividers. English/Romaji 18 px; interlinear word meanings 16 px; explanations 17 px; Japanese script remains 19 px.
+- Single Kyoko-first Japanese voice, no picker or success status. If Kyoko is not exposed, use the device's default Japanese voice; normal 1.0 and slow 0.4. Actual iOS and Silent Mode playback still require user testing.
+- In Area view, select an area and choose Hide <area>. Remaining excludes all manually hidden destinations, without altering visited history. Completed areas disappear automatically. Hidden Areas allows restoring manually hidden areas, viewing completed areas with history intact, or explicitly resetting their visited entries. Hidden areas persist locally and are included in selection exports.
+- Pre-trip Tasks separate from Master Schedule (Jan 21–Feb 10). Jan 2/3 Smart EX booking remains above the travel schedule. Visit Japan Web is directly accessible under pre-trip tasks. External HTTP(S) links open in a separate context; iOS may open Safari or Google Maps.
+- 104 unique destinations: Sapporo 24, Fukuoka 24, Tokyo/Yokohama 56. Added approved B-SIDE LABEL shops (Harajuku, Shimokitazawa, Kichijoji, Ueno, Yokohama), Hands branches, Moyuk Sapporo Loft, Kappabashi shopping with vegetable peeler and lemon squeezer, Smart Clothing Store Harajuku and Daimyo, Kichijoji branch unverified, LOTUS, Hakata D-STOCK, BROOKLYN, UNIQUE & SONS and UNIQUE JEAN STORE. Tanukikoji retains its own arcades and Chikaho entry, with its original ID. Shimokitazawa also has an independent vintage shopping area entry. Hands Be Stellar Place is marked closed (company history confirms March 2019); nearby Hands Sapporo is current.
+- Removed redundant transit-button instructions and duplicate descriptions; new museum reminder is simply “Check exhibition and opening hours.” Verified AND PHEB address and hours against its website. Store hours and stock can change, and some branch details remain unverified.
+- Storage keys, original IDs, packing checklist, receipts, My Day and visit history retained. Service worker and version status updated.
+- Node syntax/build/data checks, state persistence and phrase-generation tests using simulated browser APIs passed. Full browser rendering, live Vercel deployment and actual iPhone/offline/audio testing remain pending (local browser binary unavailable). 

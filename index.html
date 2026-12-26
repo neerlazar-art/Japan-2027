@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" name="viewport"/>
 <title>Japan Winter 2027 — Neer Lazar · Mobile Field Guide</title>
-<link href="./styles.css" rel="stylesheet"/><link href="./manifest.webmanifest" rel="manifest"/><meta content="#496653" name="theme-color"/><meta content="yes" name="apple-mobile-web-app-capable"/><link href="./icon-192.png" rel="apple-touch-icon"/></head>
+<link href="./styles.css" rel="stylesheet"/><link href="./manifest.webmanifest" rel="manifest"/><meta content="#C5CFBF" name="theme-color"/><meta content="yes" name="apple-mobile-web-app-capable"/><link href="./icon-192.png" rel="apple-touch-icon"/></head>
 <body class="bg-washi text-sumi min-h-screen flex flex-col">
 <!-- Top-Level Sibling Radio Inputs for Zero-JS Native Tab Switching -->
 <input checked="" class="tab-radio-input" id="tab-radio-master" name="city-tab" type="radio"/>
@@ -48,15 +48,15 @@
 <!-- PANEL 1: MASTER SCHEDULE & LOGISTICS                                -->
 <!-- =================================================================== -->
 <section aria-label="Master Schedule and Logistics" class="tab-panel space-y-3.5 sm:space-y-5" id="panel-master">
+<section class="pretrip-panel" aria-label="Pre-trip Tasks"><h2>Pre-trip Tasks</h2><div class="pretrip-task"><div class="text-xs font-semibold text-sumi">Jan 2, 8 PM EST / Jan 3, 10 AM JST</div><div class="pretrip-title">Book Feb 3 Shinkansen</div><p class="pretrip-description">Hakata → Shinagawa · Nozomi Green Car · EX Hayatoku-3 · planned fare ¥24,320 · Seat D, cars 8–10 for Fuji. Booking window and fare subject to confirmation.</p><a class="place-map-button" href="https://smart-ex.jp/en/" rel="noopener noreferrer" target="_blank">Smart EX ↗</a></div><a class="tool-button visit-japan-link" href="https://www.vjw.digital.go.jp/" rel="noopener noreferrer" target="_blank">Visit Japan Web ↗</a></section>
 <!-- Master Schedule Container -->
 <div class="bg-card border border-hairline rounded-2xl overflow-hidden">
 <div class="px-3.5 sm:px-5 py-3 border-b border-hairline flex flex-wrap items-center justify-between gap-2">
 <h2 class="font-serif text-lg sm:text-xl font-bold text-sumi">Master Schedule</h2>
-<span class="schedule-date">Jan 2 – Feb 10, 2027</span></div>
+<span class="schedule-date">Jan 21 – Feb 10, 2027</span></div>
 <div class="divide-y divide-hairline" id="master-schedule-list">
-<div class="schedule-row" data-end="2027-01-03" data-start="2027-01-02"><div class="text-xs font-semibold text-sumi">Jan 2, 8 PM EST / Jan 3, 10 AM JST</div><div class="font-serif text-base font-bold text-sumi">Book Feb 3 Shinkansen</div><p class="text-xs text-sumiMuted">Hakata → Shinagawa · Nozomi Green Car · EX Hayatoku-3 · planned fare ¥24,320 · Seat D, cars 8–10 for Fuji. Booking window and fare subject to confirmation.</p><a class="place-map-button" href="https://smart-ex.jp/en/" rel="noopener noreferrer" target="_blank">Smart EX ↗</a></div>
 <!-- Row 1 -->
-<div class="schedule-row" data-end="2027-01-22" data-start="2027-01-21">
+<div class="schedule-row" data-end="2027-01-22" data-start="2027-01-21" data-timezone="America/New_York">
 <div class="space-y-1 min-w-0 flex-1">
 <div class="schedule-meta">
 <span class="schedule-date">Outbound Flight</span>
@@ -122,10 +122,10 @@
 <div class="schedule-row" data-end="2027-02-03" data-start="2027-02-03">
 <div class="space-y-1 min-w-0 flex-1">
 <div class="schedule-meta">
-<span class="schedule-date">Shinkansen · Action Item</span>
+<span class="schedule-date">Shinkansen</span>
 <span class="schedule-date">Feb 3</span>
 <span class="schedule-date">~10:00 → 15:15</span>
-<span class="schedule-status">Book Jan 2/3</span><span class="schedule-status">Calendar Reminder Set</span></div>
+</div>
 <div class="font-serif text-base sm:text-lg font-bold text-sumi">Hakata → Shinagawa · Nozomi Green Car</div>
 <p class="text-xs text-sumiMuted">Smart EX <strong class="text-sumi">EX Hayatoku-3</strong> (¥24,320 vs. ¥31,070 walk-up) · Pick <strong class="text-sumi">Seat D (Cars 8–10)</strong> for Mt. Fuji; Yamanote Line 3 stops to Ebisu</p>
 </div>
@@ -163,7 +163,7 @@
 </div>
 </div>
 </div>
-<section aria-labelledby="receipt-heading" class="receipt-wallet"><div class="receipt-head"><h2 id="receipt-heading">Receipts</h2><button aria-controls="receipt-body" aria-expanded="false" class="tool-button" id="receipt-open" type="button">Open ▾</button></div><div hidden="" id="receipt-body"><div class="receipt-actions"><label class="tool-button receipt-upload">Photograph receipt<input accept="image/*" capture="environment" id="receipt-camera" type="file"/></label><label class="tool-button receipt-upload">Choose photo<input accept="image/*" id="receipt-file" type="file"/></label><button class="tool-button" id="receipt-export" type="button">Export receipts</button><label class="tool-button receipt-upload">Import backup<input accept="application/json,.json" id="receipt-import" type="file"/></label></div><p id="receipt-status" role="status"></p><div id="receipt-list"></div><p class="receipt-note">Stored on this device. Export a backup before changing phones or clearing browser data. Keep original receipts and official tax-free records.</p><a href="https://www.vjw.digital.go.jp/" rel="noopener noreferrer" target="_blank">Visit Japan Web ↗</a></div></section>
+<section aria-labelledby="receipt-heading" class="receipt-wallet"><div class="receipt-head"><h2 id="receipt-heading">Receipts</h2><button aria-controls="receipt-body" aria-expanded="false" class="tool-button" id="receipt-open" type="button">Open ▾</button></div><div hidden="" id="receipt-body"><div class="receipt-actions"><label class="tool-button receipt-upload">Photograph receipt<input accept="image/*" capture="environment" id="receipt-camera" type="file"/></label><label class="tool-button receipt-upload">Choose photo<input accept="image/*" id="receipt-file" type="file"/></label><button class="tool-button" id="receipt-export" type="button">Export receipts</button><label class="tool-button receipt-upload">Import backup<input accept="application/json,.json" id="receipt-import" type="file"/></label></div><p id="receipt-status" role="status"></p><div id="receipt-list"></div><p class="receipt-note">Stored on this device. Export a backup before changing phones or clearing browser data. Keep original receipts and official tax-free records.</p></div></section>
 <!-- Transit & Pass Strategy Box -->
 <div class="bg-card border border-hairline rounded-2xl p-4 sm:p-6 space-y-4">
 <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b border-hairline pb-3">
@@ -237,7 +237,7 @@
 <section aria-label="Japanese phrases" class="tab-panel" id="panel-phrases"><h2 class="phrase-heading">Phrases</h2><p hidden="" id="speech-status" role="status"></p><div id="phrase-list"></div></section>
 </main>
 </div>
-<div class="backup-controls no-print"><span id="app-status" role="status">v2.9</span><button onclick="exportGuide()">Export selections</button><label>Import saved selections<input accept="application/json,.json" hidden="" onchange="importGuide(this)" type="file"/></label></div>
+<div class="backup-controls no-print"><span id="app-status" role="status">v3.0</span><button onclick="exportGuide()">Export selections</button><label>Import saved selections<input accept="application/json,.json" hidden="" onchange="importGuide(this)" type="file"/></label></div>
 <!-- Toast Notification -->
 <div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-200 bg-sumi text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg whitespace-nowrap" id="toast-banner">
     Copied
