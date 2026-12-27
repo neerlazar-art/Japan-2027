@@ -12,6 +12,10 @@ Version 2.5: Sage/Dark, five primary tabs, six aligned actions per destination, 
 
 Version 3.1: copy all package files to existing GitHub repo; Vercel now uses vercel.json and build.cjs to produce public/ (no dependencies). Confirm deployment settings honor the config. Do not upload public/ itself. iPhone: Safari → Share → Add to Home Screen → Open as Web App if shown. Export selections from Samsung and import on iPhone if desired. Receipts have a separate backup. Keep GitHub private if itinerary details should not be public; the app itself remains publicly reachable unless access protection is configured.
 
-3.0: same deployment and storage keys. Export selections before updating if desired. Close/reopen app online and confirm v3.1 · Offline ready at bottom before testing airplane mode. Kyoko is preferred without a selector; device default Japanese voice is used if Kyoko not exposed.
+3.0: same deployment and storage keys. Export selections before updating if desired. Close/reopen app online and confirm v3.3 · Offline ready at bottom before testing airplane mode. Kyoko is preferred without a selector; device default Japanese voice is used if Kyoko not exposed.
 
 3.1: larger type and relaxed mobile spacing; Food button and Burger search. Same production URL and storage.
+
+3.2: consolidated type sizing across the app, larger metadata, logistics, buttons and labels. Deploy to same production URL; confirm v3.3 · Offline ready after reopening online.
+
+3.3: five standardized font sizes (16, 18, 20, 22, 25px), serif headlines and sans-serif reading text. Same production URL and saved data. Confirm v3.3 · Offline ready after reopening online.

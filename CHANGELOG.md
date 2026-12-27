@@ -1,7 +1,7 @@
 # Japan 2027 — Development changelog
-Updated December 4, 2026
+Updated December 27, 2026
 
-Chronological record of delivered changes and decisions. Latest delivered release: **3.1**. Keep this file beside the app code in GitHub; append each new release rather than rewriting history. A delivered ZIP is not proof that it has been deployed or that every feature works on a physical device.
+Chronological record of delivered changes and decisions. Latest delivered release: **3.3**. Keep this file beside the app code in GitHub; append each new release rather than rewriting history. A delivered ZIP is not proof that it has been deployed or that every feature works on a physical device.
 
 ## HTML era — editorial drafts (2026, before PWA)
 
@@ -156,3 +156,19 @@ Restored readable typography with compact padding and stronger separators. Added
 - Generous font sizes and touch areas across all tabs, including category headings, titles, area labels, logistics, phrases, receipts, packing and navigation; responsive wrapped navigation rather than tiny labels.
 - Larger Food button, ninth food option (Burger), and a balanced 3×3 food grid. Updated scroll offset and offline cache. Same content and saved-data storage.
 - Syntax/build/static structure checks pass; physical iPhone testing pending.
+
+## 3.2 — December 27, 2026
+**Package:** `Japan2027_V3_2.zip`
+
+- Consolidated custom typography and removed older competing font-size declarations and shorthand resets. Destination area/category metadata is now explicitly 19px (previous 11px rule removed), with improved contrast.
+- Main destination names remain 22px, category headings 25px. Reading text, logistics, packing and supplementary details 18px; secondary text at least 16px. Main buttons 17px, with wrapping and generous hit targets.
+- Retained all destination data, food choices, existing local-storage keys, phrase behavior and receipts. Updated the offline cache and release status.
+- Static CSS cascade and build checks performed; live iPhone testing and deployment remain pending.
+
+## 3.3 — December 27, 2026
+**Package:** `Japan2027_V3_3.zip`
+
+- Replaced all ten fixed sizes and the responsive heading size with exactly five shared design tokens: 16, 18, 20, 22 and 25px.
+- 16px secondary labels/dates; 18px ordinary text and controls; 20px neighborhood descriptions, English phrases and romaji; 22px entry names and secondary headings; 25px major headings. Japanese script 18px.
+- Kept the serif and sans-serif visual hierarchy; aligned the formerly monospaced savings label using tabular sans-serif numerals.
+- Same destination data, packing, receipts, preferences and food searches. Cache and status v3.3. Static validation/build passed; live iPhone/deployment tests pending.

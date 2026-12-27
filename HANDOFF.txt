@@ -1,2 +1,2 @@
-Version 3.1 — deploy all root package files to the existing GitHub/Vercel project; keep the production origin. Reopen online and confirm v3.1 at the bottom.
-Test on iPhone: larger headings and labels across all tabs, wrapping navigation, nine Food choices (including Burger), scroll jumps, both themes, local data and offline caching. Existing destination database, phrase content, visit logic, and receipt code unchanged. Actual iPhone testing and live deployment remain pending.
+Version 3.3 — deploy all root package files to the existing GitHub/Vercel project, keeping the production origin. Reopen online and confirm v3.3 at the bottom.
+Five standardized sizes: 16px secondary, 18px body/buttons, 20px neighborhood metadata and readable phrases, 22px entry titles, 25px major headings. Existing data and behaviors unchanged. Actual iPhone testing and live deployment pending.

@@ -1,5 +1,5 @@
 # Japan 2027 — Master project record
-Updated December 27, 2026 | Latest delivered release: 3.1
+Updated December 27, 2026 | Latest delivered release: 3.3
 
 ## Start here
 Continue the existing Japan travel plan and personal PWA; do not reconstruct it from scratch. Use `Japan2027_V2_6.zip` as the current delivered source, and `CHANGELOG.md` for release history. The ZIP contains the full destination database, logistics, phrases and application code. Traveler confirmed 2.5 works on Samsung, including Japanese voice; 2.6 is not yet deployed. No fresh travel research was performed for this record.
@@ -114,3 +114,11 @@ Restored readable typography with compact padding and stronger separators. Added
 - Keep original Sage/Dark palettes, collapsed cards, data, and layout functions. Adjust jump scroll offset to the actual taller header.
 - Food Nearby button renamed Food and enlarged; Burger added to the nine-choice grid.
 - Existing data, selections, receipts, packing and phrase behavior retained. Cache version 3.1. Syntax, static build and structural checks passed. Actual iPhone layout and audio remain to be tested.
+
+## Version 3.2 — December 27, 2026
+- Removed legacy conflicting typography rules; readable 19px destination metadata, 18px reading text, 17px buttons and minimum 16px secondary labels. Main headings and destination names unchanged.
+- Same production origin, data and storage; cache v3.2. Actual iPhone and live deployment tests pending.
+
+## Version 3.3 — December 27, 2026
+- Standardized typography to exactly 16/18/20/22/25px, with 20px destination metadata and 18px controls. Two typeface roles, no legacy sizes or responsive heading variation.
+- Same app data, behavior and production origin; updated cache v3.3. Physical iPhone testing and live deployment pending.
