@@ -1,5 +1,5 @@
 # Japan 2027 — Master project record
-Updated December 26, 2026 | Latest delivered release: 3.0
+Updated December 27, 2026 | Latest delivered release: 3.1
 
 ## Start here
 Continue the existing Japan travel plan and personal PWA; do not reconstruct it from scratch. Use `Japan2027_V2_6.zip` as the current delivered source, and `CHANGELOG.md` for release history. The ZIP contains the full destination database, logistics, phrases and application code. Traveler confirmed 2.5 works on Samsung, including Japanese voice; 2.6 is not yet deployed. No fresh travel research was performed for this record.
@@ -107,3 +107,10 @@ Restored readable typography with compact padding and stronger separators. Added
 - Removed redundant transit-button instructions and duplicate descriptions; new museum reminder is simply “Check exhibition and opening hours.” Verified AND PHEB address and hours against its website. Store hours and stock can change, and some branch details remain unverified.
 - Storage keys, original IDs, packing checklist, receipts, My Day and visit history retained. Service worker and version status updated.
 - Node syntax/build/data checks, state persistence and phrase-generation tests using simulated browser APIs passed. Full browser rendering, live Vercel deployment and actual iPhone/offline/audio testing remain pending (local browser binary unavailable). 
+
+
+## Version 3.1 — December 27, 2026
+- Readability-first: larger heading typography, labels and body text throughout all five tabs; 25 px category headings, 22 px destination titles, 17 px metadata and body, 16 px action controls; more vertical spacing. On narrow phones, primary navigation and exploration tabs wrap to larger touch targets instead of shrinking.
+- Keep original Sage/Dark palettes, collapsed cards, data, and layout functions. Adjust jump scroll offset to the actual taller header.
+- Food Nearby button renamed Food and enlarged; Burger added to the nine-choice grid.
+- Existing data, selections, receipts, packing and phrase behavior retained. Cache version 3.1. Syntax, static build and structural checks passed. Actual iPhone layout and audio remain to be tested.

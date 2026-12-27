@@ -1,7 +1,7 @@
 # Japan 2027 — Development changelog
 Updated December 4, 2026
 
-Chronological record of delivered changes and decisions. Latest delivered release: **3.0**. Keep this file beside the app code in GitHub; append each new release rather than rewriting history. A delivered ZIP is not proof that it has been deployed or that every feature works on a physical device.
+Chronological record of delivered changes and decisions. Latest delivered release: **3.1**. Keep this file beside the app code in GitHub; append each new release rather than rewriting history. A delivered ZIP is not proof that it has been deployed or that every feature works on a physical device.
 
 ## HTML era — editorial drafts (2026, before PWA)
 
@@ -150,3 +150,9 @@ Restored readable typography with compact padding and stronger separators. Added
 - Concise destination details; 24 additional entries including B-SIDE LABEL shops, Hands, Loft, Kappabashi, Smart Clothing Store, Fukuoka UES stockists, distinct UNIQUE & SONS and UNIQUE JEAN STORE, and Shimokitazawa. Existing ID and storage keys unchanged. 104 unique destinations.
 - Closed Hands Be Sapporo and unverified Smart Clothing Store Kichijoji marked accordingly. New data uses retailer/manufacturer sites where available.
 - Syntax, static build, data validation and simulated state/phrase tests passed. Physical iPhone testing and Vercel deployment pending; local graphical browser unavailable.
+
+
+## 3.1 — December 27, 2026
+- Generous font sizes and touch areas across all tabs, including category headings, titles, area labels, logistics, phrases, receipts, packing and navigation; responsive wrapped navigation rather than tiny labels.
+- Larger Food button, ninth food option (Burger), and a balanced 3×3 food grid. Updated scroll offset and offline cache. Same content and saved-data storage.
+- Syntax/build/static structure checks pass; physical iPhone testing pending.
