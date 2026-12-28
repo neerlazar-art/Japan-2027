@@ -33,11 +33,11 @@
 </div>
 <!-- Native <label> Tab Bar Wired Directly to Radio Inputs -->
 <nav aria-label="Trip Sections" class="tab-bar primary-tabs">
-<label class="tab-label cursor-pointer" data-tab="master" for="tab-radio-master"><span class="primary-tab-title">Logistics</span><span class="primary-tab-date">Jan 21 – Feb 10</span></label>
+<label class="tab-label cursor-pointer" data-tab="master" for="tab-radio-master"><span class="primary-tab-title">Logistics</span></label>
+<label class="tab-label cursor-pointer" data-tab="phrases" for="tab-radio-phrases"><span class="primary-tab-title">Phrases</span></label>
 <label class="tab-label cursor-pointer" data-tab="sapporo" for="tab-radio-sapporo"><span class="primary-tab-title">Sapporo</span><span class="primary-tab-date">Jan 22–27</span></label>
 <label class="tab-label cursor-pointer" data-tab="fukuoka" for="tab-radio-fukuoka"><span class="primary-tab-title">Fukuoka</span><span class="primary-tab-date">Jan 27 – Feb 3</span></label>
 <label class="tab-label cursor-pointer" data-tab="tokyo" for="tab-radio-tokyo"><span class="primary-tab-title">Tokyo</span><span class="primary-tab-date">Feb 3–10</span></label>
-<label class="tab-label cursor-pointer" data-tab="phrases" for="tab-radio-phrases"><span class="primary-tab-title">Phrases</span><span class="primary-tab-date">日本語</span></label>
 </nav>
 </div>
 </header>
@@ -48,7 +48,19 @@
 <!-- PANEL 1: MASTER SCHEDULE & LOGISTICS                                -->
 <!-- =================================================================== -->
 <section aria-label="Master Schedule and Logistics" class="tab-panel space-y-3.5 sm:space-y-5" id="panel-master">
-<section class="pretrip-panel" aria-label="Pre-trip Tasks"><h2>Pre-trip Tasks</h2><div class="pretrip-task"><div class="text-xs font-semibold text-sumi">Jan 2, 8 PM EST / Jan 3, 10 AM JST</div><div class="pretrip-title">Book Feb 3 Shinkansen</div><p class="pretrip-description">Hakata → Shinagawa · Nozomi Green Car · EX Hayatoku-3 · planned fare ¥24,320 · Seat D, cars 8–10 for Fuji. Booking window and fare subject to confirmation.</p><a class="place-map-button" href="https://smart-ex.jp/en/" rel="noopener noreferrer" target="_blank">Smart EX ↗</a></div><a class="tool-button visit-japan-link" href="https://www.vjw.digital.go.jp/" rel="noopener noreferrer" target="_blank">Visit Japan Web ↗</a></section>
+<details id="entry-qr" class="entry-qr-panel">
+<summary>Immigration &amp; Customs QR Code</summary>
+<div class="entry-qr-body">
+<p id="entry-qr-status" role="status" aria-live="polite">Import your Visit Japan Web screenshot from Photos.</p>
+<img id="entry-qr-image" alt="Saved immigration and customs QR code screenshot" hidden/>
+<div class="entry-qr-actions">
+<button class="tool-button" id="entry-qr-import" type="button">Import QR Code</button>
+<input id="entry-qr-file" type="file" accept="image/*" hidden/>
+<button class="tool-button" id="entry-qr-remove" type="button" hidden>Remove</button>
+</div>
+</div>
+</details>
+<section class="pretrip-panel" aria-label="Pre-trip Tasks"><h2>Pre-trip Tasks</h2><div class="pretrip-task"><div class="text-xs font-semibold text-sumi">Jan 2, 8 PM EST / Jan 3, 10 AM JST</div><div class="pretrip-title">Book Feb 3 Shinkansen</div><p class="pretrip-description">Hakata → Shinagawa · Nozomi Green Car · EX Hayatoku-3 · planned fare ¥24,320 · Seat D, cars 8–10 for Fuji. Booking window and fare subject to confirmation.</p><a class="place-map-button" href="https://smart-ex.jp/en/" rel="noopener noreferrer" target="_blank">Smart EX ↗</a></div><a class="tool-button visit-japan-link" href="https://www.vjw.digital.go.jp/" rel="noopener noreferrer" target="_blank">Visit Japan Web ↗</a><button class="tool-button visit-japan-link" id="vjw-copy" type="button">Copy Link</button><div id="vjw-copy-fallback" hidden><input class="tool-input" id="vjw-copy-url" type="url" value="https://www.vjw.digital.go.jp/" readonly aria-label="Visit Japan Web address"/></div><p id="vjw-copy-status" role="status" aria-live="polite" hidden></p></section>
 <!-- Master Schedule Container -->
 <div class="bg-card border border-hairline rounded-2xl overflow-hidden">
 <div class="px-3.5 sm:px-5 py-3 border-b border-hairline flex flex-wrap items-center justify-between gap-2">
@@ -145,7 +157,7 @@
 </div>
 <!-- Row 8 -->
 <div class="schedule-row" data-end="2027-02-10" data-start="2027-02-10">
-<div class="space-y-1 min-w-0 flex-1"><div class="schedule-meta">Feb 10 · Luggage &amp; transit</div><strong>Ebisu → Haneda Terminal 3</strong><p>Check out by 11:00. Reserve Bounce storage near Ebisu for all bags, including a large suitcase if needed. Retrieve luggage and depart from Ebisu with extra airport time.</p><details><summary> Bounce reservation details</summary><p>Not yet booked. See confirmation email for address, hours, pickup and booking number.</p><a href="https://bounce.com/" rel="noopener" target="_blank">Bounce ↗</a></details><p><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Ebisu+Station&amp;destination=Haneda+Airport+Terminal+3&amp;travelmode=transit" rel="noopener" target="_blank">Airport directions ↗</a></p><strong>Tax-Free Refund — DO NOT FORGET</strong><p>Complete customs confirmation before checking luggage containing tax-free goods. Allow extra time.</p><details><summary>Details</summary><p>Keep passport, purchases and receipts accessible. Follow airport customs instructions before baggage drop; present goods if requested. Refunds are handled by the retailer or refund provider. Confirm the process and retain records. Exact Terminal 3 kiosk location not yet verified.</p><a href="https://www.customs.go.jp/english/" rel="noopener" target="_blank">Japan Customs ↗</a></details></div>
+<div class="space-y-1 min-w-0 flex-1"><div class="schedule-meta">Feb 10 · Luggage &amp; transit</div><strong>Ebisu → Haneda Terminal 3</strong><p>Check out by 11:00. <strong>Bounce booked:</strong> two suitcases · drop off 11:00 · pickup around 17:00. Aim for 16:30 if convenient to allow extra airport time.</p><details><summary>Bounce reservation details</summary><p><strong>Private Tanning Salon RBC</strong> · Riverstone Heim, 2F, 1-8-3 Ebisu, Shibuya-ku, Tokyo 150-0013. About two minutes from Ebisu Station. Hours: 11:00–23:00. Elevator reported by Bounce reviewers. Show booking QR code at drop-off and retrieval; see confirmation for booking number.</p><div class="bounce-actions"><a class="place-map-button" href="https://www.google.com/maps/dir/?api=1&amp;destination=Private%20Tanning%20Salon%20RBC%20%E5%AE%8C%E5%85%A8%E5%80%8B%E5%AE%A4%20%E6%97%A5%E7%84%BC%E3%81%91%E3%82%B5%E3%83%AD%E3%83%B3RBC%201-8-3%20Ebisu%20Shibuya%20Tokyo%20Japan" rel="noopener noreferrer" target="_blank">Directions ↗</a><a class="place-map-button" href="https://bounce.com/" rel="noopener noreferrer" target="_blank">Bounce ↗</a></div></details><p><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Ebisu+Station&amp;destination=Haneda+Airport+Terminal+3&amp;travelmode=transit" rel="noopener" target="_blank">Airport directions ↗</a></p><strong>Tax-Free Refund — DO NOT FORGET</strong><p>Complete customs confirmation before checking luggage containing tax-free goods. Allow extra time.</p><details><summary>Details</summary><p>Keep passport, purchases and receipts accessible. Follow airport customs instructions before baggage drop; present goods if requested. Refunds are handled by the retailer or refund provider. Confirm the process and retain records. Exact Terminal 3 kiosk location not yet verified.</p><a href="https://www.customs.go.jp/english/" rel="noopener" target="_blank">Japan Customs ↗</a></details></div>
 
 </div>
 <!-- Row 9 -->
@@ -237,7 +249,7 @@
 <section aria-label="Japanese phrases" class="tab-panel" id="panel-phrases"><h2 class="phrase-heading">Phrases</h2><p hidden="" id="speech-status" role="status"></p><div id="phrase-list"></div></section>
 </main>
 </div>
-<div class="backup-controls no-print"><span id="app-status" role="status">v3.3</span><button onclick="exportGuide()">Export selections</button><label>Import saved selections<input accept="application/json,.json" hidden="" onchange="importGuide(this)" type="file"/></label></div>
+<div class="backup-controls no-print"><span id="app-status" role="status">v3.4</span><button onclick="exportGuide()">Export selections</button><label>Import saved selections<input accept="application/json,.json" hidden="" onchange="importGuide(this)" type="file"/></label></div>
 <!-- Toast Notification -->
 <div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-200 bg-sumi text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg whitespace-nowrap" id="toast-banner">
     Copied
@@ -245,6 +257,6 @@
 <!-- Floating Jump-to-Top Button -->
 <button class="guide-back no-print" onclick="window.guideTop()" type="button">↑ <span id="guide-back-label">Top</span></button>
 <script type="module">
-try { const response=await fetch('./destinations.json'); if(!response.ok) throw Error('Data unavailable'); window.GUIDE_DATA=await response.json(); await import('./features.js'); await import('./app.js'); await import('./phrases.js'); await import('./receipts.js'); if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(console.warn); } catch(e) { document.body.insertAdjacentHTML('afterbegin','<p role="alert">Unable to load guide. Open the deployed Vercel URL rather than the local index file.</p>'); console.error(e); }
+try { const response=await fetch('./destinations.json'); if(!response.ok) throw Error('Data unavailable'); window.GUIDE_DATA=await response.json(); await import('./features.js'); await import('./app.js'); await import('./phrases.js'); await import('./receipts.js'); await import('./entry-qr.js'); if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(console.warn); } catch(e) { document.body.insertAdjacentHTML('afterbegin','<p role="alert">Unable to load guide. Open the deployed Vercel URL rather than the local index file.</p>'); console.error(e); }
 </script></body>
 </html>

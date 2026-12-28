@@ -1,5 +1,5 @@
 # Japan 2027 — Master project record
-Updated December 27, 2026 | Latest delivered release: 3.3
+Updated December 28, 2026 | Latest delivered release: 3.4
 
 ## Start here
 Continue the existing Japan travel plan and personal PWA; do not reconstruct it from scratch. Use `Japan2027_V2_6.zip` as the current delivered source, and `CHANGELOG.md` for release history. The ZIP contains the full destination database, logistics, phrases and application code. Traveler confirmed 2.5 works on Samsung, including Japanese voice; 2.6 is not yet deployed. No fresh travel research was performed for this record.
@@ -122,3 +122,9 @@ Restored readable typography with compact padding and stronger separators. Added
 ## Version 3.3 — December 27, 2026
 - Standardized typography to exactly 16/18/20/22/25px, with 20px destination metadata and 18px controls. Two typeface roles, no legacy sizes or responsive heading variation.
 - Same app data, behavior and production origin; updated cache v3.3. Physical iPhone testing and live deployment pending.
+
+## Version 3.4 — December 28, 2026
+- Two utility navigation tabs above three equal-width city tabs. Removed the duplicate Areas category while retaining geographic Areas view and all original destinations.
+- Confirmed Bounce storage on Feb 10: Private Tanning Salon RBC (Riverstone Heim 2F, 1-8-3 Ebisu), two suitcases, 11:00 drop-off and ~17:00 pickup; 16:30 suggested if convenient. Open 11:00–23:00; booking QR in Bounce.
+- Visit Japan Web immigration/customs screenshot: import once from iPhone Photos into the collapsible Logistics QR panel; local IndexedDB only, no screenshot bundled. Copy Link available for Safari. Keep original screenshot in Photos.
+- Five font sizes retained; cache v3.4. Physical iPhone and live Vercel deployment tests pending.

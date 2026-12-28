@@ -131,7 +131,6 @@
           var navGroups = [
             { id: 'all', label: 'Everything', sub: 'All places', tone: 'ink' },
             { id: 'history', label: 'Culture', sub: 'Art, design and history', tone: 'clay' },
-            { id: 'neighborhoods', label: 'Areas', sub: 'Streets and local life', tone: 'sand' },
             { id: 'shopping', label: 'Shopping', sub: 'Clothing & stores', tone: 'ink' },
             { id: 'food', label: 'Food & Drink', sub: 'Restaurants & coffee', tone: 'clay' },
             { id: 'bathing', label: 'Geothermal Onsen', sub: 'Natural hot spring water', tone: 'mist' },
@@ -146,7 +145,8 @@
 
           city.sections.forEach(function (sec) {
             sec.items.forEach(function (item) {
-              var group = itemGroups[item.id] || 'neighborhoods';
+              var group = itemGroups[item.id];
+              if (!grouped[group]) group = 'history';
               grouped[group].push(item);
             });
           });
@@ -201,9 +201,9 @@
 
             html.push('<div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 sm:gap-4">');
             var lastArea = '';
-            if (cityId === 'tokyo' && sec.id === 'shopping') matchingItems.sort(function(a,b){return area(a).localeCompare(area(b));});
+            matchingItems.sort(function(a,b){return area(a).localeCompare(area(b));});
             matchingItems.forEach(function (item) {
-              if(cityId === 'tokyo' && sec.id === 'shopping' && area(item)!==lastArea){lastArea=area(item);html.push('<h4 class="area-heading">'+escapeHtml(lastArea)+'</h4>');}
+              if(area(item)!==lastArea){lastArea=area(item);html.push('<h4 class="area-heading">'+escapeHtml(lastArea)+'</h4>');}
               html.push('<article data-place="' + escapeHtml(item.id) + '"></article>');
             });
             html.push('</div></div>');

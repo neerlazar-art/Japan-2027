@@ -1,7 +1,7 @@
 # Japan 2027 — Development changelog
-Updated December 27, 2026
+Updated December 28, 2026
 
-Chronological record of delivered changes and decisions. Latest delivered release: **3.3**. Keep this file beside the app code in GitHub; append each new release rather than rewriting history. A delivered ZIP is not proof that it has been deployed or that every feature works on a physical device.
+Chronological record of delivered changes and decisions. Latest delivered release: **3.4**. Keep this file beside the app code in GitHub; append each new release rather than rewriting history. A delivered ZIP is not proof that it has been deployed or that every feature works on a physical device.
 
 ## HTML era — editorial drafts (2026, before PWA)
 
@@ -172,3 +172,13 @@ Restored readable typography with compact padding and stronger separators. Added
 - 16px secondary labels/dates; 18px ordinary text and controls; 20px neighborhood descriptions, English phrases and romaji; 22px entry names and secondary headings; 25px major headings. Japanese script 18px.
 - Kept the serif and sans-serif visual hierarchy; aligned the formerly monospaced savings label using tabular sans-serif numerals.
 - Same destination data, packing, receipts, preferences and food searches. Cache and status v3.3. Static validation/build passed; live iPhone/deployment tests pending.
+
+## 3.4 — December 28, 2026
+**Package:** `Japan2027_V3_4.zip`
+
+- Navigation: Logistics and Phrases occupy two elongated utility tabs; Sapporo, Fukuoka and Tokyo form a second row of three equal-width tabs. City dates retained.
+- Removed the redundant Areas activity category. Walk and street-exploration entries remain normal destinations, classified into existing Culture or Shopping categories and grouped by their neighborhoods; no destination records or IDs removed. Areas mode now has geographic headings and the All status preserves access to every area. Tokyo has 56 entries across 26 area labels; 104 entries across all three cities.
+- February 10 Bounce reservation: Private Tanning Salon RBC, 1-8-3 Ebisu, Riverstone Heim 2F, two suitcases, 11:00 drop-off, approximately 17:00 pickup (suggested earlier pickup 16:30 if convenient), directions and booking QR reminder.
+- Logistics includes a collapsible Immigration & Customs QR Code panel with local-only photo import, original image display, replace and remove. IndexedDB stores the original file on the device; no personal QR image bundled, uploaded or exported. Keep original in Photos. Site link retained with Copy Link for Safari.
+- Five standardized font sizes, existing storage keys, nine food choices, receipt wallet, packing, speech and destination IDs preserved. Cache v3.4 includes entry-qr.js.
+- Build, static data/UI/config checks and simulated QR storage/clipboard tests passed. Real iPhone scanning, offline storage persistence, Safari link handling and live deployment remain to be tested.
